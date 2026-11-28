@@ -1,48 +1,53 @@
-# Handoff — NTN 串口升级 Step2（员工2）
+# Handoff — NTN 串口升级 Step2 → Step3（员工2）
 
 | 项目 | 内容 |
 |---|---|
-| 日期 | 2026-11-28 |
+| 日期 | 2026-11-29 |
 | 交接人 | 员工2 |
-| 当前报告 | [员工2_20261128_NTN串口升级BusHound抓包独立复核报告_V1.0.md](员工2_20261128_NTN串口升级BusHound抓包独立复核报告_V1.0.md) |
+| 当前报告 | [员工2_20261129_NTN串口升级可靠性验证与掉电恢复设计_V1.0.md](员工2_20261129_NTN串口升级可靠性验证与掉电恢复设计_V1.0.md) |
+| 上轮独立复核 | [员工2_20261128_NTN串口升级BusHound抓包独立复核报告_V1.0.md](员工2_20261128_NTN串口升级BusHound抓包独立复核报告_V1.0.md) |
 | 员工3协议基线 | [Bus Hound 实测协议冻结规范 V2.0](../员工3/NTN串口升级_BusHound实测协议冻结规范_员工3_V2.0.md) |
 | 员工3架构基线 | [正式版本实现方案与工程计划 V2.0](../员工3/NTN串口升级_正式版本实现方案与工程计划_员工3_V2.0.md) |
 | 主仓库 | https://github.com/stephenshizl/2026_ntn_work_1 / master |
 | MCU源码 | https://github.com/stephenshizl/hc32f460_rtthread_ntn / work_v1_boot_fix @ 03b0abc3f4062178c1d5864100bdc98e9c87b905 |
 
-## 1. 已确认基线
+## 1. 本轮已提交
 
-1. 四份 Bus Hound 抓包已归档，员工3审计 JSON 记录 E31、DSP、二级 Boot TX 载荷与目标文件一致，NV 512B 主备与 V2.0 编译器一致。
-2. 协议关键字节层基线：`C0 3F → 05 00`；`46 B9 → 06`；两条 `0x57` 写保护请求对应 24B ASCII 回显并以 `F9` 结束；`0x55 AA`、`0x50`、擦除、写入和 `0x32` 的 ACK 为 `06`；`0xEB` 地址0读取返回 256B。
-3. 分区表四次演变均只改变 `0xE8..0xEB` stamp；必须保留 `firmware.mv_length=0x80000`、`dsp0_code.mv_length=0`、`sec_mv_length=0x2000`。
-4. NV CA034 黄金数据为 423B 有效区 + 89B 零填充 = 512B；PageCRC=0x32，Pageflag线上值为0x7FFFFFFF。
-5. V30当前实机 NOR 记录为 BY25Q64ES (SFDP)、JEDEC 68 40 17、8MiB；NTN reserved 范围为 `[0x212000,0x800000)`。
+1. `tools/audit_bushound_step3.py`：员工2独立审计脚本，逐条断言 `C0 3F → 05 00`、全部 `0x57` 24B/F9回显、ACK、帧长度、XOR、擦除/写入/读回/表提交顺序；输出抓包审计与硬件门禁两种状态。
+2. `tools/upgrade_protocol_vectors.py`：0xEB非零地址请求向量、0x7A 4KiB/16KiB组帧与多块尾包重组自测。
+3. `tools/test_audit_bushound_step3.py`：合成 Bus Hound 测试夹具。
+4. [员工2_20261129_NTN串口升级可靠性验证与掉电恢复设计_V1.0.md](员工2_20261129_NTN串口升级可靠性验证与掉电恢复设计_V1.0.md)：元数据尺寸勘误、FAL分区、进度日志、掉电恢复状态机及硬件验收门禁。
 
-## 2. 不得误判的证据边界
+本轮本地验证：
+- Python语法检查通过；
+- 合成抓包审计31项断言全部通过；
+- 4KiB/16KiB 0x7A单块、多块、尾包向量通过；
+- 未声称目标板实测通过。
 
-- “TX载荷与BIN一致”不等于“模组Flash写后全量读回一致”。当前抓包只有地址0的256B分区表读回，不包含E31/DSP/Boot全镜像逐页读回。
-- 目前抓包只实际使用1.5Mbps和115200bps；921600/460800属于待测回退档。
-- Bus Hound无足够时间戳证明30ms物理间隔及0x50 ACK处于旧速还是新速。
-- E31抓包未出现版本横幅；状态机必须允许横幅缺失。
-- 4KiB/16KiB的0x7A连续小块写入尚未被本轮原厂抓包证明。
-- 当前解析脚本尚未对全部0x57响应和C0响应作严格断言。
+## 2. 需要继续完成的硬件P0
 
-## 3. 编码前必须关闭的P0
+1. 在项目Ubuntu工作目录对四份原始抓包运行审计脚本，生成 `tools/audit_result_step3.json`。脚本会校验四份目标文件存在，并对每个文件进行逐字节载荷核验。
+2. 厂家/研发先确认MS150可安全擦写的scratch地址和长度；再做非零地址0xEB读取、4KiB/16KiB写入、逐页读回、原数据恢复。
+3. 通过MCU USART3板内链路做1.5Mbps实测，记录TX/RX波形、0x50 ACK速率相位、0x7A头后30ms间隔和UART ORE/FE/PE计数。
+4. 在目标板上验证掉电点：RECEIVING、READY、INSTALLING、TABLE_COMMITTING、VERIFYING；确认恢复策略不会让半刷模组正常启动。
 
-1. 修正 `ntn_meta_record_t`：当前字段合计252B；将 `rsvd[24]` 改为 `rsvd[28]`，增加 `sizeof==256` 编译期断言，并明确CRC/commit偏移。
-2. 首扇区备份必须覆盖全部4KiB/16页；为完整表扇区备份和NV黄金/原NV备份规划互不覆盖的持久空间。
-3. 冻结NUPG v1：解决22B固定开销与时序图16B开销描述不一致，明确字段偏移、CRC、payload上限、分片、重传和幂等规则。
-4. 增强Bus Hound解析脚本：对C0=05 00、全部57响应24B/F9、79/7A帧边界、命令顺序、地址连续性、长度和ACK逐项断言。
-5. 实测非零地址EB读取、写后读回、4KiB/16KiB 7A块、30ms间隔、0x50 ACK速率相位和板内高速误码率。
-6. MCU启动时先读NOR元数据再决定模组正常上电；NTN升级入口必须与MCU OTA未确认/60秒复位逻辑互斥。
-7. UART3升级态必须由现有唯一RX读者切换数据所有权；补充TX_CPLT等待和ORE/FE/PE错误计数。
+## 3. 运行命令
 
-## 4. 后续里程碑建议
+在Step2目录执行：
 
-- M0：关闭硬件波形、改速相位、7A块长和首扇区备份门禁。
-- M1：实现FAL分区、容量强检、元数据双扇区日志、启动恢复和GPIO专用下载接口。
-- M2：实现协议引擎与NUPG CLI，先用四份抓包做离线Mock，再做E31+DSP实板POC。
-- M3：开放NV和二级Boot，完成写后读回、断电恢复、故障注入和循环升级。
-- M4：正式GUI、产线SOP和量产放行。
+```bash
+python "员工2/tools/audit_bushound_step3.py"
+python "员工2/tools/test_audit_bushound_step3.py"
+python "员工2/tools/upgrade_protocol_vectors.py"
+```
 
-本交接仅更新Step2/员工2文档；没有修改员工1/3/5目录，没有修改MCU生产源码，也没有执行实板升级。
+## 4. 元数据和存储设计冻结候选
+
+- `ntn_meta_record_t` 从原方案的252B修正为256B：`rsvd[28]`，CRC位于offset 248，commit位于offset 252。
+- 原 `reserved [0x212000,0x800000)` 拆分为meta A/B、fw_cache、nv_work、4KiB table backup、16KiB progress log和spare，全部4KiB对齐、无重叠。
+- 安装前必须持久化INSTALLING，再允许模组擦除；分区表必须最后写入；掉电后模组保持BootROM并从完整缓存重刷当前组件。
+- 当前方案只承诺“新包缓存完整时可重试安装”，不承诺旧版本自动回滚；只有旧镜像完整备份且容量证明通过后才可开放回滚。
+
+## 5. 引擎开发门禁
+
+MCU/PC升级引擎暂不启动。先关闭非零地址读回、写后读回、板内1.5Mbps、4KiB/16KiB实板写入和掉电恢复P0；然后冻结NUPG v1帧格式与接口，再进入M1/M2编码。
