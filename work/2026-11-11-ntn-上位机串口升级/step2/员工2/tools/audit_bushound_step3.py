@@ -399,6 +399,11 @@ def main() -> int:
     parser.add_argument("--output", type=Path, default=OUT_JSON)
     parser.add_argument("--skip-nv-compile", action="store_true")
     args = parser.parse_args()
+    if not args.skip_nv_compile and compile_nv_xml is None:
+        raise RuntimeError(
+            "NV compiler import failed. Keep step2/员工3/tools/compile_nv_xml_v2.py "
+            "in the repository, or explicitly pass --skip-nv-compile for parser-only audit."
+        )
     step2_dir = args.step2_dir.resolve()
     report = {"audit_date": dt.datetime.now().strftime("%Y-%m-%d"),
               "author": "员工2", "protocol_baseline": "员工3 Step2 V2.0",
