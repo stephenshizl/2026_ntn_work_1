@@ -1,0 +1,305 @@
+=== COM8 R06 Serial Verification Log ===
+Start: 2026-12-10T11:50:55.635124
+Port: COM8 @ 115200 8N1
+Board: V30-EVB-SAMPLE-01
+Expected Version: 1.0.22
+Expected Build ID: 05bee090a8d249d1bae9ab6a060932f8
+============================================================
+[2026-12-10 11:50:57.154] TX: AT+MCUVER?
+[2026-12-10 11:50:57.154] RX:
++MCUVER:{"boot_id":11296,"fw":"V3.0.0","hw":"HC32F460-V2.0","srs":"3.0","ctrl":2,"build":"Dec 10 2026 11:19:12","auth_required":false}
+OK
+------------------------------------------------------------
+[2026-12-10 11:50:57.187] TX: AT+MCUOTASTAT?
+[2026-12-10 11:50:57.187] RX:
++MCUOTASTAT:{"build":"05bee090a8d249d1bae9ab6a060932f8","confirmed":true}
+OK
+------------------------------------------------------------
+[2026-12-10 11:50:57.216] TX: AT+MCUMODE?
+[2026-12-10 11:50:57.216] RX:
++MCUMODE:{"saved":0,"effective":0,"revision":40,"persisted":true}
+OK
+------------------------------------------------------------
+[2026-12-10 11:50:57.244] TX: AT+MCUPWR?
+[2026-12-10 11:50:57.244] RX:
++MCUPWR:{"bt":1,"gps":1,"ntn":1,"ntn_pa":1,"ntn_status":0,"persisted":false}
+OK
+------------------------------------------------------------
+[2026-12-10 11:50:57.271] TX: AT+MCUFLASH?
+[2026-12-10 11:50:57.271] RX:
++MCUFLASH:{"sfud_ready":true,"fal_ready":true,"dev":"norflash0","chip":"BY25Q64ES","jedec":"684017","mf_id":"0x68","type_id":"0x40","cap_id":"0x17","size_known":true,"size_bytes":8388608,"size_kb":8192,"size_mb":8,"sector_bytes":4096}
+OK
+------------------------------------------------------------
+[2026-12-10 11:50:57.314] TX: AT+MCUFLASH=1
+[2026-12-10 11:50:57.314] RX:
++MCUERROR:2
+ERROR
+------------------------------------------------------------
+[2026-12-10 11:50:57.337] TX: AT+MCUPWR=WIFI,1
+[2026-12-10 11:50:57.337] RX:
++MCUERROR:1
+ERROR
+------------------------------------------------------------
+[2026-12-10 11:50:57.360] TX: AT+MCUPWR=BT,2
+[2026-12-10 11:50:57.360] RX:
++MCUERROR:1
+ERROR
+------------------------------------------------------------
+[2026-12-10 11:50:57.383] TX: AT+MCUPWR=BT,00
+[2026-12-10 11:50:57.383] RX:
++MCUERROR:1
+ERROR
+------------------------------------------------------------
+[2026-12-10 11:50:57.406] TX: AT+MCUPWR=NTN, 0
+[2026-12-10 11:50:57.406] RX:
++MCUERROR:1
+ERROR
+------------------------------------------------------------
+[2026-12-10 11:50:57.430] TX: AT+MCUPWR=GPS,-0
+[2026-12-10 11:50:57.430] RX:
++MCUERROR:1
+ERROR
+------------------------------------------------------------
+[2026-12-10 11:50:57.454] TX: AT+MCUPWR=bt,0
+[2026-12-10 11:50:57.454] RX:
++MCUERROR:1
+ERROR
+------------------------------------------------------------
+[2026-12-10 11:50:57.477] TX: at+mcupwr?
+[2026-12-10 11:50:57.477] RX:
+at+mcupwr?ERROR
+------------------------------------------------------------
+[2026-12-10 11:50:59.509] TX: AT+MCUPWR?
+[2026-12-10 11:50:59.509] RX:
++MCUPWR:{"bt":1,"gps":1,"ntn":1,"ntn_pa":1,"ntn_status":0,"persisted":false}
+OK
+------------------------------------------------------------
+[2026-12-10 11:50:59.538] TX: AT+MCUPWR=GPS,0
+[2026-12-10 11:50:59.538] RX:
++MCUAPPLY:{"state":"APPLIED","module":"GPS","power":0,"bt":1,"gps":0,"ntn":1,"persisted":false}
+OK
+------------------------------------------------------------
+[2026-12-10 11:50:59.569] TX: AT+MCUGNSS?
+[2026-12-10 11:50:59.569] RX:
++MCUGNSS:{"configured":false,"constellations":"GPS+BDS+GAL+SBAS+QZSS","valid":false,"age_ms":4294967295,"lat_e7":0,"lon_e7":0,"alt_mm":0,"alt_valid":false,"speed_cm_s":0,"sats":0,"fix_quality":0}
+OK
+------------------------------------------------------------
+[2026-12-10 11:50:59.607] TX: AT+MCUTIME?
+[2026-12-10 11:50:59.607] RX:
++MCUTIME:0,,GNSS,4294967295
+OK
+------------------------------------------------------------
+[2026-12-10 11:50:59.632] TX: AT+MCUPWR=GPS,1
+[2026-12-10 11:50:59.632] RX:
++MCUAPPLY:{"state":"APPLIED","module":"GPS","power":1,"bt":1,"gps":1,"ntn":1,"persisted":false}
+OK
+------------------------------------------------------------
+[2026-12-10 11:50:59.681] TX: AT+MCUPWR=GPS,1
+[2026-12-10 11:50:59.681] RX:
++MCUAPPLY:{"state":"APPLIED","module":"GPS","power":1,"bt":1,"gps":1,"ntn":1,"persisted":false}
+OK
+------------------------------------------------------------
+[2026-12-10 11:51:00.713] TX: AT+MCUGNSS?
+[2026-12-10 11:51:00.713] RX:
++MCUGNSS:{"configured":false,"constellations":"GPS+BDS+GAL+SBAS+QZSS","valid":false,"age_ms":4294967295,"lat_e7":0,"lon_e7":0,"alt_mm":0,"alt_valid":false,"speed_cm_s":0,"sats":0,"fix_quality":0}
+OK
+------------------------------------------------------------
+[2026-12-10 11:51:01.752] TX: AT+MCUGNSS?
+[2026-12-10 11:51:01.752] RX:
++MCUGNSS:{"configured":false,"constellations":"GPS+BDS+GAL+SBAS+QZSS","valid":false,"age_ms":4294967295,"lat_e7":0,"lon_e7":0,"alt_mm":0,"alt_valid":false,"speed_cm_s":0,"sats":0,"fix_quality":0}
+OK
+------------------------------------------------------------
+[2026-12-10 11:51:02.791] TX: AT+MCUGNSS?
+[2026-12-10 11:51:02.791] RX:
++MCUGNSS:{"configured":false,"constellations":"GPS+BDS+GAL+SBAS+QZSS","valid":false,"age_ms":4294967295,"lat_e7":0,"lon_e7":0,"alt_mm":0,"alt_valid":false,"speed_cm_s":0,"sats":0,"fix_quality":0}
+OK
+------------------------------------------------------------
+[2026-12-10 11:51:03.831] TX: AT+MCUGNSS?
+[2026-12-10 11:51:03.831] RX:
++MCUGNSS:{"configured":true,"constellations":"GPS+BDS+GAL+SBAS+QZSS","valid":false,"age_ms":4294967295,"lat_e7":0,"lon_e7":0,"alt_mm":0,"alt_valid":false,"speed_cm_s":0,"sats":0,"fix_quality":0}
+OK
+------------------------------------------------------------
+[2026-12-10 11:51:03.869] TX: AT+MCUPWR=GPS,0
+[2026-12-10 11:51:03.869] RX:
++MCUAPPLY:{"state":"APPLIED","module":"GPS","power":0,"bt":1,"gps":0,"ntn":1,"persisted":false}
+OK
+------------------------------------------------------------
+[2026-12-10 11:51:03.899] TX: AT+MCUPWR=GPS,1
+[2026-12-10 11:51:03.899] RX:
++MCUAPPLY:{"state":"APPLIED","module":"GPS","power":1,"bt":1,"gps":1,"ntn":1,"persisted":false}
+OK
+------------------------------------------------------------
+[2026-12-10 11:51:04.951] TX: AT+MCUGNSS?
+[2026-12-10 11:51:04.951] RX:
++MCUGNSS:{"configured":false,"constellations":"GPS+BDS+GAL+SBAS+QZSS","valid":false,"age_ms":4294967295,"lat_e7":0,"lon_e7":0,"alt_mm":0,"alt_valid":false,"speed_cm_s":0,"sats":0,"fix_quality":0}
+OK
+------------------------------------------------------------
+[2026-12-10 11:51:05.991] TX: AT+MCUGNSS?
+[2026-12-10 11:51:05.991] RX:
++MCUGNSS:{"configured":false,"constellations":"GPS+BDS+GAL+SBAS+QZSS","valid":false,"age_ms":4294967295,"lat_e7":0,"lon_e7":0,"alt_mm":0,"alt_valid":false,"speed_cm_s":0,"sats":0,"fix_quality":0}
+OK
+------------------------------------------------------------
+[2026-12-10 11:51:07.031] TX: AT+MCUGNSS?
+[2026-12-10 11:51:07.031] RX:
++MCUGNSS:{"configured":false,"constellations":"GPS+BDS+GAL+SBAS+QZSS","valid":false,"age_ms":4294967295,"lat_e7":0,"lon_e7":0,"alt_mm":0,"alt_valid":false,"speed_cm_s":0,"sats":0,"fix_quality":0}
+OK
+------------------------------------------------------------
+[2026-12-10 11:51:08.070] TX: AT+MCUGNSS?
+[2026-12-10 11:51:08.070] RX:
++MCUGNSS:{"configured":true,"constellations":"GPS+BDS+GAL+SBAS+QZSS","valid":false,"age_ms":4294967295,"lat_e7":0,"lon_e7":0,"alt_mm":0,"alt_valid":false,"speed_cm_s":0,"sats":0,"fix_quality":0}
+OK
+------------------------------------------------------------
+[2026-12-10 11:51:08.109] TX: AT+MCUPWR=NTN,0
+[2026-12-10 11:51:08.109] RX:
++MCUAPPLY:{"state":"APPLIED","module":"NTN","power":0,"bt":1,"gps":1,"ntn":0,"persisted":false}
+OK
+------------------------------------------------------------
+[2026-12-10 11:51:08.139] TX: AT
+[2026-12-10 11:51:08.139] RX:
++MCUERROR:5
+ERROR
+------------------------------------------------------------
+[2026-12-10 11:51:08.162] TX: AT+MCUPWR=NTN,1
+[2026-12-10 11:51:08.162] RX:
++MCUAPPLY:{"state":"APPLIED","module":"NTN","power":1,"bt":1,"gps":1,"ntn":1,"persisted":false}
+OK
+------------------------------------------------------------
+[2026-12-10 11:51:09.293] TX: AT
+[2026-12-10 11:51:09.293] RX:
+RDY
+------------------------------------------------------------
+[2026-12-10 11:51:12.313] TX: AT
+[2026-12-10 11:51:12.313] RX:
+ATOK
+------------------------------------------------------------
+[2026-12-10 11:51:14.349] TX: AT+MCUPWR=BT,0
+[2026-12-10 11:51:14.349] RX:
++MCUAPPLY:{"state":"APPLIED","module":"BT","power":0,"bt":0,"gps":1,"ntn":1,"persisted":false}
+OK
+------------------------------------------------------------
+[2026-12-10 11:51:14.379] TX: AT+MCUPWR?
+[2026-12-10 11:51:14.379] RX:
++MCUPWR:{"bt":0,"gps":1,"ntn":1,"ntn_pa":1,"ntn_status":0,"persisted":false}
+OK
+------------------------------------------------------------
+[2026-12-10 11:51:14.408] TX: AT+MCUPWR=BT,1
+[2026-12-10 11:51:14.408] RX:
++MCUAPPLY:{"state":"APPLIED","module":"BT","power":1,"bt":1,"gps":1,"ntn":1,"persisted":false}
+OK
+------------------------------------------------------------
+[2026-12-10 11:51:14.439] TX: AT+MCUPWR?
+[2026-12-10 11:51:14.439] RX:
++MCUPWR:{"bt":1,"gps":1,"ntn":1,"ntn_pa":1,"ntn_status":0,"persisted":false}
+OK
+------------------------------------------------------------
+[2026-12-10 11:51:14.467] TX: AT+MCUMODE=1
+[2026-12-10 11:51:14.467] RX:
++MCUAPPLY:{"state":"APPLIED","rev":41,"mode":1,"persisted":true}
+OK
+------------------------------------------------------------
+[2026-12-10 11:51:17.130] TX: AT+MCUCFG=1
+[2026-12-10 11:51:17.130] RX:
++MCUAPPLY:{"state":"APPLIED","pc_config":true}
+OK
+------------------------------------------------------------
+[2026-12-10 11:51:17.155] TX: AT+MCUFLASH?
+[2026-12-10 11:51:17.155] RX:
++MCUFLASH:{"sfud_ready":true,"fal_ready":true,"dev":"norflash0","chip":"BY25Q64ES","jedec":"684017","mf_id":"0x68","type_id":"0x40","cap_id":"0x17","size_known":true,"size_bytes":8388608,"size_kb":8192,"size_mb":8,"sector_bytes":4096}
+OK
+------------------------------------------------------------
+[2026-12-10 11:51:17.197] TX: AT+MCUPWR=BT,0
+[2026-12-10 11:51:17.197] RX:
++MCUAPPLY:{"state":"APPLIED","module":"BT","power":0,"bt":0,"gps":1,"ntn":1,"persisted":false}
+OK
+------------------------------------------------------------
+[2026-12-10 11:51:17.227] TX: AT+MCUPWR?
+[2026-12-10 11:51:17.227] RX:
++MCUPWR:{"bt":0,"gps":1,"ntn":1,"ntn_pa":1,"ntn_status":0,"persisted":false}
+OK
+------------------------------------------------------------
+[2026-12-10 11:51:17.255] TX: AT+MCUPWR=BT,1
+[2026-12-10 11:51:17.255] RX:
++MCUAPPLY:{"state":"APPLIED","module":"BT","power":1,"bt":1,"gps":1,"ntn":1,"persisted":false}
+OK
+------------------------------------------------------------
+[2026-12-10 11:51:17.287] TX: AT+MCUPWR?
+[2026-12-10 11:51:17.287] RX:
++MCUPWR:{"bt":1,"gps":1,"ntn":1,"ntn_pa":1,"ntn_status":0,"persisted":false}
+OK
+------------------------------------------------------------
+[2026-12-10 11:51:17.315] TX: AT+MCUPWR=GPS,0
+[2026-12-10 11:51:17.315] RX:
++MCUAPPLY:{"state":"APPLIED","module":"GPS","power":0,"bt":1,"gps":0,"ntn":1,"persisted":false}
+OK
+------------------------------------------------------------
+[2026-12-10 11:51:17.345] TX: AT+MCUPWR?
+[2026-12-10 11:51:17.345] RX:
++MCUPWR:{"bt":1,"gps":0,"ntn":1,"ntn_pa":1,"ntn_status":0,"persisted":false}
+OK
+------------------------------------------------------------
+[2026-12-10 11:51:17.374] TX: AT+MCUPWR=GPS,1
+[2026-12-10 11:51:17.374] RX:
++MCUAPPLY:{"state":"APPLIED","module":"GPS","power":1,"bt":1,"gps":1,"ntn":1,"persisted":false}
+OK
+------------------------------------------------------------
+[2026-12-10 11:51:17.424] TX: AT+MCUPWR?
+[2026-12-10 11:51:17.424] RX:
++MCUPWR:{"bt":1,"gps":1,"ntn":1,"ntn_pa":1,"ntn_status":0,"persisted":false}
+OK
+------------------------------------------------------------
+[2026-12-10 11:51:17.453] TX: AT+MCUPWR=NTN,0
+[2026-12-10 11:51:17.453] RX:
++MCUAPPLY:{"state":"APPLIED","module":"NTN","power":0,"bt":1,"gps":1,"ntn":0,"persisted":false}
+OK
+------------------------------------------------------------
+[2026-12-10 11:51:17.484] TX: AT+MCUPWR?
+[2026-12-10 11:51:17.484] RX:
++MCUPWR:{"bt":1,"gps":1,"ntn":0,"ntn_pa":0,"ntn_status":0,"persisted":false}
+OK
+------------------------------------------------------------
+[2026-12-10 11:51:17.512] TX: AT+MCUPWR=NTN,1
+[2026-12-10 11:51:17.512] RX:
++MCUAPPLY:{"state":"APPLIED","module":"NTN","power":1,"bt":1,"gps":1,"ntn":1,"persisted":false}
+OK
+------------------------------------------------------------
+[2026-12-10 11:51:17.643] TX: AT+MCUPWR?
+[2026-12-10 11:51:17.643] RX:
++MCUPWR:{"bt":1,"gps":1,"ntn":1,"ntn_pa":1,"ntn_status":0,"persisted":false}
+OK
+------------------------------------------------------------
+[2026-12-10 11:51:17.671] TX: AT+MCUCFG=0
+[2026-12-10 11:51:17.671] RX:
++MCUAPPLY:{"state":"APPLIED","pc_config":false}
+OK
+------------------------------------------------------------
+[2026-12-10 11:51:20.298] TX: AT+MCUCFG=1
+[2026-12-10 11:51:20.298] RX:
++MCUAPPLY:{"state":"APPLIED","pc_config":true}
+OK
+------------------------------------------------------------
+[2026-12-10 11:51:20.324] TX: AT+MCUMODE=0
+[2026-12-10 11:51:20.324] RX:
++MCUAPPLY:{"state":"APPLIED","rev":42,"mode":0,"persisted":true}
+OK
+------------------------------------------------------------
+[2026-12-10 11:51:20.388] TX: AT+MCUPWR=GPS,0
+[2026-12-10 11:51:20.388] RX:
++MCUAPPLY:{"state":"APPLIED","module":"GPS","power":0,"bt":1,"gps":0,"ntn":1,"persisted":false}
+OK
+------------------------------------------------------------
+[2026-12-10 11:51:21.418] TX: AT+MCUREBOOT
+[2026-12-10 11:51:21.418] RX:
++MCUREBOOT:{"state":"REBOOTING","delay_ms":500}
+OK
+------------------------------------------------------------
+[2026-12-10 11:51:24.945] TX: AT+MCUPWR?
+[2026-12-10 11:51:24.945] RX:
++MCUPWR:{"bt":1,"gps":1,"ntn":1,"ntn_pa":1,"ntn_status":0,"persisted":false}
+OK
+------------------------------------------------------------
+[2026-12-10 11:51:24.973] TX: AT+MCUOTASTAT?
+[2026-12-10 11:51:24.973] RX:
++MCUOTASTAT:{"build":"05bee090a8d249d1bae9ab6a060932f8","confirmed":true}
+OK
+------------------------------------------------------------
+ALL R06 COM8 BASIC SERIAL CHECKS PASSED!

@@ -1,0 +1,54 @@
+Ran list output directory and check git status
+Analyzed HC32F460无SWD整机固件升级安全架构与实施规划_V2.1_20261120_员工3.md:L1-320
+Analyzed HC32F460无SWD整机固件升级安全架构与实施规划_V2.0_20261120_员工3.md:L1-320
+Analyzed HC32F460无SWD整机固件升级安全架构与实施规划_V2.1_20261120_员工3.md:L321-460
+Analyzed HC32F460无SWD整机固件升级安全架构与实施规划_V2.0_20261120_员工3.md:L321-579
+Analyzed HC32F460安全启动避坑验证与核心参考实现_V2.1_20261120_员工3.md:L1-250
+Analyzed HC32F460安全启动避坑验证与核心参考实现_V2.1_20261120_员工3.md:L650-710
+Analyzed HC32F460安全启动避坑验证与核心参考实现_V2.1_20261120_员工3.md:L251-650
+Ran verify exact PVD1 DDL macros in hc32_ll_pwc.h
+Ran check actual PVD/LVD macro names in hc32_ll_pwc.h
+Ran verify all DDL Rev 3.3.0 function signatures in headers
+Ran verify LL_PERIPH_* unlock macros in hc32_ll.h
+Ran check PWC_PVD/LVD references across existing 员工3 docs
+Ran verify remaining DDL Rev 3.3.0 constants in headers
+Edited HC32F460安全启动避坑验证与核心参考实现_V2.0_20261120_员工3.md
+Edited HC32F460安全启动避坑验证与核心参考实现_V2.0_20261120_员工3.md
+Edited HC32F460安全启动避坑验证与核心参考实现_V2.1_20261120_员工3.md
+Edited HC32F460安全启动避坑验证与核心参考实现_V2.1_20261120_员工3.md
+Created HC32F460无SWD整机固件升级安全架构与综合实施报告_V2.2_20261120_员工3.md
+Ran verify output files, repo cleanliness, and markdown formatting
+
+已按“项目可开源 + 保留原宽松许可极简方案作为参考 + 综合输出一份完整报告”的要求，将全部核查结论、双路线权衡、安全架构、避坑实现与实施规划整合输出至综合定稿报告，并同步保留两套路线的原始分册供查阅：
+
+### 交付文档（员工3）
+
+- **主报告（综合定稿）**：[HC32F460无SWD整机固件升级安全架构与综合实施报告_V2.2_20261120_员工3.md](file:///F:/work-2026/2026-9-9-智联安铱星NTN物联网智能终端/work/2026-11-19-网页传口mcu升级/员工3/HC32F460无SWD整机固件升级安全架构与综合实施报告_V2.2_20261120_员工3.md)
+- **保留参考分册（路线 A：开源 QBoot 引擎融合版）**：
+  - [HC32F460无SWD整机固件升级安全架构与实施规划_V2.1_20261120_员工3.md](file:///F:/work-2026/2026-9-9-智联安铱星NTN物联网智能终端/work/2026-11-19-网页传口mcu升级/员工3/HC32F460无SWD整机固件升级安全架构与实施规划_V2.1_20261120_员工3.md)
+  - [HC32F460安全启动避坑验证与核心参考实现_V2.1_20261120_员工3.md](file:///F:/work-2026/2026-9-9-智联安铱星NTN物联网智能终端/work/2026-11-19-网页传口mcu升级/员工3/HC32F460安全启动避坑验证与核心参考实现_V2.1_20261120_员工3.md)
+- **保留参考分册（路线 B：去壳极简全宽松许可版，无 QBoot）**：
+  - [HC32F460无SWD整机固件升级安全架构与实施规划_V2.0_20261120_员工3.md](file:///F:/work-2026/2026-9-9-智联安铱星NTN物联网智能终端/work/2026-11-19-网页传口mcu升级/员工3/HC32F460无SWD整机固件升级安全架构与实施规划_V2.0_20261120_员工3.md)
+  - [HC32F460安全启动避坑验证与核心参考实现_V2.0_20261120_员工3.md](file:///F:/work-2026/2026-9-9-智联安铱星NTN物联网智能终端/work/2026-11-19-网页传口mcu升级/员工3/HC32F460安全启动避坑验证与核心参考实现_V2.0_20261120_员工3.md)
+
+---
+
+### 核心综合结论速览
+
+1. **95% 核心安全底座完全统一（路线无关）**：
+   - **信任根硬件闭环**：针对 HC32F460 开 L1/L2 后**硬件仅锁扇区 0/1（16 KiB）和扇区 63（8 KiB）**的盲区，划分 `16 KiB ER_BL1_ROT`（硬件锁，含向量表/ICG/2× 公钥/`BL2_SHA256`）上电 `< 3 ms` 以片上 `CM_HASH` 校验 `48 KiB ER_BL2_MAIN`，闭环保护全片 512 KiB。
+   - **跳转与片内 Flash 加固**：淘汰残缺的 `qboot_hc32f460.c` 及存在绕过/窗口清零双漏洞的未鉴权“复位后跳转”，采用 **16 MHz HRC 无 PLL Boot + 加固直接干净跳转**（全清 128 路 `INTC_SELx`、16 路 `VSSEL`、5 组 144 路 NVIC、EFM Cache）；刷写全程关 Cache + 硬件回读编程 `EFM_ProgramWordReadBack` + `EFM_CacheRamReset` + 窗口 `[0x10000, 0x7DFFC]` + 修复 App `board.c` 末尾 EFM 回锁（原 `drv_common.c:79` 解锁后从未回锁）。
+   - **供电、看门狗与串口 5-Bug 修复**：`ICG1 BOR Level 3 (2.3–2.51 V)` 叠加软件 **`PWC_LVD_CH1 / PWC_LVD_THRESHOLD_LVL6`（2.85 V，已对照本工程 `hc32_ll_pwc.h` 实核修正 API 宏名）** 守住 BY25Q64ES 2.70 V 下限；WDT 归 App 独占、SWDT 由 ICG0 硬件自启（23.8–29.1 s）；拷贝独立 `ota_ymodem.c` 根治 RT-Thread `ymodem.c` 全部 5 处 Bug（含 19200 拆包毁块 0、`CAN` 假死与等待不喂 SWDT）；App 同步升级 `AT+MCUCAP?` 与前两稿漏检的现存 **`AT+MCUUPG?`**。
+   - **量产保护**：推荐默认开启 HC32F460 **Level 2**（`0x414` + `0x0317FFE0=0`，等同 STM32 RDP L1，关 SWD/ISP、锁扇区 0/1/63、全擦可返修）；选 L1 须严格先写 96 位密码再写 `0x0317FFE0=0`。
+
+2. **两条解包路线客观对比（P0 决策 D0 二选一，代码差异仅收敛在安装引擎和打包开关）**：
+
+| 维度 | 路线 A：开源 QBoot 解包引擎库版（推荐主选） | 路线 B：去壳极简全宽松许可版（保留参考） |
+| :--- | :--- | :--- |
+| **许可与合规** | LGPL-2.1（开源 Boot 即可合规，兼容芯片 L1/L2 读保护）+ MIT FastLZ/HPatchLite | 100% Apache-2.0 / BSD / MIT（开源或日后商业闭源均零义务） |
+| **Boot 体积** | 约 46–56 KiB（`-Os` 目标 ≤ 52 KiB，含 FastLZ） | 约 38–48 KiB（`-Os` 目标 ≤ 48 KiB，余量最宽裕） |
+| **核心优势** | “去头去尾、保留引擎”直接复用 RBL + **MIT FastLZ（704 B，二期 BLE 提速 45% 至 ~18–22 s）** + 预留 **MIT HPatchLite（远期卫星差分）** | 无 96 B RBL 二次套壳，一期实现路径最短、代码审计面最小，保留跨产品线闭源弹性（也可单独挂 MIT FastLZ） |
+
+3. **P0 首日最高优先级核查**：原理图第 5 页 U6 为 48 脚 QFN48（与 Keil 目标 `HC32F460PETB` 封装不同），需在 P0 首日核对实板丝印并实测扇区 62（`0x7C000`）读写，确认实物为 **512 KiB `HC32F460JEUA`** 而非 256 KiB `JCTA`。
+
+（已核查本地 `rt-thread` 仓库 `git status` 完全干净，未改动任何业务源码。）

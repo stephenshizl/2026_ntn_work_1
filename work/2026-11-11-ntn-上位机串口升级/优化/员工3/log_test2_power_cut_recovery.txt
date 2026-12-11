@@ -1,0 +1,72 @@
+﻿=== PART A: PARTITION TABLE ERASED, HALTED AT 0x000457E6 ===
+[20:43:26] [COM8] [+0.00s] AT+MCUNTNUPG?
+[20:43:26] [COM8] [+0.06s] Capability: {"target":"ST1000","supported":true,"wire":4,"max_baud":230400,"deflate":true,"window":2,"storage_ready":true,"cache_bytes":3141632,"recovery":false}
+[20:43:26] [COM8] [+0.22s] Prepared package (V00_R005_CA033): raw=2700860 B -> wire=1564113 B (compressed=true) in 0.16s
+[20:43:26] [COM8] [+0.22s] AT+MCUNTNUPG=ENTER
+[20:43:26] [COM8] [+0.30s] Using user-selected baud rate 115200 bps for Stage 1
+[20:43:26] [COM8] [+0.38s] Stage1 [phase=2 state=6]: 0/2700860 B (0%)
+[20:43:31] [COM8] [+5.04s] Stage1 [phase=2 state=2]: 2700860/2700860 B (100%)
+[20:43:31] [COM8] [+5.04s] === STAGE 1 (CACHE UPLOAD + NOR SHA-256) COMPLETE in 4.74s ===
+[20:43:31] [COM8] [+5.10s] Stage2 [phase=2 state=2 busy=true]: 0/2700860 B (0%)
+[20:43:36] [COM8] [+9.78s] Stage2 [phase=1 state=2 busy=true]: 0/2700860 B (0%)
+[20:43:38] [COM8] [+12.11s] Stage2 [phase=3 state=3 busy=true]: 0/2700860 B (0%)
+[20:43:39] [JLINK] HW BP armed at 0x000457E6 (waiting for program_table page 0 write)
+[20:43:49] [COM8] [+23.29s] Stage2 [phase=3 state=3 busy=true]: 270336/2700860 B (10%)
+[20:43:55] [COM8] [+28.89s] Stage2 [phase=3 state=3 busy=true]: 557056/2700860 B (20%)
+[20:44:00] [COM8] [+34.03s] Stage2 [phase=3 state=3 busy=true]: 823296/2700860 B (30%)
+[20:44:05] [COM8] [+39.15s] Stage2 [phase=3 state=3 busy=true]: 1089536/2700860 B (40%)
+[20:44:10] [COM8] [+44.27s] Stage2 [phase=3 state=3 busy=true]: 1351680/2700860 B (50%)
+[20:44:16] [COM8] [+49.86s] Stage2 [phase=3 state=3 busy=true]: 1646592/2700860 B (60%)
+[20:44:21] [COM8] [+54.99s] Stage2 [phase=3 state=3 busy=true]: 1904640/2700860 B (70%)
+[20:44:26] [COM8] [+60.10s] Stage2 [phase=3 state=3 busy=true]: 2174976/2700860 B (80%)
+[20:44:31] [COM8] [+65.23s] Stage2 [phase=3 state=3 busy=true]: 2433024/2700860 B (90%)
+[20:44:32] [JLINK] HIT stop=T05thread:0000DEAD; PC=0x67FFFC70 R0=0x246 R1=0x67FFFC70
+Traceback (most recent call last):
+  File "C:\Users\stephen\.gemini\antigravity\brain\2d2791d3-14f8-46fb-a3cf-1e60000ac11f\scratch\jlink_bp_inject.py", line 132, in <module>
+    main()
+  File "C:\Users\stephen\.gemini\antigravity\brain\2d2791d3-14f8-46fb-a3cf-1e60000ac11f\scratch\jlink_bp_inject.py", line 120, in main
+    assert gdb.cmd(f"z1,{addr},2") == "OK"
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+[20:44:33] [COM8] [+66.62s] Stage2 [phase=4 state=3 busy=true]: 2503207/2700860 B (92%)
+[20:44:35] [COM8] [+68.96s] Stage2 [phase=5 state=3 busy=true]: 2577726/2700860 B (95%)
+[20:44:38] [COM8] [+71.74s] Stage2 [phase=6 state=3 busy=true]: 2700348/2700860 B (99%)
+[20:44:48] [COM8] [+82.20s] ERROR txBytes=3820 rxBytes=6198: NtnResponseTimeout [Error]: 绛夊緟 MCU 鍗囩骇鍗忚鍝嶅簲瓒呮椂 (STATUS)
+[20:44:48] [COM8]     at NtnUpgradeSession.exchange (file:///F:/work-2026/work_code/ntn_pc/src/ntn-upgrade.js:408:11)
+[20:44:48] [COM8]     at async NtnUpgradeSession.wait (file:///F:/work-2026/work_code/ntn_pc/src/ntn-upgrade.js:423:22)
+[20:44:48] [COM8]     at async NtnUpgradeSession.install (file:///F:/work-2026/work_code/ntn_pc/src/ntn-upgrade.js:595:20)
+[20:44:48] [COM8]     at async file:///C:/Users/stephen/.gemini/antigravity/brain/2d2791d3-14f8-46fb-a3cf-1e60000ac11f/scratch/verify_com8_e2e.mjs:241:5
+[ERROR] Timed out waiting for 0x000457E6 breakpoint hit
+
+[JLINK VERIFY]
+PC = 000457E6
+R0 = 00000032
+R1 = 00000000
+Debug session closed; target halted pending physical power-off.
+
+=== PART B: POWER ON -> RECOVERY=TRUE -> NOR CACHE RECOVERY ===
+[+0.00s] AT+MCUNTNUPG?
+[+0.07s] Capability: {"target":"ST1000","supported":true,"wire":4,"max_baud":230400,"deflate":true,"window":2,"storage_ready":true,"cache_bytes":3141632,"recovery":true}
+[+0.07s] AT+MCUNTNUPG=ENTER
+[+0.16s] Skipping Stage 1 (recover); proceeding directly to Stage 2 install
+[+0.22s] Stage2 [phase=2 state=4 busy=true]: 0/2700860 B (0%)
+[+4.87s] Stage2 [phase=1 state=4 busy=true]: 0/2700860 B (0%)
+[+6.72s] Stage2 [phase=3 state=3 busy=true]: 0/2700860 B (0%)
+[+17.90s] Stage2 [phase=3 state=3 busy=true]: 282624/2700860 B (10%)
+[+23.01s] Stage2 [phase=3 state=3 busy=true]: 552960/2700860 B (20%)
+[+28.12s] Stage2 [phase=3 state=3 busy=true]: 823296/2700860 B (30%)
+[+33.25s] Stage2 [phase=3 state=3 busy=true]: 1093632/2700860 B (40%)
+[+38.36s] Stage2 [phase=3 state=3 busy=true]: 1363968/2700860 B (50%)
+[+43.50s] Stage2 [phase=3 state=3 busy=true]: 1634304/2700860 B (60%)
+[+48.63s] Stage2 [phase=3 state=3 busy=true]: 1904640/2700860 B (70%)
+[+53.79s] Stage2 [phase=3 state=3 busy=true]: 2174976/2700860 B (80%)
+[+58.91s] Stage2 [phase=3 state=3 busy=true]: 2437120/2700860 B (90%)
+[+60.37s] Stage2 [phase=4 state=3 busy=true]: 2503207/2700860 B (92%)
+[+62.27s] Stage2 [phase=5 state=3 busy=true]: 2577726/2700860 B (95%)
+[+65.51s] Stage2 [phase=8 state=4 busy=true]: 2700860/2700860 B (100%)
+[+67.84s] Stage2 [phase=8 state=6 busy=false]: 2700860/2700860 B (100%)
+[+67.84s] === STAGE 2 (MS150 ERASE + WRITE + 100% READBACK + REBOOT CGMR) COMPLETE in 67.68s ===
+[+67.87s] === FULL END-TO-END UPGRADE PASS: upload=0.00s, install=67.68s, total=67.87s ===
+
+[POST-RECOVERY AT CHECK]
+  +MCUOTASTAT:{"build":"ba12601ce41a2f3e628b8325ec95f7e4","confirmed":true}  OK    +MCUNTNUPG:{"target":"ST1000","supported":true,"wire":4,"max_baud":230400,"deflate":true,"window":2,"storage_ready":true,"cache_bytes":3141632,"recovery":false}  OK  AT+CGMR firmware:V00_R005_CA033  hardware:  rfe:    OK  

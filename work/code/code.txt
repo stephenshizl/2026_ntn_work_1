@@ -1,4 +1,4 @@
-ntn_web_app  分支:boot_fix
-ntn_android_app 分支:main
-hc32f460_rtthread_ntn 分支: work_v1_boot_fix
-ble_ac6323a_ntn 分支：master
+ntn_web_app  分支:boot_fix https://github.com/stephenshizl/ntn_web_app.git
+ntn_android_app 分支:main  https://github.com/stephenshizl/ntn_android_app.git
+hc32f460_rtthread_ntn 分支: work_v1_boot_fix https://github.com/stephenshizl/hc32f460_rtthread_ntn.git
+ble_ac6323a_ntn 分支：master https://github.com/stephenshizl/fw-AC63_BT_SDK.git

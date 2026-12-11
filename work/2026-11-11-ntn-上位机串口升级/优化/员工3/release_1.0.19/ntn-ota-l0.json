@@ -1,0 +1,33 @@
+{
+  "layout": 1,
+  "app_version": "1.0.19",
+  "build_id": "ba12601ce41a2f3e628b8325ec95f7e4",
+  "public_key_sha256": "6207a795aa1da7c9106e79d785d344919badcaa50ef5e93a9afe7077ee54de6d",
+  "icg": "66efdffffffefbffffffffffffffffffffffffffffffffffffffffffffffffff",
+  "onchip": [
+    {
+      "name": "bl1",
+      "offset": 0,
+      "size": 8900,
+      "sha256": "1d250d6edf2a99de81161af09ead34a4c8d491390645dab76c7caec211b21276"
+    },
+    {
+      "name": "bl2",
+      "offset": 16384,
+      "size": 114688,
+      "sha256": "82efb9f6e14db5b3817056cdba2702b5f45595480c83669bcfcec9ef1efaa999"
+    },
+    {
+      "name": "primary",
+      "offset": 131072,
+      "size": 385024,
+      "sha256": "ca596ccea10ad400e86fff410fe2a589b42fcae98d0e9b996d907d90ed2ff672"
+    }
+  ],
+  "nor": {
+    "file": "factory.signed.bin",
+    "offset": 524288,
+    "size": 247571,
+    "sha256": "1150045b33272905c3b8c955c9ae5bd036a98fc936469d1bff0d2d854dafa629"
+  }
+}

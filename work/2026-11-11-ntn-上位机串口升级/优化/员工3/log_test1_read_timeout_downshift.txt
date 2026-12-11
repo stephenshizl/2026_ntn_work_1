@@ -1,0 +1,35 @@
+[20:41:13] [COM8] [+0.00s] AT+MCUNTNUPG?
+[20:41:13] [COM8] [+0.07s] Capability: {"target":"ST1000","supported":true,"wire":4,"max_baud":230400,"deflate":true,"window":2,"storage_ready":true,"cache_bytes":3141632,"recovery":false}
+[20:41:14] [COM8] [+0.22s] Prepared package (V00_R005_CA033): raw=2700860 B -> wire=1564113 B (compressed=true) in 0.15s
+[20:41:14] [COM8] [+0.22s] AT+MCUNTNUPG=ENTER
+[20:41:14] [COM8] [+0.27s] Using user-selected baud rate 115200 bps for Stage 1
+[20:41:14] [COM8] [+0.35s] Stage1 [phase=2 state=6]: 0/2700860 B (0%)
+[20:41:18] [COM8] [+5.05s] Stage1 [phase=2 state=2]: 2700860/2700860 B (100%)
+[20:41:18] [COM8] [+5.05s] === STAGE 1 (CACHE UPLOAD + NOR SHA-256) COMPLETE in 4.77s ===
+[20:41:18] [COM8] [+5.11s] Stage2 [phase=2 state=2 busy=true]: 0/2700860 B (0%)
+[20:41:23] [COM8] [+9.76s] Stage2 [phase=1 state=2 busy=true]: 0/2700860 B (0%)
+[20:41:25] [COM8] [+12.08s] Stage2 [phase=3 state=3 busy=true]: 0/2700860 B (0%)
+[20:41:26] [JLINK] HW BP armed at 0x00040376 (waiting for R0==0x100)
+[20:41:31] [JLINK] HIT PC=0x00040376 R0=0x100 -> injecting R0=0
+[20:41:31] [COM8] [+18.16s] Stage2 [phase=1 state=3 busy=true]: 0/2700860 B (0%)
+[20:41:32] [JLINK] BP cleared and resumed target
+[20:41:34] [COM8] [+20.50s] Stage2 [phase=3 state=3 busy=true]: 0/2700860 B (0%)
+[20:41:44] [COM8] [+30.30s] Stage2 [phase=3 state=3 busy=true]: 278528/2700860 B (10%)
+[20:41:52] [COM8] [+38.70s] Stage2 [phase=3 state=3 busy=true]: 544768/2700860 B (20%)
+[20:42:00] [COM8] [+47.10s] Stage2 [phase=3 state=3 busy=true]: 811008/2700860 B (30%)
+[20:42:09] [COM8] [+55.49s] Stage2 [phase=3 state=3 busy=true]: 1081344/2700860 B (40%)
+[20:42:17] [COM8] [+63.87s] Stage2 [phase=3 state=3 busy=true]: 1351680/2700860 B (50%)
+[20:42:26] [COM8] [+72.27s] Stage2 [phase=3 state=3 busy=true]: 1622016/2700860 B (60%)
+[20:42:34] [COM8] [+81.13s] Stage2 [phase=3 state=3 busy=true]: 1904640/2700860 B (70%)
+[20:42:43] [COM8] [+89.52s] Stage2 [phase=3 state=3 busy=true]: 2170880/2700860 B (80%)
+[20:42:51] [COM8] [+97.92s] Stage2 [phase=3 state=3 busy=true]: 2437120/2700860 B (90%)
+[20:42:54] [COM8] [+100.26s] Stage2 [phase=4 state=3 busy=true]: 2503207/2700860 B (92%)
+[20:42:56] [COM8] [+103.05s] Stage2 [phase=5 state=3 busy=true]: 2577726/2700860 B (95%)
+[20:43:01] [COM8] [+107.70s] Stage2 [phase=7 state=4 busy=true]: 2700860/2700860 B (100%)
+[20:43:01] [COM8] [+108.16s] Stage2 [phase=8 state=5 busy=true]: 2700860/2700860 B (100%)
+[20:43:03] [COM8] [+110.03s] Stage2 [phase=8 state=6 busy=false]: 2700860/2700860 B (100%)
+[20:43:03] [COM8] [+110.03s] === STAGE 2 (MS150 ERASE + WRITE + 100% READBACK + REBOOT CGMR) COMPLETE in 104.99s ===
+[20:43:03] [COM8] [+110.06s] === FULL END-TO-END UPGRADE PASS: upload=4.77s, install=104.99s, total=110.06s ===
+
+[POST-TEST1 AT CHECK]
+  +MCUNTNUPG:{"target":"ST1000","supported":true,"wire":4,"max_baud":230400,"deflate":true,"window":2,"storage_ready":true,"cache_bytes":3141632,"recovery":false}  OK  
