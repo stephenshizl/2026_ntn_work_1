@@ -1,0 +1,53 @@
+{
+  "inventory_generated_at_utc": "2026-11-11T08:01:29.777888+00:00",
+  "logs": [
+    {
+      "file": "F:\\work-2026\\2026-9-9-智联安铱星NTN物联网智能终端\\ms150-升级工具\\MCDT_5.4_Deploy_20260702_150214\\mlink\\log\\E31\\_2026-11-11_11_48_04.444.log",
+      "snapshot": null,
+      "bytes": 5338478,
+      "sha256": "6a7a83ab6f09ea3d9d617be1e8182a772d18a72e5e57180e255e361367cc7cfa",
+      "first_time": "2026-11-11 11:48:04.444",
+      "last_time": "2026-11-11 12:49:55.553",
+      "lines": 39492
+    },
+    {
+      "file": "F:\\work-2026\\2026-9-9-智联安铱星NTN物联网智能终端\\ms150-升级工具\\MCDT_5.4_Deploy_20260702_150214\\mlink\\log\\E31\\SHARK-NTN_E31_CHIP_ST1000_V00-R005-CA034_20261104111216_2026-11-11_14_30_01.544.log",
+      "snapshot": null,
+      "bytes": 51230265,
+      "sha256": "637effbabcf1a97d5742b081435a7ffe6b415dbd6f1ddb3bbf3b6f236fbc189a",
+      "first_time": "2026-11-11 14:30:01.544",
+      "last_time": "2026-11-11 14:51:23.436",
+      "lines": 355052
+    },
+    {
+      "file": "F:\\work-2026\\2026-9-9-智联安铱星NTN物联网智能终端\\ms150-升级工具\\MCDT_5.4_Deploy_20260702_150214\\mlink\\log\\E31\\SHARK-NTN_E31_CHIP_ST1000_V00-R005-CA034_20261104111216_2026-11-11_14_51_23.542.log",
+      "snapshot": null,
+      "bytes": 51211244,
+      "sha256": "54b30cf63775e88c2f57dd17804cfa24ce0774fa51ba39ba3902e92dfcadd57d",
+      "first_time": "2026-11-11 14:51:23.542",
+      "last_time": "2026-11-11 15:12:18.108",
+      "lines": 352894
+    },
+    {
+      "file": "F:\\work-2026\\2026-9-9-智联安铱星NTN物联网智能终端\\ms150-升级工具\\MCDT_5.4_Deploy_20260702_150214\\mlink\\log\\E31\\SHARK-NTN_E31_CHIP_ST1000_V00-R005-CA034_20261104111216_2026-11-11_15_12_18.328.log",
+      "snapshot": "F:\\work-2026\\2026-9-9-智联安铱星NTN物联网智能终端\\work\\2026-11-11入网问题\\step1\\员工1\\证据快照\\SHARK-NTN_E31_CHIP_ST1000_V00-R005-CA034_20261104111216_2026-11-11_15_12_18.328.log",
+      "bytes": 32574357,
+      "sha256": "e18b7f602f9d6bee9fa477f922fe03641a78efaba083483924c343ef98e08180",
+      "first_time": "2026-11-11 15:12:18.328",
+      "last_time": "2026-11-11 15:25:23.122",
+      "lines": 224253
+    }
+  ],
+  "sources": [
+    {
+      "file": "F:\\work-2026\\2026-9-9-智联安铱星NTN物联网智能终端\\work\\2026-11-11入网问题\\step1\\step1-issue.txt",
+      "bytes": 1222,
+      "sha256": "734059e257c282e82291ccde5a1fd845b63de283eb34f79de74cb9d7e85c71c0"
+    },
+    {
+      "file": "F:\\work-2026\\2026-9-9-智联安铱星NTN物联网智能终端\\work\\MS150 AT指令集.pdf",
+      "bytes": 4894772,
+      "sha256": "4f622ddb99c4d60f9a0e4206606bf30e99d44da0bae2a06408fb916d943e95f4"
+    }
+  ]
+}

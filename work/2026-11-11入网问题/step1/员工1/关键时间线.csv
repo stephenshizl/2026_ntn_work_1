@@ -1,0 +1,53 @@
+﻿snapshot_line,time_if_present,raw_text
+84519,2026-11-11 15:17:05.046,"2026-11-11 15:17:05.046    [     EMM]TSKM_EMM  STR   [ 29][2010]       ./ps/NAS/EMM/EmmStateDependentMessageProcess.cpp:685  NAS massage: %s not processed by common proc.,ATTACH ACCEPT"
+84579,2026-11-11 15:17:05.085,"2026-11-11 15:17:05.085    [     EMM]TSKM_EMM  INF   [ 89][2012]       ./ps/NAS/EMM/EmmSndMessage.cpp:1868     EMM_ATMT_ATTACH_STATUS_UPD,emmIsAttached=%d,reAttachReqired=%d:1,0"
+84600,2026-11-11 15:17:05.086,"2026-11-11 15:17:05.086    [    ATMT]TSKM_ATMT  INF   [112][2013]       at/Mt3GPP/Mt3GPPCommand.cpp:6478        CID=%d,result is OK:0"
+84606,2026-11-11 15:17:05.095,"2026-11-11 15:17:05.095    [    ATMT]LWIP    INF   [118][2013]       external/lwip/src/sys_arch.c:1150       [pdp] set_ipv4: cid=%d ip=%d.%d.%d.%d:0,100,66,29,102"
+84614,2026-11-11 15:17:05.102,"2026-11-11 15:17:05.102    [    ATMT]LWIP    INF   [125][2013]       external/lwip/src/sys_arch.c:1245       [pdp] set_ipv4: cid=%d netif up addr=%d.%d.%d.%d:0,100,66,29,102"
+84644,2026-11-11 15:17:05.107,"2026-11-11 15:17:05.107    [    ATMT]TSKM_ATMT  STR   [150][2014]       at/MtMain.cpp:4680                      CMD URC:%s,REGISTERNOTIFY"
+103761,2026-11-11 15:18:21.860,"2026-11-11 15:18:21.860    [     EMM]TSKM_MC STR   [255][7110]       ./ps/common/ps_common.cpp:166           TSKM_RRC recv L1C_RRC_OUT_OF_SERVICE_INDICATION in state(RRC_MST_CAMP_NORMAL,RRC_SST_INIT)"
+112710,2026-11-11 15:19:02.618,"2026-11-11 15:19:02.618    [     EMM]TSKM_MC STR   [162][6910]       ./ps/common/ps_common.cpp:166           TSKM_RRC recv L1C_RRC_OUT_OF_SERVICE_INDICATION in state(RRC_MST_CAMP_NORMAL,RRC_SST_INIT)"
+121643,2026-11-11 15:19:43.031,"2026-11-11 15:19:43.031    [     EMM]TSKM_MC STR   [ 65][6390]       ./ps/common/ps_common.cpp:166           TSKM_RRC recv L1C_RRC_OUT_OF_SERVICE_INDICATION in state(RRC_MST_CAMP_NORMAL,RRC_SST_INIT)"
+125262,2026-11-11 15:19:57.825,"2026-11-11 15:19:57.825    [    ATMT]TSKM_ATMT  STR   [ 69][656]        at/MtMain.cpp:4435                      CMD OUT: ,+CEREG:0,1"
+130706,2026-11-11 15:20:22.831,"2026-11-11 15:20:22.831    [    ATMT]TSKM_ATMT  STR   [103][5246]       at/MtMain.cpp:2449                      CMD IN:%s,AT+MKPING=36.33.216.53,4,30000"
+130712,2026-11-11 15:20:22.831,2026-11-11 15:20:22.831    [    ATMT]LWIP    INF   [109][5256]       external/lwip/src/sys_arch.c:713        tx out:%d:32
+130716,2026-11-11 15:20:22.843,2026-11-11 15:20:22.843    [     EMM]TSKM_MC STR   [113][5256]       ./ps/common/ps_common.cpp:166           TSKM_ESM recv ATMT_ESM_DATA_TRANSPORT_REQ
+130729,2026-11-11 15:20:22.863,"2026-11-11 15:20:22.863    [     EMM]TSKM_EMM  INF   [126][5257]       ./ps/NAS/EMM/EmmServiceRequest.cpp:190  Init CP-SR, uplink count=%d:2"
+130730,2026-11-11 15:20:22.865,"2026-11-11 15:20:22.865    [     EMM]TSKM_EMM  OTA   [127][5257]       ./ps/NAS/EMM/EmmServiceRequest.cpp:382  77,074d507800265200eb00204500002000010000ff013ddd64421d662421d8350800ce370001650061626364f0d0"
+130740,2026-11-11 15:20:22.869,"2026-11-11 15:20:22.869    [     EMM]TSKM_MC STR   [137][5257]       ./ps/common/ps_common.cpp:166           TSKM_RRC recv EMM_RRC_CONNECTION_REQ in state(RRC_MST_CAMP_NORMAL,RRC_SST_INIT)"
+130746,2026-11-11 15:20:22.869,2026-11-11 15:20:22.869    [     EMM]TSKM_RRC  INF   [143][5257]       ./ps/rrc/RRCE/rrce_fsm_handlers.c:169   Start timer TID_UPDATE_SIB_STEP %d:41000
+130804,2026-11-11 15:20:22.974,"2026-11-11 15:20:22.974    [     L1C]TSKM_L1C  INF   [198][5391]       phy/msg/phy_msg.c:2234                  Scell(CarrierFreq,CellId),rsrp,rsrq,rssi,snr,diff:196702,366,-128,-12,-115,-3,0"
+133556,2026-11-11 15:20:37.068,"2026-11-11 15:20:37.068    [    ATMT]TSKM_ATMT  STR   [127][9206]       at/MtMain.cpp:4435                      CMD OUT: ,+CSQ:0,99"
+133843,2026-11-11 15:20:38.482,"2026-11-11 15:20:38.482    [     L1C]TSKM_L1C  ERR   [153][370]        phy/dl/phy_dl_snr_est.c:894              Snr abnormal, out of service:26880,6407,4"
+133844,2026-11-11 15:20:38.482,"2026-11-11 15:20:38.482    [     EMM]TSKM_MC STR   [154][370]        ./ps/common/ps_common.cpp:166           TSKM_RRC recv L1C_RRC_OUT_OF_SERVICE_INDICATION in state(RRC_MST_CAMP_NORMAL,RRC_SST_INIT)"
+133845,2026-11-11 15:20:38.482,"2026-11-11 15:20:38.482    [     EMM]TSKM_RRC  ERR   [155][370]        ./ps/rrc/RRCE/rrce_fsm_handlers.c:1052  Recv l1c out of service ind,cause %d:5"
+133850,2026-11-11 15:20:38.482,"2026-11-11 15:20:38.482    [     EMM]TSKM_RRC  STR   [161][370]        ./ps/rrc/rrc_utils.c:71                 Set rrc state(RRC_MST_CELL_SEL,RRC_SST_W_CS_CFM)"
+135242,2026-11-11 15:20:44.527,"2026-11-11 15:20:44.527    [     EMM]TSKM_RRC  WARN  [  6][4486]       ./ps/rrc/CSE/cse_fsm_handlers.c:1198    cell(%d,%d) rec mib fail:196702,122"
+136727,2026-11-11 15:20:49.769,"2026-11-11 15:20:49.769    [     EMM]TSKM_RRC  STR   [193][1404]       ./ps/rrc/rrc_utils.c:71                 Set rrc state(RRC_MST_CAMP_NORMAL,RRC_SST_INIT)"
+136740,2026-11-11 15:20:49.770,"2026-11-11 15:20:49.770    [     EMM]TSKM_MC STR   [206][1405]       ./ps/common/ps_common.cpp:166           TSKM_RRC recv EMM_RRC_CONNECTION_REQ in state(RRC_MST_CAMP_NORMAL,RRC_SST_INIT)"
+136746,2026-11-11 15:20:49.770,2026-11-11 15:20:49.770    [     EMM]TSKM_RRC  INF   [212][1405]       ./ps/rrc/RRCE/rrce_fsm_handlers.c:169   Start timer TID_UPDATE_SIB_STEP %d:7680
+137403,2026-11-11 15:20:52.830,2026-11-11 15:20:52.830    [    ATMT]TSKM_ATMT  INF   [ 91][4540]       at/MtMain.cpp:2178                      PING TIMER OUT
+137405,2026-11-11 15:20:52.831,"2026-11-11 15:20:52.831    [    ATMT]TSKM_ATMT  STR   [ 93][4540]       at/MtMain.cpp:4680                      CMD URC:%s,+MKPING:timeout"
+137858,2026-11-11 15:20:55.024,"2026-11-11 15:20:55.024    [     L1C]TSKM_L1C  INF   [ 31][6707]       phy/dl/phy_dl_sib.c:2490                sib31ok:0,1,0,1,1,3,0"
+137871,2026-11-11 15:20:55.024,2026-11-11 15:20:55.024    [     EMM]TSKM_RRC  INF   [ 44][6721]       ./ps/rrc/RRCE/rrce_utils.c:3520         Handle idle sib31
+137875,2026-11-11 15:20:55.024,2026-11-11 15:20:55.024    [     EMM]TSKM_RRC  INF   [ 49][6721]       ./ps/rrc/RRCE/rrce_utils.c:3570         Stop timer TID_UPDATE_SIB_STEP
+137877,2026-11-11 15:20:55.024,2026-11-11 15:20:55.024    [     EMM]TSKM_RRC  INF   [ 51][6721]       ./ps/rrc/rrc_utils.c:2951               malloc sib31 mem err
+137879,2026-11-11 15:20:55.024,2026-11-11 15:20:55.024    [     EMM]TSKM_RRC  INF   [ 54][6721]       ./ps/rrc/Procedures/rrc_setup.c:1359    RRC recv nas conn req msg. estab_cause is %d:2
+137880,2026-11-11 15:20:55.024,2026-11-11 15:20:55.024    [     EMM]TSKM_RRC  INF   [ 55][6721]       ./ps/rrc/Procedures/rrc_setup.c:1380    RRC setup: start connection setup proc. estab_cause is %d:2
+137895,2026-11-11 15:20:55.024,"2026-11-11 15:20:55.024    [     EMM]TSKM_RRC  STR   [ 70][6722]       ./ps/rrc/rrc_utils.c:71                 Set rrc state(RRC_MST_CONN_SETUP,RRC_SST_W_URLC_SRB0_CFM)"
+138015,2026-11-11 15:20:55.356,2026-11-11 15:20:55.356    [    UMAC]TSKM_L1C  INF   [200][7082]       phy/msg/phy_msg.c:3803                  stop prach for ul outsync
+138022,2026-11-11 15:20:55.361,2026-11-11 15:20:55.361    [     L1C]TSKM_L1C  ERR   [208][7083]       phy/msg/phy_msg.c:4114                  Error CPLength
+138308,2026-11-11 15:20:56.338,2026-11-11 15:20:56.338    [     L1C]TSKM_L1C  ERR   [229][8055]       phy/dl/phy_dl_pdsch.c:2896              Snr: %d msg2 pdsch failed:1
+139508,2026-11-11 15:21:01.074,2026-11-11 15:21:01.074    [     EMM]TSKM_RRC  WARN  [153][2485]       ./ps/rrc/Procedures/rrc_setup.c:2868    T300 timeout
+139511,2026-11-11 15:21:01.074,"2026-11-11 15:21:01.074    [     EMM]TSKM_RRC  WARN  [156][2485]       ./ps/rrc/Procedures/rrc_setup.c:991     SETUP:fail before setup signal,start rls dflt cfg"
+139570,2026-11-11 15:21:01.084,2026-11-11 15:21:01.084    [     EMM]TSKM_EMM  INF   [220][2487]       ./ps/NAS/EMM/EmmServiceRequest.cpp:806  Service Request Procedure has been aborted
+142180,2026-11-11 15:21:11.240,"2026-11-11 15:21:11.240    [     EMM]TSKM_MC STR   [220][2430]       ./ps/common/ps_common.cpp:166           TSKM_RRC recv L1C_RRC_OUT_OF_SERVICE_INDICATION in state(RRC_MST_CAMP_NORMAL,RRC_SST_INIT)"
+142227,2026-11-11 15:21:11.241,"2026-11-11 15:21:11.241    [     EMM]TSKM_MC STR   [ 13][2978]       ./ps/common/ps_common.cpp:166           TSKM_RRC recv ATMT_ERRC_CELLINFO_REQUEST in state(RRC_MST_CELL_SEL,RRC_SST_W_CS_CFM)"
+142241,2026-11-11 15:21:11.348,"2026-11-11 15:21:11.348    [    ATMT]TSKM_ATMT  STR   [ 23][2988]       at/MtMain.cpp:4435                      CMD OUT: ,+MKCELLINFO:"
+142242,,RAT:NB-NTN
+142243,,PCI:116
+142244,,FREQ:196702
+142245,,RSRP:-1725
+142246,,RSRQ:16361
+142247,,RSSI:31
+142248,,SNR:0

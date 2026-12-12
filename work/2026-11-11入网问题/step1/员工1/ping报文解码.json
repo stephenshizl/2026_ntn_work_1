@@ -1,0 +1,19 @@
+{
+  "snapshot": "F:\\work-2026\\2026-9-9-智联安铱星NTN物联网智能终端\\work\\2026-11-11入网问题\\step1\\员工1\\证据快照\\SHARK-NTN_E31_CHIP_ST1000_V00-R005-CA034_20261104111216_2026-11-11_15_12_18.328.log",
+  "source_line": 130730,
+  "ip_hex": "4500002000010000ff013ddd64421d662421d8350800ce370001650061626364",
+  "version": 4,
+  "header_bytes": 20,
+  "total_bytes": 32,
+  "ttl": 255,
+  "protocol": 1,
+  "source": "100.66.29.102",
+  "destination": "36.33.216.53",
+  "icmp_type": 8,
+  "icmp_code": 0,
+  "icmp_id": 1,
+  "icmp_seq": 25856,
+  "payload_ascii": "abcd",
+  "ipv4_checksum_valid": true,
+  "icmp_checksum_valid": true
+}

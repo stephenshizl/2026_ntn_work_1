@@ -1,0 +1,1167 @@
+SOURCE SNAPSHOT: F:\work-2026\2026-9-9-智联安铱星NTN物联网智能终端\work\2026-11-11入网问题\step1\员工1\证据快照\SHARK-NTN_E31_CHIP_ST1000_V00-R005-CA034_20261104111216_2026-11-11_15_12_18.328.log
+Line numbers use LF, matching rg -n. Control bytes escaped; long raw sections kept in snapshot.
+
+===== L84490-L84695 =====
+84490: 2026-11-11 15:17:05.041    [    DMAC]TSKC_DRLC  UINF  [252][2009]       ./ps/L2/drlc.cpp:2928                   drlc_am_accept_new_pdu_in_order: updated VRH= %d:4
+84491: 2026-11-11 15:17:05.041    [    DMAC]TSKC_DRLC  UINF  [253][2009]       ./ps/L2/drlc.cpp:1936                   RB Type[%d]Id[%d],SDU Len[%d]:1,1,110
+84492: 2026-11-11 15:17:05.041    [    DMAC]TSKC_DRLC  INF   [254][2009]       ./ps/L2/drlc.cpp:1350                   Send DRLC_RRC_AM_AIR_SIG_IND to RRC with poll=%u:1
+84493: 2026-11-11 15:17:05.041    [    DMAC]TSKC_DRLC  TRC   [255][2009]       ./ps/L2/drlc.cpp:3012                   drlc_am_accept_new_pdu_in_order %d:updated VR_R=%d VR_MR=%d VR_MS=%d:3012,4,516,4
+84494: 2026-11-11 15:17:05.041    [    DMAC]TSKC_DRLC  INF   [  0][2009]       ./ps/L2/drlc.cpp:5402                   vrms %d vrr %d:4,4
+84495: 2026-11-11 15:17:05.041    [    UMAC]TSKC_URLC  INF   [  1][2009]       ./ps/L2/urlc.cpp:6612                   send rel ack to rrc
+84496: 2026-11-11 15:17:05.041    [    UMAC]TSKC_URLC  UINF  [  2][2009]       ./ps/L2/urlc.cpp:2450                   ext head: E[%d]=%d, LI[%d]=%d:3,131662720,745555597,3
+84497: 2026-11-11 15:17:05.041    [    UMAC]TSKC_UMAC  INF   [  4][2009]       ./ps/L2/umac.cpp:748                    high priority lcid
+84498: 2026-11-11 15:17:05.041    [    UMAC]TSKC_URLC  UINF  [  5][2009]       ./ps/L2/urlc.cpp:2450                   ext head: E[%d]=%d, LI[%d]=%d:0,131663488,745555597,0
+84499: 2026-11-11 15:17:05.041    [    UMAC]TSKC_UMAC  INF   [  7][2009]       ./ps/L2/umac.cpp:748                    high priority lcid
+84500: 2026-11-11 15:17:05.041    [    UMAC]TSKC_URLC  UINF  [  8][2009]       ./ps/L2/urlc.cpp:2450                   ext head: E[%d]=%d, LI[%d]=%d:1,131664256,745555597,1
+84501: 2026-11-11 15:17:05.041    [    UMAC]TSKC_UMAC  INF   [ 10][2009]       ./ps/L2/umac.cpp:748                    high priority lcid
+84502: 2026-11-11 15:17:05.041    [    UMAC]TSKC_URLC  UINF  [ 11][2009]       ./ps/L2/urlc.cpp:2450                   ext head: E[%d]=%d, LI[%d]=%d:3,131665024,745555597,3
+84503: 2026-11-11 15:17:05.041    [    UMAC]TSKC_UMAC  INF   [ 13][2009]       ./ps/L2/umac.cpp:771                    Regular Bsr
+84504: 2026-11-11 15:17:05.041    [    UMAC]TSKO_PLM  INF   [ 14][2009]       platform/core/pl_lk.c:1504              Timer reKilled
+84505: 2026-11-11 15:17:05.041    [    UMAC]TSKC_UMAC  INF   [ 15][2009]       ./ps/L2/umac.cpp:827                    Sr Prohibit %d:4096
+84506: 2026-11-11 15:17:05.041    [    DMAC]TSKC_DRLC  INF   [ 16][2009]       ./ps/L2/drlc.cpp:5418                   DRLC_URLC_STATUS_PDU_SEND_REQ,usVRR=usVRMS=%d,AckSN = %d,NackNum = %d ulStatusPduLen=%d:4,4,0,2
+84507: 2026-11-11 15:17:05.041    [    DMAC]TSKO_PLM  INF   [ 17][2009]       platform/core/pl_lk.c:1508              Timer Killed caller %p,timer:%p,:0x481313B8,0x400CE970
+84508: 2026-11-11 15:17:05.041    [    DMAC]TSKC_DMAC  UINF  [ 18][2009]       ./ps/L2/dmac.cpp:2448                   The SubHdr Index = %d:1
+84509: 2026-11-11 15:17:05.041    [    DMAC]TSKC_DMAC  UINF  [ 19][2009]       ./ps/L2/dmac.cpp:1784                   The SubHdr LC = %d,Data Len = %d:31,2
+84510: 2026-11-11 15:17:05.041    [    DMAC]TSKO_PLM  INF   [ 20][2009]       platform/core/pl_lk.c:1508              Timer Killed caller %p,timer:%p,:0x481313B8,0x400CE970
+84511: 2026-11-11 15:17:05.041    [    DMAC]TSKC_DMAC  INF   [ 21][2009]       ./ps/L2/dmac.cpp:1948                   PADDING
+84512: 2026-11-11 15:17:05.041    [     EMM]TSKM_MC STR   [ 22][2009]       ./ps/common/ps_common.cpp:166           TSKM_RRC recv DRLC_RRC_AM_AIR_SIG_IND in state(RRC_MST_CONNECTED,RRC_SST_INIT)
+84513: 2026-11-11 15:17:05.041    [     EMM]TSKM_RRC  OTA   [ 23][2009]       ./ps/rrc/asn1/rrc_asn1.c:141            1,001ac9fe4cb6fd8041d08057c200427c4c000640070011148070404245c0da5bdd019b5b98cc0c0cc19b58d8ce4c0c4119dc1c9cc1405910875997809d9da45ec0056020084280c00002a04199180400800341191804009b80bfffd402fd827c4c00008294fa00035900b0023c80
+84514: 2026-11-11 15:17:05.041    [     EMM]TSKM_RRC  INF   [ 24][2010]       ./ps/rrc/Procedures/rrc_conn.c:635      RrcAirSig: RRC received Dl Information Transfer message.
+84515: 2026-11-11 15:17:05.041    [     EMM]TSKM_RRC  INF   [ 25][2010]       ./ps/rrc/rrc_if.c:2046                  ERRC_EMM_NAS_MESSAGE_IND to NAS,pdu size%d:107
+84516: 2026-11-11 15:17:05.041    [     EMM]TSKM_MC STR   [ 26][2010]       ./ps/common/ps_common.cpp:166           TSKM_EMM recv RRC_EMM_NAS_MESSAGE_IND in state(EMM_REGISTERED_INITIATED,EMM_DEREGISTERED_NORMAL_SERVICE)
+84517: 2026-11-11 15:17:05.045    [     EMM]TSKM_EMM  INF   [ 27][2010]       ./ps/NAS/EMM/EmmMessageUtil.cpp:199     Integrity protect using 128 EIA1, result %d:1
+84518: 2026-11-11 15:17:05.045    [     EMM]TSKM_EMM  OTA   [ 28][2010]       ./ps/NAS/EMM/EmmMessageUtil.cpp:390     66,0742015f080109f1300019001c00445201c101091703696f74066d6e63303033066d63633930310467707273050164421d665e027676917b00158080210a0300000a810664601002000d04646010026e02ffff500bf609f13000020a53e8000d6402c008f2
+84519: 2026-11-11 15:17:05.046    [     EMM]TSKM_EMM  STR   [ 29][2010]       ./ps/NAS/EMM/EmmStateDependentMessageProcess.cpp:685  NAS massage: %s not processed by common proc.,ATTACH ACCEPT
+84520: 2026-11-11 15:17:05.047    [     EMM]TSKM_EMM  INF   [ 30][2010]       ./ps/NAS/EMM/EmmStateDependentMessageProcess.cpp:2014  In Registered No Cell Available State, restart T3411
+84521: 2026-11-11 15:17:05.048    [     EMM]TSKO_PLM  INF   [ 31][2010]       platform/core/pl_lk.c:1508              Timer Killed caller %p,timer:%p,:0x481A1176,0x400C01B0
+84522: 2026-11-11 15:17:05.048    [     EMM]TSKO_PLM  INF   [ 32][2010]       platform/core/pl_lk.c:1504              Timer reKilled
+84523: 2026-11-11 15:17:05.048    [     L1C]TSKM_L1C  INF   [ 33][2011]       phy/tracking/phy_agc.c:1656             Agc Conunter1:5,0,0,792,2695,-14,-19,16
+84524: 2026-11-11 15:17:05.049    [     EMM]TSKM_EMM  INF   [ 34][2011]       ./ps/NAS/EMM/EmmAttach.cpp:479          T3412 is %ds:11160
+84525: 2026-11-11 15:17:05.049    [     EMM]TSKM_EMM  INF   [ 35][2011]       ./ps/NAS/EMM/EmmAttach.cpp:516          T3402 is %d,T3423 is %d:720000,3240000
+84526: 2026-11-11 15:17:05.050    [     EMM]TSKM_EMM  INF   [ 36][2011]       ./ps/NAS/EMM/EmmAttach.cpp:542          Store the TAI list
+84527: 2026-11-11 15:17:05.051    [     EMM]TSKM_EMM  INF   [ 37][2011]       ./ps/NAS/EMM/EmmAttach.cpp:552          Store the new GUTI
+84528: 2026-11-11 15:17:05.052    [     EMM]TSKM_EMM  INF   [ 38][2011]       ./ps/NAS/EMM/EmmAttach.cpp:580          ATTACH ACCEPT msg does not contain EPLMN list
+84529: 2026-11-11 15:17:05.053    [     EMM]TSKM_EMM  INF   [ 39][2011]       ./ps/NAS/EMM/EmmSndMessage.cpp:1158     EMM_RRC_MOBILITY_CONFIG
+84530: 2026-11-11 15:17:05.054    [     EMM]TSKM_EMM  INF   [ 40][2011]       ./ps/NAS/EMM/EmmAttach.cpp:599          EPS attach result is %d:1
+84531: 2026-11-11 15:17:05.055    [     EMM]TSKM_EMM  INF   [ 41][2011]       ./ps/NAS/EMM/EmmSndMessage.cpp:2029     Config l1c edrx %d:0
+84532: 2026-11-11 15:17:05.056    [     EMM]TSKM_EMM  INF   [ 42][2011]       ./ps/NAS/EMM/EmmSndMessage.cpp:1291     EMM_ESM_NAS_MSG_TRANSFER
+84533: 2026-11-11 15:17:05.057    [     EMM]TSKM_MC STR   [ 43][2011]       ./ps/common/ps_common.cpp:166           TSKM_RRC recv EMM_RRC_MOBILITY_CONFIG in state(RRC_MST_CONNECTED,RRC_SST_INIT)
+84534: 2026-11-11 15:17:05.058    [     EMM]TSKM_RRC  INF   [ 44][2011]       ./ps/rrc/rrc_main.c:591                 recv nas mobility cfg
+84535: 2026-11-11 15:17:05.059    [     EMM]TSKM_RRC  INF   [ 45][2011]       ./ps/rrc/rrc_main.c:602                 Recv nas mobility cfg, EPLMN num is %d:1
+84536: 2026-11-11 15:17:05.060    [     EMM]TSKM_ESM  INF   [ 46][2011]       ./ps/NAS/ESM/EsmMain.cpp:93             Find ESM session by PTI=%d, EBI=%d:1,5
+84537: 2026-11-11 15:17:05.060    [     EMM]TSKM_MC STR   [ 47][2011]       ./ps/common/ps_common.cpp:166           TSKM_ESM recv EMM_ESM_NAS_MSG_TRANSFER
+84538: 2026-11-11 15:17:05.060    [     EMM]TSKM_ESM  INF   [ 48][2011]       ./ps/NAS/ESM/EsmMain.cpp:1160           esmInstance %d,lastEsmInstanceIndex %d,msgid:1,6,313
+84539: 2026-11-11 15:17:05.060    [     EMM]TSKM_ESM  INF   [ 49][2011]       ./ps/NAS/ESM/EsmMain.cpp:585            Esm State BearContext, ProcedureTrans, cid:0,1,0
+84540: 2026-11-11 15:17:05.061    [     EMM]TSKM_ESM  INF   [ 50][2011]       ./ps/NAS/ESM/EsmMain.cpp:673            Recv %k:-220987392
+84541: 2026-11-11 15:17:05.061    [     EMM]TSKO_PLM  INF   [ 51][2011]       platform/core/pl_lk.c:1504              Timer reKilled
+84542: 2026-11-11 15:17:05.061    [     EMM]TSKM_ESM  INF   [ 52][2011]       ./ps/NAS/ESM/EsmMessageUtil.cpp:29      ESM EBI=%d,PTI=%d,procedure transfer state change to %d:0,1,0
+84543: 2026-11-11 15:17:05.062    [     EMM]TSKM_ESM  INF   [ 53][2011]       ./ps/NAS/ESM/EsmPdnConnectivity.cpp:1142  PCO %d protocolIdentifier is %x:0,32801
+84544: 2026-11-11 15:17:05.063    [     EMM]TSKM_ESM  INF   [ 54][2011]       ./ps/NAS/ESM/EsmPdnConnectivity.cpp:1189  dns %d.%d.%d.%d:100,96,16,2
+84545: 2026-11-11 15:17:05.064    [     EMM]TSKM_ESM  INF   [ 55][2011]       ./ps/NAS/ESM/EsmPdnConnectivity.cpp:1283  ePCO number %d:1
+84546: 2026-11-11 15:17:05.065    [     EMM]TSKM_ESM  INF   [ 56][2011]       ./ps/NAS/ESM/EsmPdnConnectivity.cpp:1288  ID %d:13
+84547: 2026-11-11 15:17:05.066    [     EMM]TSKM_ESM  INF   [ 57][2011]       ./ps/NAS/ESM/EsmPdnConnectivity.cpp:1369  DNS server IPv4 config
+84548: 2026-11-11 15:17:05.067    [     EMM]TSKM_ESM  INF   [ 58][2011]       ./ps/NAS/ESM/EsmPdnConnectivity.cpp:1453  EsmActivateDefaultEpsBearerReq_1 servingPLMNRateControl is %d:65535
+84549: 2026-11-11 15:17:05.067    [     EMM]TSKM_ESM  INF   [ 59][2011]       ./ps/NAS/ESM/EsmSendMessage.cpp:354     ESM_ATMT_ACTIVATE_PDN_CFM
+84550: 2026-11-11 15:17:05.068    [     EMM]TSKM_ESM  INF   [ 60][2011]       ./ps/NAS/ESM/EsmSendMessage.cpp:474     ESM_IPRELAY_EPS_BEARER_TFT_ACTIVATION_REQ
+84551: 2026-11-11 15:17:05.069    [     L1C]TSKM_L1C  ERR   [ 61][2012]       phy/msg/phy_msg.c:3573                  FreqSet err:0
+84552: 2026-11-11 15:17:05.070    [     L1C]TSKM_L1C  WARN  [ 62][2012]       phy/msg/phy_msg.c:3639                  eDRX Value is %d,is not for NB-S1:0
+84553: 2026-11-11 15:17:05.071    [     EMM]TSKM_ESM  INF   [ 63][2012]       ./ps/NAS/ESM/EsmSendMessage.cpp:139     ESM_EMM_ACTIVATE_DEFAULT_EPS_BEARER_CONTEXT_RESULT
+84554: 2026-11-11 15:17:05.072    [     EMM]TSKM_ESM  INF   [ 64][2012]       ./ps/NAS/ESM/EsmMessageUtil.cpp:38      ESM EBI=%d,PTI=%d,bearer context state change to %d:5,1,1
+84555: 2026-11-11 15:17:05.074    [     EMM]TSKM_ESM  INF   [ 65][2012]       ./ps/NAS/ESM/EsmPdnConnectivity.cpp:1524  ESM EBI=%d,PTI=%d,start timer of PTI delay Release:5,1
+84556: 2026-11-11 15:17:05.075    [     EMM]TSKM_ESM  INF   [ 66][2012]       ./ps/NAS/ESM/EsmPdnConnectivity.cpp:1531  start timer of service PLMN rate control
+84557: 2026-11-11 15:17:05.076    [     EMM]TSKM_ESM  INF   [ 67][2012]       ./ps/NAS/ESM/EsmSendMessage.cpp:466     ESM_ATMT_CGEV_IND
+84558: 2026-11-11 15:17:05.076    [     EMM]TSKM_MC STR   [ 68][2012]       ./ps/common/ps_common.cpp:166           TSKM_IPRELAY recv ESM_IPRELAY_EPS_BEARER_TFT_ACTIVATION_REQ
+84559: 2026-11-11 15:17:05.077    [     EMM]TSKM_IPRELAY  INF   [ 69][2012]       ./ps/NAS/IPRELAY/IpRelayBearerManagement.cpp:42  Start periodic buffer check timer
+84560: 2026-11-11 15:17:05.078    [     EMM]TSKM_IPRELAY  INF   [ 70][2012]       ./ps/NAS/IPRELAY/IpRelayBearerManagement.cpp:114  TEST Activate new default EPS bearer TFT,cid=%d EBI=%d DRB=%d:0,5,0
+84561: 2026-11-11 15:17:05.078    [     EMM]TSKM_MC STR   [ 71][2012]       ./ps/common/ps_common.cpp:166           TSKM_EMM recv ESM_EMM_ACTIVATE_DEFAULT_EPS_BEARER_CONTEXT_RESULT in state(EMM_REGISTERED_INITIATED,EMM_DEREGISTERED_NORMAL_SERVICE)
+84562: 2026-11-11 15:17:05.078    [     EMM]TSKM_EMM  OTA   [ 72][2012]       ./ps/NAS/EMM/EmmSndMessage.cpp:860      67,074300035200c2
+84563: 2026-11-11 15:17:05.078    [     EMM]TSKM_EMM  INF   [ 73][2012]       ./ps/NAS/EMM/EmmSndMessage.cpp:863      EmmSndErrcNasMsgTransfer msgType %d, socket seq %d:1,0
+84564: 2026-11-11 15:17:05.078    [     EMM]TSKM_EMM  INF   [ 74][2012]       ./ps/NAS/EMM/EmmServiceRequest.cpp:23   start sr state,%d,%d,%d:2,1,0
+84565: 2026-11-11 15:17:05.078    [     EMM]TSKM_EMM  INF   [ 75][2012]       ./ps/NAS/EMM/EmmSndMessage.cpp:956      nsc uplink count=0x%x:1
+84566: 2026-11-11 15:17:05.078    [     EMM]TSKM_EMM  INF   [ 76][2012]       ./ps/NAS/EMM/EmmSndMessage.cpp:1072     EMM_RRC_NAS_MSG_TRANSFER
+84567: 2026-11-11 15:17:05.079    [     EMM]TSKM_EMM  INF   [ 77][2012]       ./ps/NAS/EMM/EmmAttach.cpp:759          Send ATTACH COMPLETE to ERRC
+84568: 2026-11-11 15:17:05.080    [     EMM]TSKM_EMM  INF   [ 78][2012]       ./ps/NAS/EMM/EmmConfig.cpp:923          Save eps Location Info to usim
+84569: 2026-11-11 15:17:05.080    [     EMM]TSKM_EMM  INF   [ 79][2012]       ./ps/NAS/EMM/EmmStateTransition.cpp:46  EMM main state transit to %d:3
+84570: 2026-11-11 15:17:05.081    [     EMM]TSKM_EMM  INF   [ 80][2012]       ./ps/NAS/EMM/EmmStateTransition.cpp:453 Registered Normal Service
+84571: 2026-11-11 15:17:05.081    [     EMM]TSKM_EMM  INF   [ 81][2012]       ./ps/NAS/EMM/EmmSndMessage.cpp:1733     EMM_ATMT_PLMN_SELE_IND
+84572: 2026-11-11 15:17:05.081    [     EMM]TSKM_EMM  INF   [ 82][2012]       ./ps/NAS/EMM/EmmConfig.cpp:868          Clear Period Network Search timer
+84573: 2026-11-11 15:17:05.082    [     EMM]TSKM_EMM  INF   [ 83][2012]       ./ps/NAS/EMM/EmmPlmnFuncs.cpp:1702      Registered Home NW
+84574: 2026-11-11 15:17:05.082    [     EMM]TSKM_EMM  INF   [ 84][2012]       ./ps/NAS/EMM/EmmSndMessage.cpp:1797     EMM register status update to %d:1
+84575: 2026-11-11 15:17:05.082    [     EMM]TSKM_EMM  INF   [ 85][2012]       ./ps/NAS/EMM/EmmStateTransition.cpp:60  EMM substate transit to %d:7
+84576: 2026-11-11 15:17:05.082    [     EMM]TSKM_EMM  INF   [ 86][2012]       ./ps/NAS/EMM/EmmMain.cpp:1096           emm_set_sleep_state evt = %d, locked = %d:1,0
+84577: 2026-11-11 15:17:05.083    [     EMM]TSKM_EMM  INF   [ 87][2012]       ./ps/NAS/EMM/EmmSndMessage.cpp:1100     EMM_RRC_IDENTITY_CONFIG
+84578: 2026-11-11 15:17:05.084    [     EMM]TSKM_EMM  INF   [ 88][2012]       ./ps/NAS/EMM/EmmSndMessage.cpp:1307     EMM_ESM_ATTACH_STATUS_UPD
+84579: 2026-11-11 15:17:05.085    [     EMM]TSKM_EMM  INF   [ 89][2012]       ./ps/NAS/EMM/EmmSndMessage.cpp:1868     EMM_ATMT_ATTACH_STATUS_UPD,emmIsAttached=%d,reAttachReqired=%d:1,0
+84580: 2026-11-11 15:17:05.085    [     EMM]TSKM_RRC  INF   [ 90][2012]       ./ps/rrc/CSE/cse_utils.c:1732           Kill timer T311
+84581: 2026-11-11 15:17:05.085    [     EMM]TSKM_MC STR   [ 91][2012]       ./ps/common/ps_common.cpp:166           TSKM_RRC recv EMM_RRC_NAS_MSG_TRANSFER in state(RRC_MST_CONNECTED,RRC_SST_INIT)
+84582: 2026-11-11 15:17:05.085    [     EMM]TSKM_RRC  OTA   [ 92][2013]       ./ps/rrc/asn1/rrc_asn1.c:109            2,300d279888cfd201074300035200c2
+84583: 2026-11-11 15:17:05.085    [     EMM]TSKM_RRC  INF   [ 93][2013]       ./ps/rrc/rrc_if.c:6868                  Snd urlc air msg with RRC_SN %d, msgSize: %d, MsgLen: %d:5,525,15
+84584: 2026-11-11 15:17:05.085    [    UMAC]TSKC_URLC  INF   [ 94][2013]       ./ps/L2/urlc.cpp:6612                   send rel ack to rrc
+84585: 2026-11-11 15:17:05.085    [    UMAC]TSKC_URLC  WARN  [ 95][2013]       ./ps/L2/urlc.cpp:6451                   urlc_recv_am_sdu_from_rrc,rb is invalid, ignore this msg
+84586: 2026-11-11 15:17:05.085    [    UMAC]TSKC_URLC  UINF  [ 96][2013]       ./ps/L2/urlc.cpp:2450                   ext head: E[%d]=%d, LI[%d]=%d:3,131948928,745490061,3
+84587: 2026-11-11 15:17:05.085    [    UMAC]TSKC_URLC  ERR   [ 98][2013]       ./ps/L2/urlc.cpp:6487                   urlc_recv_am_sdu_from_rrc malloc failure len=%d:131949440
+84588: 2026-11-11 15:17:05.085    [     EMM]TSKM_USIM  INF   [100][2013]       ./ps/NAS/USIM/usim_main.cpp:250         Recv %k:568131584
+84589: 2026-11-11 15:17:05.085    [     EMM]TSKM_EMM  INF   [101][2013]       ./ps/NAS/EMM/EmmMain.cpp:1096           emm_set_sleep_state evt = %d, locked = %d:18,1
+84590: 2026-11-11 15:17:05.085    [     EMM]TSKM_USIM  INF   [102][2013]       ./ps/NAS/USIM/UsimAPPSession.cpp:48     USIM app state is USIM_APP_READY
+84591: 2026-11-11 15:17:05.085    [     EMM]TSKM_USIM  TRC   [103][2013]       ./ps/NAS/USIM/UiccPresenceDetectionTimerProcess.cpp:27  Stop Inactivity timer
+84592: 2026-11-11 15:17:05.085    [     EMM]TSKO_PLM  INF   [104][2013]       platform/core/pl_lk.c:1504              Timer reKilled
+84593: 2026-11-11 15:17:05.085    [     EMM]TSKM_USIM  TRC   [105][2013]       ./ps/NAS/USIM/UiccPresenceDetectionTimerProcess.cpp:45  Stop Periodic Status timer
+84594: 2026-11-11 15:17:05.085    [     EMM]TSKO_PLM  INF   [106][2013]       platform/core/pl_lk.c:1504              Timer reKilled
+84595: 2026-11-11 15:17:05.085    [     EMM]TSKM_USIM  INF   [107][2013]       ./ps/NAS/USIM/t0transfer.cpp:1453       T0Transfers,IN!
+84596: 2026-11-11 15:17:05.085    [     EMM]TSKM_USIM  INF   [108][2013]       ./ps/NAS/USIM/t0transfer.cpp:995        [T0TransfersCase4] start !!!
+84597: 2026-11-11 15:17:05.085    [     EMM]TSKM_USIM  INF   [109][2013]       ./ps/NAS/USIM/t0transfer.cpp:99         APDU TX len:5
+84598: 2026-11-11 15:17:05.085    [     EMM]TSKM_USIM  STR   [110][2013]       ./ps/NAS/USIM/t0transfer.cpp:77         APDU str: 00A4000402
+84599: 2026-11-11 15:17:05.085    [    ATMT]TSKM_MC STR   [111][2013]       ./ps/common/ps_common.cpp:166           TSKM_ATMT recv ESM_ATMT_ACTIVATE_PDN_CFM
+84600: 2026-11-11 15:17:05.086    [    ATMT]TSKM_ATMT  INF   [112][2013]       at/Mt3GPP/Mt3GPPCommand.cpp:6478        CID=%d,result is OK:0
+84601: 2026-11-11 15:17:05.087    [    ATMT]TSKM_ATMT  LOG   [113][2013]       at/Mt3GPP/Mt3GPPCommand.cpp:597         Set USB IPv4 addr.
+84602: 2026-11-11 15:17:05.089    [    ATMT]TSKM_ATMT  LOG   [114][2013]       at/Mt3GPP/Mt3GPPCommand.cpp:603         Set USB prim dns addr
+84603: 2026-11-11 15:17:05.090    [    ATMT]TSKM_ATMT  LOG   [115][2013]       at/Mt3GPP/Mt3GPPCommand.cpp:609         Set USB second dns addr
+84604: 2026-11-11 15:17:05.092    [    ATMT]TSKM_ATMT  LOG   [116][2013]       at/Mt3GPP/Mt3GPPCommand.cpp:634         [pdp] act cid=%d pdnType=%d:0,1
+84605: 2026-11-11 15:17:05.094    [    ATMT]TSKM_ATMT  LOG   [117][2013]       at/Mt3GPP/Mt3GPPCommand.cpp:635         [pdp] set_ipv4 cid=%d ip0=%d ip1=%d:0,100,66
+84606: 2026-11-11 15:17:05.095    [    ATMT]LWIP    INF   [118][2013]       external/lwip/src/sys_arch.c:1150       [pdp] set_ipv4: cid=%d ip=%d.%d.%d.%d:0,100,66,29,102
+84607: 2026-11-11 15:17:05.097    [    ATMT]LWIP    INF   [119][2013]       external/lwip/src/sys_arch.c:1064       [pdp] find_by_cid: cid=%d:0
+84608: 2026-11-11 15:17:05.098    [    ATMT]LWIP    INF   [120][2013]       external/lwip/src/sys_arch.c:1070       [pdp] find_by_cid: slot %d is NULL, stop search:0
+84609: 2026-11-11 15:17:05.099    [    ATMT]LWIP    INF   [121][2013]       external/lwip/src/sys_arch.c:1088       [pdp] find_by_cid: cid=%d not found, return NULL:0
+84610: 2026-11-11 15:17:05.099    [    ATMT]LWIP    INF   [122][2013]       external/lwip/src/sys_arch.c:1160       [pdp] set_ipv4: cid=%d -> slot 0 (nb_netif):0
+84611: 2026-11-11 15:17:05.100    [    ATMT]LWIP    INF   [123][2013]       external/lwip/src/sys_arch.c:1214       [pdp] set_ipv4: cid=%d using nb_netif name=%c:0,65
+84612: 2026-11-11 15:17:05.101    [    ATMT]LWIP    STR   [124][2013]       external/lwip/src/sys_arch.c:2876       netif_set_ipaddr: netif address being changed
+84613: 
+84614: 2026-11-11 15:17:05.102    [    ATMT]LWIP    INF   [125][2013]       external/lwip/src/sys_arch.c:1245       [pdp] set_ipv4: cid=%d netif up addr=%d.%d.%d.%d:0,100,66,29,102
+84615: 2026-11-11 15:17:05.103    [    ATMT]TSKM_ATMT  LOG   [126][2013]       at/Mt3GPP/Mt3GPPCommand.cpp:645         [pdp] set_dnsv4[0] cid=%d dns0=%d dns1=%d:0,100,96
+84616: 2026-11-11 15:17:05.103    [    ATMT]LWIP    STR   [127][2013]       external/lwip/src/sys_arch.c:2876       dns_setserver_with_pdpid: pdpid=0 numdns=0
+84617: 
+84618: 2026-11-11 15:17:05.103    [     EMM]TSKM_USIM  INF   [128][2014]       ./ps/NAS/USIM/t0transfer.cpp:127        APDU RX len:1
+84619: 2026-11-11 15:17:05.103    [     EMM]TSKM_USIM  STR   [129][2014]       ./ps/NAS/USIM/t0transfer.cpp:73         APDU str: A4
+84620: 2026-11-11 15:17:05.103    [     EMM]TSKM_USIM  INF   [130][2014]       ./ps/NAS/USIM/t0transfer.cpp:1022       [T0TransfersCase4] state is CASE4_BEFORE_SEND_COMMAND_DATA and procedureByteValueType is %k:1210430948
+84621: 2026-11-11 15:17:05.103    [     EMM]TSKM_USIM  INF   [131][2014]       ./ps/NAS/USIM/t0transfer.cpp:99         APDU TX len:2
+84622: 2026-11-11 15:17:05.103    [     EMM]TSKM_USIM  STR   [132][2014]       ./ps/NAS/USIM/t0transfer.cpp:77         APDU str: 6FE3
+84623: 2026-11-11 15:17:05.103    [    ATMT]LWIP    STR   [133][2014]       external/lwip/src/sys_arch.c:2876       dns_setserver_with_pdpid: new pdpid=0 slot=0 start_index=0
+84624: 
+84625: 2026-11-11 15:17:05.103    [    ATMT]LWIP    STR   [134][2014]       external/lwip/src/sys_arch.c:2876       dns_setserver_with_pdpid: pdpid=0 numdns=0 -> dns_servers[0]
+84626: 
+84627: 2026-11-11 15:17:05.104    [    ATMT]0       LOG   [135][2014]       external/lwip/src/core/dns.c:526        [dns] set server(pdp id, current pdp index, dns num):0,0,0
+84628: 2026-11-11 15:17:05.105    [    ATMT]LWIP    INF   [136][2014]       external/lwip/src/sys_arch.c:1382       [pdp] set_dnsv4: cid=%d index=%d addr=%d.%d.%d.%d:0,0,100,96,16,2
+84629: 2026-11-11 15:17:05.106    [    ATMT]TSKM_ATMT  LOG   [137][2014]       at/Mt3GPP/Mt3GPPCommand.cpp:654         [pdp] set_dnsv4[1] cid=%d dns0=%d dns1=%d:0,100,96
+84630: 2026-11-11 15:17:05.106    [    ATMT]LWIP    STR   [138][2014]       external/lwip/src/sys_arch.c:2876       dns_setserver_with_pdpid: pdpid=0 numdns=1
+84631: 
+84632: 2026-11-11 15:17:05.106    [    ATMT]LWIP    STR   [139][2014]       external/lwip/src/sys_arch.c:2876       dns_setserver_with_pdpid: pdpid=0 numdns=1 -> dns_servers[1]
+84633: 
+84634: 2026-11-11 15:17:05.106    [    ATMT]0       LOG   [140][2014]       external/lwip/src/core/dns.c:526        [dns] set server(pdp id, current pdp index, dns num):0,1,1
+84635: 2026-11-11 15:17:05.106    [    ATMT]LWIP    INF   [141][2014]       external/lwip/src/sys_arch.c:1382       [pdp] set_dnsv4: cid=%d index=%d addr=%d.%d.%d.%d:0,1,100,96,16,2
+84636: 2026-11-11 15:17:05.107    [    ATMT]TSKM_MC STR   [142][2014]       ./ps/common/ps_common.cpp:166           TSKM_ATMT recv ESM_ATMT_CGEV_IND
+84637: 2026-11-11 15:17:05.107    [    ATMT]TSKM_MC STR   [143][2014]       ./ps/common/ps_common.cpp:166           TSKM_ATMT recv EMM_ATMT_PLMN_SELE_IND
+84638: 2026-11-11 15:17:05.107    [    ATMT]TSKM_ATMT  INF   [144][2014]       at/MtMain.cpp:1554                      ATMT receive EMM_ATP_PLMN_SELE_IND msg
+84639: 2026-11-11 15:17:05.107    [    ATMT]TSKM_MC STR   [145][2014]       ./ps/common/ps_common.cpp:166           TSKM_ATMT recv EMM_ATMT_REGISTER_STATUS_UPDATE
+84640: 2026-11-11 15:17:05.107    [    ATMT]TSKM_ATMT  INF   [146][2014]       at/Mt3GPP/mtpacketdomaincommand.cpp:79  current mode is LTE-FDD mode
+84641: 2026-11-11 15:17:05.107    [    ATMT]TSKM_ATMT  INF   [147][2014]       at/Mt3GPP/mtpacketdomaincommand.cpp:92  Report to AT ATP : registerStatus is changed to %d :1
+84642: 2026-11-11 15:17:05.107    [    ATMT]TSKM_ATMT  INF   [148][2014]       at/Mt3GPP/mtpacketdomaincommand.cpp:104 Report to AT ATP : Tac is changed to %2x,%2x :0,28
+84643: 2026-11-11 15:17:05.107    [    ATMT]TSKM_EMM  INF   [149][2014]       ./ps/NAS/EMM/EmmMain.cpp:1096           emm_set_sleep_state evt = %d, locked = %d:16,1
+84644: 2026-11-11 15:17:05.107    [    ATMT]TSKM_ATMT  STR   [150][2014]       at/MtMain.cpp:4680                      CMD URC:%s,REGISTERNOTIFY
+84645: 2026-11-11 15:17:05.107    [    ATMT]TSKM_ATMT  INF   [151][2014]       at/MtMain.cpp:4122                      AT response space handle index %d, prefixIsPresent %d, isUrc %d:18,0,1
+84646: 2026-11-11 15:17:05.107    [     EMM]TSKM_USIM  INF   [152][2015]       ./ps/NAS/USIM/t0transfer.cpp:127        APDU RX len:1
+84647: 2026-11-11 15:17:05.107    [     EMM]TSKM_USIM  STR   [153][2015]       ./ps/NAS/USIM/t0transfer.cpp:73         APDU str: 61
+84648: 2026-11-11 15:17:05.107    [     EMM]TSKM_USIM  INF   [154][2015]       ./ps/NAS/USIM/t0transfer.cpp:1193       [T0TransfersCase4] state is CASE4_AFTER_SEND_COMMAND_DATA and procedureByteValueType is %k:1210430892
+84649: 2026-11-11 15:17:05.107    [     EMM]TSKM_USIM  INF   [155][2016]       ./ps/NAS/USIM/t0transfer.cpp:127        APDU RX len:1
+84650: 2026-11-11 15:17:05.107    [     EMM]TSKM_USIM  STR   [156][2016]       ./ps/NAS/USIM/t0transfer.cpp:73         APDU str: C0
+84651: 2026-11-11 15:17:05.107    [     EMM]TSKM_USIM  INF   [157][2016]       ./ps/NAS/USIM/t0transfer.cpp:1193       [T0TransfersCase4] state is CASE4_AFTER_SEND_COMMAND_DATA and procedureByteValueType is %k:1210430948
+84652: 2026-11-11 15:17:05.107    [     EMM]TSKM_USIM  INF   [158][2017]       ./ps/NAS/USIM/t0transfer.cpp:127        APDU RX len:27
+84653: 2026-11-11 15:17:05.107    [     EMM]TSKM_USIM  STR   [159][2017]       ./ps/NAS/USIM/t0transfer.cpp:73         APDU str: 62178202412183026FE38A01058B036F0605800200128801F09000
+84654: 2026-11-11 15:17:05.107    [     EMM]TSKM_USIM  TRC   [160][2018]       ./ps/NAS/USIM/UiccPresenceDetectionTimerProcess.cpp:27  Stop Inactivity timer
+84655: 2026-11-11 15:17:05.107    [     EMM]TSKO_PLM  INF   [161][2018]       platform/core/pl_lk.c:1504              Timer reKilled
+84656: 2026-11-11 15:17:05.107    [     EMM]TSKM_USIM  TRC   [162][2018]       ./ps/NAS/USIM/UiccPresenceDetectionTimerProcess.cpp:45  Stop Periodic Status timer
+84657: 2026-11-11 15:17:05.107    [     EMM]TSKO_PLM  INF   [163][2018]       platform/core/pl_lk.c:1504              Timer reKilled
+84658: 2026-11-11 15:17:05.107    [     EMM]TSKM_USIM  INF   [164][2018]       ./ps/NAS/USIM/t0transfer.cpp:1453       T0Transfers,IN!
+84659: 2026-11-11 15:17:05.107    [     EMM]TSKM_USIM  INF   [165][2018]       ./ps/NAS/USIM/t0transfer.cpp:792        [T0TransfersCase3] start !!!
+84660: 2026-11-11 15:17:05.107    [     EMM]TSKM_USIM  INF   [166][2018]       ./ps/NAS/USIM/t0transfer.cpp:99         APDU TX len:5
+84661: 2026-11-11 15:17:05.107    [     EMM]TSKM_USIM  STR   [167][2018]       ./ps/NAS/USIM/t0transfer.cpp:77         APDU str: 00D6000012
+84662: 2026-11-11 15:17:05.107    [     EMM]TSKM_USIM  INF   [168][2018]       ./ps/NAS/USIM/t0transfer.cpp:127        APDU RX len:1
+84663: 2026-11-11 15:17:05.107    [     EMM]TSKM_USIM  STR   [169][2018]       ./ps/NAS/USIM/t0transfer.cpp:73         APDU str: D6
+84664: 2026-11-11 15:17:05.107    [     EMM]TSKM_USIM  INF   [170][2018]       ./ps/NAS/USIM/t0transfer.cpp:818        [T0TransfersCase3] state is CASE3_BEFORE_SNED_COMMAND_DATA and procedureByteValueType is %k:1210430948
+84665: 2026-11-11 15:17:05.107    [     EMM]TSKM_USIM  INF   [171][2018]       ./ps/NAS/USIM/t0transfer.cpp:99         APDU TX len:18
+84666: 2026-11-11 15:17:05.107    [     EMM]TSKM_USIM  STR   [172][2018]       ./ps/NAS/USIM/t0transfer.cpp:77         APDU str: 0BF609F13000020A53E8000D09F130001C00
+84667: 2026-11-11 15:17:05.107    [    ATMT]TSKM_EMM  INF   [173][2019]       ./ps/NAS/EMM/EmmMain.cpp:1096           emm_set_sleep_state evt = %d, locked = %d:0,0
+84668: 2026-11-11 15:17:05.107    [    ATMT]TSKM_EMM  INF   [174][2019]       ./ps/NAS/EMM/EmmMain.cpp:1096           emm_set_sleep_state evt = %d, locked = %d:16,0
+84669: 2026-11-11 15:17:05.107    [    ATMT]TSKM_MC STR   [175][2020]       ./ps/common/ps_common.cpp:166           TSKM_ATMT recv EMM_ATMT_ATTACH_STATUS_UPD
+84670: 2026-11-11 15:17:05.107    [    ATMT]TSKM_MC STR   [176][2020]       ./ps/common/ps_common.cpp:166           TSKM_ATMT recv PS_APP_NETWORK_RESTORED_IND
+84671: 2026-11-11 15:17:05.109    [    ATMT]TSKM_ATMT  INF   [177][2020]       at/Hisi/source/AtHisiCommand.cpp:2793   sockQueueSendAsynHandle queue begin
+84672: 2026-11-11 15:17:05.111    [    ATMT]TSKM_ATMT  ERR   [178][2020]       at/Hisi/source/AtHisiCommand.cpp:2797   sockQueueSendHandleTask queue  isTaskRunning 1
+84673: 2026-11-11 15:17:05.112    [    ATMT]TSKM_ATMT  INF   [179][2020]       at/Hisi/source/AtHisiCommand.cpp:6059   aepQueueSendAsynHandle queue begin
+84674: 2026-11-11 15:17:05.112    [    ATMT]TSKM_ATMT  ERR   [180][2020]       at/Hisi/source/AtHisiCommand.cpp:6063   aepQueueSendHandleTask queue NULL or isTaskRunning 1
+84675: 2026-11-11 15:17:05.113    [    ATMT]TSKM_MC STR   [181][2020]       ./ps/common/ps_common.cpp:166           TSKM_ATMT recv ATMT_NBIPR_STATE_IND
+84676: 2026-11-11 15:17:05.113    [     EMM]TSKM_USIM  INF   [182][2036]       ./ps/NAS/USIM/t0transfer.cpp:127        APDU RX len:1
+84677: 2026-11-11 15:17:05.113    [     EMM]TSKM_USIM  STR   [183][2036]       ./ps/NAS/USIM/t0transfer.cpp:73         APDU str: 90
+84678: 2026-11-11 15:17:05.113    [     EMM]TSKM_USIM  INF   [184][2036]       ./ps/NAS/USIM/t0transfer.cpp:941        [T0TransfersCase3] state is CASE3_AFTER_SEND_COMMAND_DATA and procedureByteValueType is %k:1210430832
+84679: 2026-11-11 15:17:05.113    [     EMM]TSKM_USIM  INF   [185][2036]       ./ps/NAS/USIM/UsimCommandCheck.cpp:844  Update success.SW1 SW2 = 0x%.2x%.2x:144,0
+84680: 2026-11-11 15:17:05.114    [     EMM]TSKM_USIM  INF   [186][2036]       ./ps/NAS/USIM/UsimTypes.cpp:1071        Update TRANSPARENT EF success
+84681: 2026-11-11 15:17:05.115    [     EMM]TSKM_USIM  INF   [187][2036]       ./ps/NAS/USIM/UsimConfigManagement.cpp:615  Encode and write EFEPSLOCI success
+84682: 2026-11-11 15:17:05.115    [     EMM]TSKM_EMM  INF   [188][2036]       ./ps/NAS/EMM/EmmMain.cpp:1096           emm_set_sleep_state evt = %d, locked = %d:18,0
+84683: 2026-11-11 15:17:05.115    [     EMM]TSKM_MC STR   [189][2036]       ./ps/common/ps_common.cpp:166           TSKM_RRC recv EMM_RRC_IDENTITY_CONFIG in state(RRC_MST_CONNECTED,RRC_SST_INIT)
+84684: 2026-11-11 15:17:05.116    [     EMM]TSKM_RRC  INF   [190][2036]       ./ps/rrc/rrc_main.c:960                 RRC had received nas_IdentityConfig message!tmsi cmd=%d:0
+84685: 2026-11-11 15:17:05.116    [     EMM]TSKM_MC STR   [191][2036]       ./ps/common/ps_common.cpp:166           TSKM_ESM recv EMM_ESM_ATTACH_STATUS_UPD
+84686: 2026-11-11 15:17:05.117    [     EMM]TSKM_ESM  INF   [192][2036]       ./ps/NAS/ESM/EsmMain.cpp:1160           esmInstance %d,lastEsmInstanceIndex %d,msgid:0,6,312
+84687: 2026-11-11 15:17:05.117    [     L1C]TSKM_L1C  INF   [193][2047]       phy/tracking/phy_agc.c:1443             Agc stop
+84688: 2026-11-11 15:17:05.117    [     L1C]TSKM_L1C  INF   [194][2047]       phy/ul/phy_ul_npusch.c:9068             6666 USCH dfeWait hp txPoint retran:204,7,206,1382,1181,1,0
+84689: 2026-11-11 15:17:05.117    [     L1C]TSKM_L1C  INF   [195][2047]       phy/ul/phy_ul_npusch.c:9123             Tx Tim1:8,1,3,1211,1181,454232835,959654689
+84690: 2026-11-11 15:17:05.117    [     L1C]0       DIS   [196][2047]       phy/fe/phy_fe_driver.c:347              apc find:0,23,23
+84691: 2026-11-11 15:17:05.117    [     L1C]0       INF   [197][2047]       phy/fe/phy_dfe.c:4415                   APC IQLO: DCI:, DCQ:, IQ1:, IQ2:\n:65525,2,-32,40
+84692: 2026-11-11 15:17:05.117    [     L1C]0       DIS   [198][2047]       phy/fe/phy_rfe.c:4075                   CALC:-5,-423500,21,-11,10
+84693: 2026-11-11 15:17:05.117    [     L1C]0       INF   [199][2047]       phy/fe/phy_rfe.c:4077                   Apc:Freq freq,L_freq,H_freq,L_gain=, H_gain,k, gain:15842500,16266000,16300000,-11,-13,-5,10
+84694: 2026-11-11 15:17:05.117    [     L1C]0       INF   [200][2047]       phy/fe/phy_dfe.c:4526                   Apc Temp::1946,1979,4,-12
+84695: 2026-11-11 15:17:05.117    [     L1C]0       DIS   [201][2047]       phy/fe/phy_fe_driver.c:388              apc ORI:0,240,0,-6,255,23,255,2
+
+===== L103755-L103770 =====
+103755: 2026-11-11 15:18:21.860    [     L1C]TSKM_L1C  INF   [249][7104]       phy/dl/phy_dl.c:3232                    NrsTfo:3,7,29,-492,-15,32,3,255
+103756: 2026-11-11 15:18:21.860    [     L1C]TSKM_L1C  INF   [250][7105]       phy/dl/phy_dl.c:3232                    NrsTfo:4,7,-29,-14,-3,128,1,255
+103757: 2026-11-11 15:18:21.860    [     L1C]TSKM_L1C  INF   [251][7107]       phy/dl/phy_dl.c:3232                    NrsTfo:6,7,-20,-329,-18,16,4,255
+103758: 2026-11-11 15:18:21.860    [     L1C]TSKM_L1C  INF   [252][7108]       phy/dl/phy_dl.c:3232                    NrsTfo:7,7,-9,-277,-9,144,4,255
+103759: 2026-11-11 15:18:21.860    [     L1C]TSKM_L1C  INF   [253][7109]       phy/dl/phy_dl.c:3232                    NrsTfo:8,7,-17,-52,-10,464,16,255
+103760: 2026-11-11 15:18:21.860    [     L1C]TSKM_L1C  ERR   [254][7110]       phy/dl/phy_dl_snr_est.c:894              Snr abnormal, out of service:23168,4220,5
+103761: 2026-11-11 15:18:21.860    [     EMM]TSKM_MC STR   [255][7110]       ./ps/common/ps_common.cpp:166           TSKM_RRC recv L1C_RRC_OUT_OF_SERVICE_INDICATION in state(RRC_MST_CAMP_NORMAL,RRC_SST_INIT)
+103762: 2026-11-11 15:18:21.860    [     EMM]TSKM_RRC  ERR   [  0][7110]       ./ps/rrc/RRCE/rrce_fsm_handlers.c:1052  Recv l1c out of service ind,cause %d:5
+103763: 2026-11-11 15:18:21.860    [     EMM]TSKM_RRC  INF   [  1][7110]       ./ps/rrc/RRCE/rrce_utils.c:3969         Stop all meas
+103764: 2026-11-11 15:18:21.860    [     EMM]TSKM_RRC  LOG   [  2][7110]       ./ps/rrc/rrc_utils.c:2321               rrc_alloc_tar_sibs_mem
+103765: 2026-11-11 15:18:21.860    [     EMM]TSKM_RRC  ERR   [  3][7110]       ./ps/rrc/rrc_utils.c:2332               rrc code %k:465962112
+103766: 2026-11-11 15:18:21.860    [     EMM]TSKM_RRC  INF   [  5][7110]       ./ps/rrc/CSE/cse_utils.c:683            Start cell select common
+103767: 2026-11-11 15:18:21.860    [     EMM]TSKM_RRC  STR   [  6][7110]       ./ps/rrc/rrc_utils.c:71                 Set rrc state(RRC_MST_CELL_SEL,RRC_SST_W_CS_CFM)
+103768: 2026-11-11 15:18:21.860    [     EMM]TSKM_RRC  INF   [  7][7110]       ./ps/rrc/Procedures/cell_search.c:216   stBarPlmnCtrlNum %d:0
+103769: 2026-11-11 15:18:21.860    [     EMM]TSKM_RRC  INF   [  8][7110]       ./ps/rrc/Procedures/cell_search.c:269   Start cs timer %ds for freq %d,black cellNum %d:10,196702,0
+103770: 2026-11-11 15:18:21.860    [     L1C]TSKM_L1C  INF   [  9][7111]       phy/tracking/phy_agc.c:1656             Agc Conunter1:4,0,0,289,568,-18,-26,15
+
+===== L112705-L112720 =====
+112705: 2026-11-11 15:19:02.618    [     L1C]TSKM_L1C  INF   [157][6905]       phy/dl/phy_dl.c:3232                    NrsTfo:4,7,-37,-8,-2,160,1,255
+112706: 2026-11-11 15:19:02.618    [     L1C]TSKM_L1C  INF   [158][6907]       phy/dl/phy_dl.c:3232                    NrsTfo:6,7,1,-533,-7,8688,160,255
+112707: 2026-11-11 15:19:02.618    [     L1C]TSKM_L1C  INF   [159][6908]       phy/dl/phy_dl.c:3232                    NrsTfo:7,7,-36,104,-12,6736,340,255
+112708: 2026-11-11 15:19:02.618    [     L1C]TSKM_L1C  INF   [160][6909]       phy/dl/phy_dl.c:3232                    NrsTfo:8,7,-26,155,-2,640,4,255
+112709: 2026-11-11 15:19:02.618    [     L1C]TSKM_L1C  ERR   [161][6910]       phy/dl/phy_dl_snr_est.c:894              Snr abnormal, out of service:60720,9391,6
+112710: 2026-11-11 15:19:02.618    [     EMM]TSKM_MC STR   [162][6910]       ./ps/common/ps_common.cpp:166           TSKM_RRC recv L1C_RRC_OUT_OF_SERVICE_INDICATION in state(RRC_MST_CAMP_NORMAL,RRC_SST_INIT)
+112711: 2026-11-11 15:19:02.618    [     EMM]TSKM_RRC  ERR   [163][6910]       ./ps/rrc/RRCE/rrce_fsm_handlers.c:1052  Recv l1c out of service ind,cause %d:5
+112712: 2026-11-11 15:19:02.618    [     EMM]TSKM_RRC  INF   [164][6910]       ./ps/rrc/RRCE/rrce_utils.c:3969         Stop all meas
+112713: 2026-11-11 15:19:02.618    [     EMM]TSKM_RRC  LOG   [165][6910]       ./ps/rrc/rrc_utils.c:2321               rrc_alloc_tar_sibs_mem
+112714: 2026-11-11 15:19:02.618    [     EMM]TSKM_RRC  ERR   [166][6910]       ./ps/rrc/rrc_utils.c:2332               rrc code %k:452896640
+112715: 2026-11-11 15:19:02.619    [     EMM]TSKM_RRC  INF   [168][6910]       ./ps/rrc/CSE/cse_utils.c:683            Start cell select common
+112716: 2026-11-11 15:19:02.619    [     EMM]TSKM_RRC  STR   [169][6910]       ./ps/rrc/rrc_utils.c:71                 Set rrc state(RRC_MST_CELL_SEL,RRC_SST_W_CS_CFM)
+112717: 2026-11-11 15:19:02.619    [     EMM]TSKM_RRC  INF   [170][6910]       ./ps/rrc/Procedures/cell_search.c:216   stBarPlmnCtrlNum %d:0
+112718: 2026-11-11 15:19:02.619    [     EMM]TSKM_RRC  INF   [171][6910]       ./ps/rrc/Procedures/cell_search.c:269   Start cs timer %ds for freq %d,black cellNum %d:10,196702,0
+112719: 2026-11-11 15:19:02.619    [     L1C]TSKM_L1C  INF   [172][6911]       phy/tracking/phy_agc.c:1656             Agc Conunter1:2,0,327,6984,9909,-4,-13,15
+112720: 2026-11-11 15:19:02.619    [     L1C]TSKM_L1C  INF   [173][6911]       phy/tracking/phy_agc.c:1443             Agc stop
+
+===== L121638-L121655 =====
+121638: 2026-11-11 15:19:43.031    [     L1C]TSKM_L1C  INF   [ 60][6385]       phy/dl/phy_dl.c:3232                    NrsTfo:4,7,-14,-36,-5,80,1,255
+121639: 2026-11-11 15:19:43.031    [     L1C]TSKM_L1C  INF   [ 61][6387]       phy/dl/phy_dl.c:3232                    NrsTfo:6,7,-25,131,-1,240,1,255
+121640: 2026-11-11 15:19:43.031    [     L1C]TSKM_L1C  INF   [ 62][6388]       phy/dl/phy_dl.c:3232                    NrsTfo:7,7,-17,109,-9,32,1,255
+121641: 2026-11-11 15:19:43.031    [     L1C]TSKM_L1C  INF   [ 63][6389]       phy/dl/phy_dl.c:3232                    NrsTfo:8,7,8,533,-12,16,1,255
+121642: 2026-11-11 15:19:43.031    [     L1C]TSKM_L1C  ERR   [ 64][6390]       phy/dl/phy_dl_snr_est.c:894              Snr abnormal, out of service:32144,2705,11
+121643: 2026-11-11 15:19:43.031    [     EMM]TSKM_MC STR   [ 65][6390]       ./ps/common/ps_common.cpp:166           TSKM_RRC recv L1C_RRC_OUT_OF_SERVICE_INDICATION in state(RRC_MST_CAMP_NORMAL,RRC_SST_INIT)
+121644: 2026-11-11 15:19:43.031    [     EMM]TSKM_RRC  ERR   [ 66][6390]       ./ps/rrc/RRCE/rrce_fsm_handlers.c:1052  Recv l1c out of service ind,cause %d:5
+121645: 2026-11-11 15:19:43.031    [     EMM]TSKM_RRC  INF   [ 67][6390]       ./ps/rrc/RRCE/rrce_utils.c:3969         Stop all meas
+121646: 2026-11-11 15:19:43.031    [     EMM]TSKM_RRC  LOG   [ 68][6390]       ./ps/rrc/rrc_utils.c:2321               rrc_alloc_tar_sibs_mem
+121647: 2026-11-11 15:19:43.031    [     EMM]TSKM_RRC  ERR   [ 69][6390]       ./ps/rrc/rrc_utils.c:2332               rrc code %k:418793088
+121648: 2026-11-11 15:19:43.031    [     EMM]TSKM_RRC  INF   [ 71][6390]       ./ps/rrc/CSE/cse_utils.c:683            Start cell select common
+121649: 2026-11-11 15:19:43.031    [     EMM]TSKM_RRC  STR   [ 72][6390]       ./ps/rrc/rrc_utils.c:71                 Set rrc state(RRC_MST_CELL_SEL,RRC_SST_W_CS_CFM)
+121650: 2026-11-11 15:19:43.031    [     EMM]TSKM_RRC  INF   [ 73][6390]       ./ps/rrc/Procedures/cell_search.c:216   stBarPlmnCtrlNum %d:0
+121651: 2026-11-11 15:19:43.031    [     EMM]TSKM_RRC  INF   [ 74][6390]       ./ps/rrc/Procedures/cell_search.c:269   Start cs timer %ds for freq %d,black cellNum %d:10,196702,0
+121652: 2026-11-11 15:19:43.031    [     L1C]TSKM_L1C  INF   [ 75][6391]       phy/tracking/phy_agc.c:1656             Agc Conunter1:5,0,0,597,268,-15,-29,15
+121653: 2026-11-11 15:19:43.031    [     L1C]TSKM_L1C  INF   [ 76][6391]       phy/tracking/phy_agc.c:1443             Agc stop
+121654: 2026-11-11 15:19:43.031    [     L1C]TSKM_L1C  INF   [ 77][6391]       phy/dl/phy_dl.c:3232                    NrsTfo:0,7,-5,109,-5,96,1,255
+121655: 2026-11-11 15:19:43.031    [     L1C]TSKM_L1C  INF   [ 78][6391]       phy/tracking/phy_afc_atc.c:1638         foInfo cellid:404,-3,-16242,435,-20,-8,-8,432
+
+===== L125235-L125280 =====
+125235: 2026-11-11 15:19:57.715    [     L1C]TSKM_L1C  INF   [ 41][559]        phy/dl/phy_dl.c:3232                    NrsTfo:8,7,-7,-23,3,4944,9,255
+125236: 2026-11-11 15:19:57.715    [     L1C]TSKM_L1C  INF   [ 42][560]        phy/dl/phy_dl.c:3232                    NrsTfo:9,7,2,77,-3,1632,12,255
+125237: 2026-11-11 15:19:57.715    [     L1C]TSKM_L1C  INF   [ 43][561]        phy/dl/phy_dl.c:3232                    NrsTfo:0,7,17,275,-9,1424,42,255
+125238: 2026-11-11 15:19:57.715    [     L1C]TSKM_L1C  INF   [ 44][561]        phy/meas/phy_meas.c:813                 finnal RsrpDbm:-118,5,16255,1211,8
+125239: 2026-11-11 15:19:57.715    [     L1C]TSKM_L1C  INF   [ 45][561]        phy/tracking/phy_afc_atc.c:1638         foInfo cellid:7,-4,-17940,1218,4,-3,-3,366
+125240: 2026-11-11 15:19:57.715    [     L1C]TSKM_L1C  INF   [ 46][561]        phy/tracking/phy_afc_atc.c:1960         FO:7,-17933,16255,16255,-17933,-17933,7,8
+125241: 2026-11-11 15:19:57.824    [     L1C]TSKM_L1C  WARN  [ 47][600]        phy/lpc/phy_lpc.c:3494                  cannot sleep
+125242: 2026-11-11 15:19:57.824    [     L1C]TSKM_L1C  INF   [ 48][600]        phy/lpc/phy_lpc.c:3511                  LpcProc1:3,0,1,41365888,471215846,1,1220,1219
+125243: 2026-11-11 15:19:57.824    [     L1C]TSKM_L1C  INF   [ 50][644]        phy/dl/phy_dl.c:3232                    NrsTfo:3,7,-3,4,9,2064,1,255
+125244: 2026-11-11 15:19:57.824    [     L1C]TSKM_L1C  INF   [ 51][645]        phy/dl/phy_dl.c:3232                    NrsTfo:4,7,-5,66,3,1760,3,255
+125245: 2026-11-11 15:19:57.824    [ console]0       STR   [ 52][646]        platform/core/console.c:938             at+cereg?
+125246: 2026-11-11 15:19:57.825    [    ATMT]TSKM_MC STR   [ 53][646]        ./ps/common/ps_common.cpp:166           TSKM_ATMT recv ATP_COMMAND_STRING
+125247: 2026-11-11 15:19:57.825    [    ATMT]TSKM_ATMT  STR   [ 54][646]        at/MtMain.cpp:2449                      CMD IN:%s,at+cereg?
+125248: 2026-11-11 15:19:57.825    [    ATMT]TSKM_ATMT  INF   [ 55][646]        at/MtMain.cpp:4122                      AT response space handle index %d, prefixIsPresent %d, isUrc %d:6,1,0
+125249: 2026-11-11 15:19:57.825    [     L1C]TSKM_L1C  INF   [ 56][647]        phy/dl/phy_dl.c:3232                    NrsTfo:6,7,-4,-40,3,1584,3,255
+125250: 2026-11-11 15:19:57.825    [     L1C]TSKM_L1C  INF   [ 57][647]        phy/meas/phy_meas.c:426                 SnrCal :-5,-1,4,4
+125251: 2026-11-11 15:19:57.825    [     L1C]TSKM_L1C  INF   [ 58][647]        phy/meas/phy_meas.c:457                 ----TestMode,newSnr,AgcValue,L1Status:0,-5,0,255
+125252: 2026-11-11 15:19:57.825    [     L1C]TSKM_L1C  INF   [ 59][648]        phy/dl/phy_dl.c:3232                    NrsTfo:7,7,27,-344,-10,3552,115,255
+125253: 2026-11-11 15:19:57.825    [     L1C]TSKM_L1C  INF   [ 60][649]        phy/dl/phy_dl.c:3232                    NrsTfo:8,7,-19,53,-3,7280,52,255
+125254: 2026-11-11 15:19:57.825    [     L1C]TSKM_L1C  INF   [ 61][651]        phy/tracking/phy_agc.c:1656             Agc Conunter1:5,0,0,370,715,-17,-25,15
+125255: 2026-11-11 15:19:57.825    [     L1C]TSKM_L1C  INF   [ 62][651]        phy/tracking/phy_agc.c:1443             Agc stop
+125256: 2026-11-11 15:19:57.825    [     L1C]TSKM_L1C  INF   [ 63][651]        phy/dl/phy_dl.c:3232                    NrsTfo:0,7,-8,-53,5,4208,5,255
+125257: 2026-11-11 15:19:57.825    [     L1C]TSKM_L1C  INF   [ 64][651]        phy/tracking/phy_afc_atc.c:1638         foInfo cellid:-20,-6,-17933,1220,4,-9,-6,366
+125258: 2026-11-11 15:19:57.825    [     L1C]TSKM_L1C  INF   [ 65][651]        phy/tracking/phy_afc_atc.c:1960         FO:-20,-17953,16255,16255,-17953,-17953,7,8
+125259: 2026-11-11 15:19:57.825    [     L1C]TSKM_L1C  INF   [ 66][651]        phy/tracking/phy_afc_atc.c:1200         time compensate:0,-1,1221,0,-1,0
+125260: 2026-11-11 15:19:57.825    [     L1C]TSKM_L1C  INF   [ 67][652]        phy/tracking/phy_agc.c:1503             Agc start:1920,255,0,0,3,2,2
+125261: 2026-11-11 15:19:57.825    [    ATMT]TSKM_EMM  INF   [ 68][656]        ./ps/NAS/EMM/EmmMain.cpp:1096           emm_set_sleep_state evt = %d, locked = %d:0,0
+125262: 2026-11-11 15:19:57.825    [    ATMT]TSKM_ATMT  STR   [ 69][656]        at/MtMain.cpp:4435                      CMD OUT: ,+CEREG:0,1
+125263: 2026-11-11 15:19:57.825    [    ATMT]TSKM_EMM  INF   [ 70][656]        ./ps/NAS/EMM/EmmMain.cpp:1096           emm_set_sleep_state evt = %d, locked = %d:2,0
+125264: 2026-11-11 15:19:57.825    [      MC]TSKM_MC INF   [ 71][656]        ./ps/MasterCtrl/mc.c:1388               MC receive msg, msg id %d, msg name %k, state %d:170,1499922432,1
+125265: 2026-11-11 15:19:57.825    [      MC]TSKM_MC INF   [ 72][656]        ./ps/MasterCtrl/mc.c:177                Start wait time %dms:10000
+125266: 2026-11-11 15:19:57.825    [      MC]TSKO_PLM  INF   [ 73][656]        platform/core/pl_lk.c:1504              Timer reKilled
+125267: 2026-11-11 15:19:57.825    [      MC]TSKM_EMM  INF   [ 74][656]        ./ps/NAS/EMM/EmmMain.cpp:1096           emm_set_sleep_state evt = %d, locked = %d:19,1
+125268: 2026-11-11 15:19:57.825    [     L1C]TSKM_L1C  INF   [ 75][671]        phy/msg/phy_msg.c:2234                  Scell(CarrierFreq,CellId),rsrp,rsrq,rssi,snr,diff:196702,366,-118,-8,-109,4,0
+125269: 2026-11-11 15:19:57.825    [     EMM]TSKM_MC STR   [ 76][671]        ./ps/common/ps_common.cpp:166           TSKM_RRC recv L1C_RRC_IDLE_MEAS_RSLT_IND in state(RRC_MST_CAMP_NORMAL,RRC_SST_INIT)
+125270: 2026-11-11 15:19:57.825    [     EMM]TSKM_RRC  INF   [ 77][671]        ./ps/rrc/BCFE/bcfe_utils.c:974          sib1 sQRxLevMin %d, PEMAX1 %d,PEMAX2 %d,PUmax %d:-70,23,23,23
+125271: 2026-11-11 15:19:57.825    [     EMM]TSKM_RRC  INF   [ 78][671]        ./ps/rrc/RRCE/rrce_utils.c:970          Only fulfill S-cell meas
+125272: 2026-11-11 15:19:57.825    [     EMM]TSKM_RRC  INF   [ 79][671]        ./ps/rrc/RRCE/rrce_utils.c:1164         Meas type match
+125273: 2026-11-11 15:19:57.825    [     EMM]TSKM_RRC  INF   [ 80][671]        ./ps/rrc/RRCE/rrce_fsm_handlers.c:580   gu8PhyCanSleep edrxstate=%d  %d   %d  %d:0,0,0,0
+125274: 2026-11-11 15:19:57.825    [     L1C]TSKM_L1C  INF   [ 81][721]        phy/dl/phy_dl.c:5880                    90msHeadToAdjust:1,1222,1221
+125275: 2026-11-11 15:19:57.825    [     L1C]TSKM_L1C  INF   [ 82][734]        phy/dl/phy_dl.c:3232                    NrsTfo:3,7,1,37,10,10368,4,255
+125276: 2026-11-11 15:19:57.825    [     L1C]TSKM_L1C  INF   [ 83][735]        phy/dl/phy_dl.c:3232                    NrsTfo:4,7,4,-102,-2,9152,48,255
+125277: 2026-11-11 15:19:57.825    [     L1C]TSKM_L1C  INF   [ 84][737]        phy/dl/phy_dl.c:3232                    NrsTfo:6,7,3,-72,8,11488,7,255
+125278: 2026-11-11 15:19:57.825    [     L1C]TSKM_L1C  INF   [ 85][738]        phy/dl/phy_dl.c:3232                    NrsTfo:7,7,-7,50,7,8960,6,255
+125279: 2026-11-11 15:19:57.826    [     L1C]TSKM_L1C  INF   [ 86][739]        phy/dl/phy_dl.c:3232                    NrsTfo:8,7,0,-52,2,11760,25,255
+125280: 2026-11-11 15:19:57.826    [     L1C]TSKM_L1C  INF   [ 87][739]        phy/meas/phy_meas.c:426                 SnrCal :-4,-2,3,3
+
+===== L130680-L130890 =====
+130680: 2026-11-11 15:20:22.720    [     L1C]TSKM_L1C  INF   [ 76][5101]       phy/tracking/phy_afc_atc.c:1960         FO:-100,-20869,16255,16255,-20869,-20869,7,8
+130681: 2026-11-11 15:20:22.720    [     L1C]TSKM_L1C  INF   [ 77][5101]       phy/tracking/phy_afc_atc.c:1200         time compensate:0,-2,1792,0,-1,0
+130682: 2026-11-11 15:20:22.830    [     L1C]TSKM_L1C  INF   [ 78][5160]       phy/lpc/phy_lpc.c:739                   diff time:836,5160
+130683: 2026-11-11 15:20:22.830    [     L1C]TSKM_L1C  INF   [ 79][5160]       phy/dl/phy_dl_pdcch.c:4186              drx Pag Start:836,515,9,569,9,1,0
+130684: 2026-11-11 15:20:22.830    [     L1C]TSKM_L1C  INF   [ 80][5171]       phy/dl/phy_dl.c:5880                    90msHeadToAdjust:1,1793,1792
+130685: 2026-11-11 15:20:22.830    [     L1C]TSKM_L1C  INF   [ 81][5184]       phy/dl/phy_dl.c:3232                    NrsTfo:3,7,-3,39,3,2688,5,255
+130686: 2026-11-11 15:20:22.830    [     L1C]TSKM_L1C  INF   [ 82][5185]       phy/dl/phy_dl.c:3232                    NrsTfo:4,7,-9,195,-3,1152,8,255
+130687: 2026-11-11 15:20:22.830    [     L1C]TSKM_L1C  INF   [ 83][5187]       phy/dl/phy_dl.c:3232                    NrsTfo:6,7,-4,159,-5,784,8,255
+130688: 2026-11-11 15:20:22.830    [     L1C]TSKM_L1C  INF   [ 84][5188]       phy/dl/phy_dl.c:3232                    NrsTfo:7,7,-7,379,-8,496,10,255
+130689: 2026-11-11 15:20:22.830    [     L1C]TSKM_L1C  INF   [ 85][5189]       phy/dl/phy_dl.c:3232                    NrsTfo:8,7,-10,-69,-1,1760,8,255
+130690: 2026-11-11 15:20:22.830    [     L1C]TSKM_L1C  INF   [ 86][5191]       phy/tracking/phy_agc.c:1656             Agc Conunter1:3,0,7,988,1493,-13,-22,15
+130691: 2026-11-11 15:20:22.830    [     L1C]TSKM_L1C  INF   [ 87][5191]       phy/tracking/phy_agc.c:1443             Agc stop
+130692: 2026-11-11 15:20:22.830    [     L1C]TSKM_L1C  INF   [ 88][5191]       phy/dl/phy_dl.c:3232                    NrsTfo:0,7,29,107,-4,4256,40,255
+130693: 2026-11-11 15:20:22.830    [     L1C]TSKM_L1C  INF   [ 89][5191]       phy/msg/phy_msg.c:2234                  Scell(CarrierFreq,CellId),rsrp,rsrq,rssi,snr,diff:196702,366,-128,-12,-116,-3,0
+130694: 2026-11-11 15:20:22.830    [     L1C]TSKM_L1C  INF   [ 90][5191]       phy/tracking/phy_afc_atc.c:1638         foInfo cellid:80,-1,-20869,1793,-3,-5,0,366
+130695: 2026-11-11 15:20:22.830    [     L1C]TSKM_L1C  INF   [ 91][5191]       phy/tracking/phy_afc_atc.c:1960         FO:80,-20789,16255,16255,-20789,-20789,7,8
+130696: 2026-11-11 15:20:22.830    [     L1C]TSKM_L1C  INF   [ 92][5191]       phy/tracking/phy_afc_atc.c:1200         time compensate:0,0,1793,0,-1,0
+130697: 2026-11-11 15:20:22.831    [     EMM]TSKM_MC STR   [ 93][5191]       ./ps/common/ps_common.cpp:166           TSKM_RRC recv L1C_RRC_IDLE_MEAS_RSLT_IND in state(RRC_MST_CAMP_NORMAL,RRC_SST_INIT)
+130698: 2026-11-11 15:20:22.831    [     EMM]TSKM_RRC  INF   [ 94][5191]       ./ps/rrc/BCFE/bcfe_utils.c:974          sib1 sQRxLevMin %d, PEMAX1 %d,PEMAX2 %d,PUmax %d:-70,23,23,23
+130699: 2026-11-11 15:20:22.831    [     EMM]TSKM_RRC  INF   [ 95][5191]       ./ps/rrc/RRCE/rrce_utils.c:970          Only fulfill S-cell meas
+130700: 2026-11-11 15:20:22.831    [     EMM]TSKM_RRC  INF   [ 96][5191]       ./ps/rrc/RRCE/rrce_utils.c:1164         Meas type match
+130701: 2026-11-11 15:20:22.831    [     EMM]TSKM_RRC  INF   [ 97][5191]       ./ps/rrc/RRCE/rrce_fsm_handlers.c:580   gu8PhyCanSleep edrxstate=%d  %d   %d  %d:0,0,0,0
+130702: 2026-11-11 15:20:22.831    [     L1C]TSKM_L1C  INF   [ 98][5192]       phy/tracking/phy_agc.c:1503             Agc start:1920,255,0,0,3,2,2
+130703: 2026-11-11 15:20:22.831    [     L1C]TSKM_L1C  WARN  [ 99][5200]       phy/lpc/phy_lpc.c:3494                  cannot sleep
+130704: 2026-11-11 15:20:22.831    [     L1C]TSKM_L1C  INF   [100][5200]       phy/lpc/phy_lpc.c:3511                  LpcProc1:3,0,1,343827840,201537215,1413546016,1347112235,1028083273
+130705: 2026-11-11 15:20:22.831    [    ATMT]TSKM_MC STR   [102][5246]       ./ps/common/ps_common.cpp:166           TSKM_ATMT recv ATP_COMMAND_STRING
+130706: 2026-11-11 15:20:22.831    [    ATMT]TSKM_ATMT  STR   [103][5246]       at/MtMain.cpp:2449                      CMD IN:%s,AT+MKPING=36.33.216.53,4,30000
+130707: 2026-11-11 15:20:22.831    [    ATMT]TSKM_EMM  INF   [104][5256]       ./ps/NAS/EMM/EmmMain.cpp:1096           emm_set_sleep_state evt = %d, locked = %d:0,0
+130708: 2026-11-11 15:20:22.831    [    ATMT]TSKM_ATMT  INF   [105][5256]       at/MtMain.cpp:4431                      CMD OUT:OK
+130709: 2026-11-11 15:20:22.831    [    ATMT]TSKM_EMM  INF   [106][5256]       ./ps/NAS/EMM/EmmMain.cpp:1096           emm_set_sleep_state evt = %d, locked = %d:2,0
+130710: 2026-11-11 15:20:22.831    [    ATMT]TSKM_EMM  INF   [107][5256]       ./ps/NAS/EMM/EmmStateDependentMessageProcess.cpp:54  CheckAndRestartPsmWakeupWaitTime %ds:30500
+130711: 2026-11-11 15:20:22.831    [    ATMT]TSKM_EMM  INF   [108][5256]       ./ps/NAS/EMM/EmmStateDependentMessageProcess.cpp:58  return from T3324 is not running!
+130712: 2026-11-11 15:20:22.831    [    ATMT]LWIP    INF   [109][5256]       external/lwip/src/sys_arch.c:713        tx out:%d:32
+130713: 2026-11-11 15:20:22.836    [    ATMT]TSKM_ATMT  INF   [110][5256]       at/Mt3GPP/Mt3GPPCommand.cpp:2825        SendIpDataToNB enter
+130714: 2026-11-11 15:20:22.840    [    ATMT]TSKM_ATMT  INF   [111][5256]       at/Mt3GPP/Mt3GPPCommand.cpp:2887        socket seq %d:0
+130715: 2026-11-11 15:20:22.843    [     EMM]TSKM_ESM  INF   [112][5256]       ./ps/NAS/ESM/EsmMain.cpp:64             Use default Esm session:6
+130716: 2026-11-11 15:20:22.843    [     EMM]TSKM_MC STR   [113][5256]       ./ps/common/ps_common.cpp:166           TSKM_ESM recv ATMT_ESM_DATA_TRANSPORT_REQ
+130717: 2026-11-11 15:20:22.843    [     EMM]TSKM_ESM  INF   [114][5256]       ./ps/NAS/ESM/EsmMain.cpp:1160           esmInstance %d,lastEsmInstanceIndex %d,msgid:1,6,132
+130718: 2026-11-11 15:20:22.843    [     EMM]TSKM_ESM  INF   [115][5256]       ./ps/NAS/ESM/EsmMain.cpp:585            Esm State BearContext, ProcedureTrans, cid:1,0,0
+130719: 2026-11-11 15:20:22.846    [     EMM]TSKM_ESM  INF   [116][5256]       ./ps/NAS/ESM/EsmMessageUtil.cpp:282     Init %d type %dbyte data transfer:0,32
+130720: 2026-11-11 15:20:22.850    [     EMM]TSKM_ESM  INF   [117][5257]       ./ps/NAS/ESM/EsmSendMessage.cpp:91      ESM_EMM_NAS_MSG_TRANSFER
+130721: 2026-11-11 15:20:22.852    [     EMM]TSKM_ESM  INF   [118][5257]       ./ps/NAS/ESM/EsmMessageUtil.cpp:431     esm retrans ready
+130722: 2026-11-11 15:20:22.852    [     EMM]TSKM_MC STR   [119][5257]       ./ps/common/ps_common.cpp:166           TSKM_EMM recv ESM_EMM_NAS_MSG_TRANSFER in state(EMM_REGISTERED,EMM_REGISTERED_NORMAL_SERVICE)
+130723: 2026-11-11 15:20:22.854    [     EMM]TSKM_EMM  INF   [120][5257]       ./ps/NAS/EMM/EmmSndMessage.cpp:1459     socket seq %d:0
+130724: 2026-11-11 15:20:22.854    [     EMM]TSKM_EMM  INF   [121][5257]       ./ps/NAS/EMM/EmmServiceRequest.cpp:23   start sr state,%d,%d,%d:3,0,0
+130725: 2026-11-11 15:20:22.856    [     EMM]TSKM_EMM  INF   [122][5257]       ./ps/NAS/EMM/EmmServiceRequest.cpp:51   Emm srv req is not already started,%d,%d:0,0
+130726: 2026-11-11 15:20:22.858    [     EMM]TSKM_EMM  INF   [123][5257]       ./ps/NAS/EMM/EmmServiceRequest.cpp:105  EmmCheckAndTryServiceRequest enter
+130727: 2026-11-11 15:20:22.859    [     EMM]TSKM_EMM  INF   [124][5257]       ./ps/NAS/EMM/EmmSndMessage.cpp:1196     Send nas count %d:2
+130728: 2026-11-11 15:20:22.860    [     EMM]TSKM_EMM  INF   [125][5257]       ./ps/NAS/EMM/EmmServiceRequest.cpp:132  EmmCheckAndTryServiceRequest CPIO %d:1
+130729: 2026-11-11 15:20:22.863    [     EMM]TSKM_EMM  INF   [126][5257]       ./ps/NAS/EMM/EmmServiceRequest.cpp:190  Init CP-SR, uplink count=%d:2
+130730: 2026-11-11 15:20:22.865    [     EMM]TSKM_EMM  OTA   [127][5257]       ./ps/NAS/EMM/EmmServiceRequest.cpp:382  77,074d507800265200eb00204500002000010000ff013ddd64421d662421d8350800ce370001650061626364f0d0
+130731: 2026-11-11 15:20:22.867    [     EMM]TSKM_EMM  INF   [128][5257]       ./ps/NAS/EMM/EmmSndMessage.cpp:730      nsc uplink count=0x%x:2
+130732: 2026-11-11 15:20:22.867    [     EMM]TSKM_EMM  INF   [129][5257]       ./ps/NAS/EMM/EmmTrackingAreaUpdate.cpp:433  TAI %.2x%.2x in registered TAI list:0,25
+130733: 2026-11-11 15:20:22.867    [     EMM]TSKM_EMM  INF   [130][5257]       ./ps/NAS/EMM/EmmSndMessage.cpp:619      RRc conn req, edt flag %d, establishCause %d:0,2
+130734: 2026-11-11 15:20:22.867    [     EMM]TSKM_EMM  INF   [131][5257]       ./ps/NAS/EMM/EmmSndMessage.cpp:651      EMM_RRC_CONNECTION_REQ without mmeid
+130735: 2026-11-11 15:20:22.869    [     EMM]TSKM_EMM  INF   [132][5257]       ./ps/NAS/EMM/EmmSndMessage.cpp:655      EMM_RRC_CONNECTION_REQ with stmsi
+130736: 2026-11-11 15:20:22.869    [     EMM]TSKM_EMM  INF   [133][5257]       ./ps/NAS/EMM/EmmMain.cpp:1096           emm_set_sleep_state evt = %d, locked = %d:1,1
+130737: 2026-11-11 15:20:22.869    [     EMM]TSKM_EMM  INF   [134][5257]       ./ps/NAS/EMM/EmmStateTransition.cpp:46  EMM main state transit to %d:6
+130738: 2026-11-11 15:20:22.869    [     EMM]TSKM_MC STR   [135][5257]       ./ps/common/ps_common.cpp:166           TSKM_RRC recv EMM_RRC_SECURITY_CONFIG in state(RRC_MST_CAMP_NORMAL,RRC_SST_INIT)
+130739: 2026-11-11 15:20:22.869    [     EMM]TSKM_RRC  INF   [136][5257]       ./ps/rrc/rrc_main.c:838                 SMC:RRC received nas smc msg,count %d:2
+130740: 2026-11-11 15:20:22.869    [     EMM]TSKM_MC STR   [137][5257]       ./ps/common/ps_common.cpp:166           TSKM_RRC recv EMM_RRC_CONNECTION_REQ in state(RRC_MST_CAMP_NORMAL,RRC_SST_INIT)
+130741: 2026-11-11 15:20:22.869    [     EMM]TSKM_RRC  LOG   [138][5257]       ./ps/rrc/rrc_buffer.c:162               Input the rrc msg to buffer,msg id:224
+130742: 2026-11-11 15:20:22.869    [     EMM]TSKM_RRC  ERR   [139][5257]       ./ps/rrc/rrc_utils.c:2375               rrc code %k:196702
+130743: 2026-11-11 15:20:22.869    [     EMM]TSKM_L1C  INF   [140][5257]       phy/meas/phy_meas.c:2396                RsrpDiff:13,13,-3,2,0
+130744: 2026-11-11 15:20:22.869    [     EMM]TSKM_L1C  INF   [141][5257]       phy/meas/phy_meas.c:2038                DL_PathLoss:166,38,0,-128,0,0
+130745: 2026-11-11 15:20:22.869    [     EMM]TSKM_RRC  INF   [142][5257]       ./ps/rrc/RRCE/rrce_fsm_handlers.c:168   time_value=%dms:41000
+130746: 2026-11-11 15:20:22.869    [     EMM]TSKM_RRC  INF   [143][5257]       ./ps/rrc/RRCE/rrce_fsm_handlers.c:169   Start timer TID_UPDATE_SIB_STEP %d:41000
+130747: 2026-11-11 15:20:22.869    [      MC]TSKM_MC INF   [144][5257]       ./ps/MasterCtrl/mc.c:1388               MC receive msg, msg id %d, msg name %k, state %d:170,1499922432,1
+130748: 2026-11-11 15:20:22.869    [      MC]TSKM_MC INF   [145][5257]       ./ps/MasterCtrl/mc.c:177                Start wait time %dms:10000
+130749: 2026-11-11 15:20:22.869    [      MC]TSKO_PLM  INF   [146][5257]       platform/core/pl_lk.c:1504              Timer reKilled
+130750: 2026-11-11 15:20:22.869    [     L1C]TSKM_L1C  INF   [147][5258]       phy/msg/phy_msg.c:2696                  msgsibx:255,0,1
+130751: 2026-11-11 15:20:22.869    [     L1C]TSKM_L1C  INF   [148][5258]       phy/msg/phy_msg.c:2787                  sibx[%d] %d %d %d %d %d sib31 %d %d:1,128,16,4,2,1,2,1
+130752: 2026-11-11 15:20:22.869    [     L1C]TSKM_L1C  INF   [149][5258]       phy/dl/phy_dl_sib.c:2179                sibxPar:2,160,0,128,16,328
+130753: 2026-11-11 15:20:22.869    [     L1C]TSKM_L1C  INF   [150][5258]       phy/dl/phy_dl_sib.c:2179                sibxPar:2,160,0,128,16,328
+130754: 2026-11-11 15:20:22.869    [     L1C]TSKM_L1C  INF   [151][5258]       phy/dl/phy_dl_sib.c:3050                ready dec sib:196702,366,5,0
+130755: 2026-11-11 15:20:22.869    [     L1C]TSKM_L1C  INF   [152][5258]       phy/dl/phy_dl_sib.c:3054                req dec sib cell is curr sync cell
+130756: 2026-11-11 15:20:22.869    [     L1C]TSKM_L1C  INF   [153][5258]       phy/msg/phy_msg.c:2821                  TimeCheck:8565898,8565831,67,0
+130757: 2026-11-11 15:20:22.869    [      MC]TSKM_EMM  INF   [154][5258]       ./ps/NAS/EMM/EmmMain.cpp:1096           emm_set_sleep_state evt = %d, locked = %d:19,1
+130758: 2026-11-11 15:20:22.869    [     L1C]TSKM_L1C  INF   [155][5259]       phy/dl/phy_dl_sib.c:2179                sibxPar:2,160,0,128,16,328
+130759: 2026-11-11 15:20:22.869    [     L1C]TSKM_L1C  INF   [156][5259]       phy/dl/phy_dl_sib.c:2179                sibxPar:2,160,0,128,16,328
+130760: 2026-11-11 15:20:22.869    [     L1C]TSKM_L1C  INF   [157][5259]       phy/dl/phy_dl_sib.c:1385                SiValidFrameCalc:0,0,836,536,3
+130761: 2026-11-11 15:20:22.869    [     L1C]TSKM_L1C  INF   [158][5259]       phy/dl/phy_dl_sib.c:1546                Sibx fcheck0:836,536,3,0,3
+130762: 2026-11-11 15:20:22.869    [     L1C]TSKM_L1C  INF   [159][5261]       phy/dl/phy_dl.c:5880                    90msHeadToAdjust:1,1794,1793
+130763: 2026-11-11 15:20:22.870    [     L1C]TSKM_L1C  INF   [160][5274]       phy/dl/phy_dl.c:3232                    NrsTfo:3,7,-5,-61,-3,464,3,3
+130764: 2026-11-11 15:20:22.870    [     L1C]TSKM_L1C  INF   [161][5275]       phy/dl/phy_dl.c:3232                    NrsTfo:4,7,-10,-36,6,1024,1,3
+130765: 2026-11-11 15:20:22.870    [     L1C]TSKM_L1C  INF   [162][5277]       phy/dl/phy_dl.c:3232                    NrsTfo:6,7,-5,29,5,912,1,3
+130766: 2026-11-11 15:20:22.870    [     L1C]TSKM_L1C  INF   [163][5278]       phy/dl/phy_dl.c:3232                    NrsTfo:7,7,-14,-151,0,800,3,3
+130767: 2026-11-11 15:20:22.870    [     L1C]TSKM_L1C  INF   [164][5279]       phy/dl/phy_dl.c:3232                    NrsTfo:8,7,-5,-23,8,1920,1,3
+130768: 2026-11-11 15:20:22.831    ----              ----  [  0][9999][99]   Pre-frameHeader data:0                  \x03
+130769: 2026-11-11 15:20:22.831    ----              ----  [  0][9999][99]   Pre-frameHeader data:0                  36.33.216.53,4,30000
+130770: 2026-11-11 15:20:22.869    ----              ----  [  0][9999][99]   Pre-frameHeader data:0                  n\x01
+130771: 2026-11-11 15:20:22.973    [     L1C]TSKM_L1C  INF   [165][5280]       phy/dl/phy_dl.c:3232                    NrsTfo:9,7,-15,162,-1,1168,5,3
+130772: 2026-11-11 15:20:22.973    [     L1C]TSKM_L1C  INF   [166][5281]       phy/dl/phy_dl.c:3232                    NrsTfo:0,7,-19,14,7,2880,2,3
+130773: 2026-11-11 15:20:22.973    [     L1C]TSKM_L1C  INF   [167][5281]       phy/meas/phy_meas.c:813                 finnal RsrpDbm:-128,4,16255,1259,8
+130774: 2026-11-11 15:20:22.973    [     L1C]TSKM_L1C  INF   [168][5281]       phy/tracking/phy_afc_atc.c:1638         foInfo cellid:-16,-8,-20789,1794,-3,-11,-11,366
+130775: 2026-11-11 15:20:22.973    [     L1C]TSKM_L1C  INF   [169][5281]       phy/tracking/phy_afc_atc.c:1960         FO:-4,-20793,16255,16255,-20793,-20793,7,8
+130776: 2026-11-11 15:20:22.973    [     L1C]TSKM_L1C  INF   [170][5281]       phy/tracking/phy_afc_atc.c:1200         time compensate:0,-2,1796,0,-1,0
+130777: 2026-11-11 15:20:22.973    [     L1C]TSKM_L1C  INF   [171][5351]       phy/dl/phy_dl.c:5880                    90msHeadToAdjust:1,1797,1796
+130778: 2026-11-11 15:20:22.973    [     L1C]TSKM_L1C  INF   [172][5364]       phy/dl/phy_dl_sib.c:2078                Sibx sjudge:0,1,536,3,0,836,836
+130779: 2026-11-11 15:20:22.973    [     L1C]TSKM_L1C  INF   [173][5364]       phy/dl/phy_dl_sib.c:1608                SiWinCalc:836,536,836,528,0,128,856608,856608
+130780: 2026-11-11 15:20:22.973    [     L1C]TSKM_L1C  INF   [174][5364]       phy/dl/phy_dl_sib.c:2088                sib31window:836,544,0,536,3,160,836,1
+130781: 2026-11-11 15:20:22.973    [     L1C]TSKM_L1C  INF   [175][5364]       phy/dl/phy_dl_sib.c:2094                Sibx sjudge:536,3
+130782: 2026-11-11 15:20:22.973    [     L1C]TSKM_L1C  INF   [176][5364]       phy/dl/phy_dl.c:3232                    NrsTfo:3,7,-6,-125,1,1568,4,3
+130783: 2026-11-11 15:20:22.973    [     L1C]TSKM_L1C  INF   [177][5364]       phy/dl/phy_dl_sib.c:1385                SiValidFrameCalc:0,0,836,536,6
+130784: 2026-11-11 15:20:22.973    [     L1C]TSKM_L1C  INF   [178][5364]       phy/dl/phy_dl_sib.c:2589                Sibx s8:536,4,536,4,536,6,8,1
+130785: 2026-11-11 15:20:22.973    [     L1C]TSKM_L1C  INF   [179][5365]       phy/dl/phy_dl.c:3232                    NrsTfo:4,7,-7,3,-2,2048,11,3
+130786: 2026-11-11 15:20:22.973    [     L1C]TSKM_L1C  INF   [180][5367]       phy/dl/phy_dl.c:3232                    NrsTfo:6,7,0,109,-2,1440,8,3
+130787: 2026-11-11 15:20:22.974    [     L1C]TSKM_L1C  INF   [181][5367]       phy/dl/phy_dl_sib.c:1385                SiValidFrameCalc:0,0,836,536,7
+130788: 2026-11-11 15:20:22.974    [     L1C]TSKM_L1C  INF   [182][5367]       phy/dl/phy_dl_sib.c:2589                Sibx s8:536,7,536,7,536,7,8,2
+130789: 2026-11-11 15:20:22.974    [     L1C]TSKM_L1C  INF   [183][5368]       phy/dl/phy_dl.c:3232                    NrsTfo:7,7,-9,-59,-5,1360,15,3
+130790: 2026-11-11 15:20:22.974    [     L1C]TSKM_L1C  INF   [184][5368]       phy/dl/phy_dl_sib.c:1385                SiValidFrameCalc:0,0,836,536,8
+130791: 2026-11-11 15:20:22.974    [     L1C]TSKM_L1C  INF   [185][5368]       phy/dl/phy_dl_sib.c:2589                Sibx s8:536,8,536,8,536,8,8,3
+130792: 2026-11-11 15:20:22.974    [     L1C]TSKM_L1C  INF   [186][5369]       phy/dl/phy_dl.c:3232                    NrsTfo:8,7,-11,-7,1,1392,4,3
+130793: 2026-11-11 15:20:22.974    [     L1C]TSKM_L1C  INF   [187][5369]       phy/dl/phy_dl_sib.c:1385                SiValidFrameCalc:0,0,836,545,3
+130794: 2026-11-11 15:20:22.974    [     L1C]TSKM_L1C  INF   [188][5369]       phy/dl/phy_dl_sib.c:1629                SiReCalc:836,545,3,4,856609,856608,856608,836
+130795: 2026-11-11 15:20:22.974    [     L1C]TSKM_L1C  INF   [189][5369]       phy/dl/phy_dl_sib.c:1385                SiValidFrameCalc:0,0,836,662,3
+130796: 2026-11-11 15:20:22.974    [     L1C]TSKM_L1C  INF   [190][5369]       phy/dl/phy_dl_sib.c:2589                Sibx s8:536,9,536,9,662,3,8,4
+130797: 2026-11-11 15:20:22.974    [     L1C]TSKM_L1C  INF   [191][5371]       phy/tracking/phy_agc.c:1656             Agc Conunter1:4,0,0,379,325,-17,-28,15
+130798: 2026-11-11 15:20:22.974    [     L1C]TSKM_L1C  INF   [192][5371]       phy/tracking/phy_agc.c:1443             Agc stop
+130799: 2026-11-11 15:20:22.974    [     L1C]TSKM_L1C  INF   [193][5371]       phy/dl/phy_dl.c:3232                    NrsTfo:0,7,-7,110,4,1328,2,3
+130800: 2026-11-11 15:20:22.974    [     L1C]TSKM_L1C  INF   [194][5371]       phy/tracking/phy_afc_atc.c:1638         foInfo cellid:-64,-5,-20793,1797,-3,-6,-3,366
+130801: 2026-11-11 15:20:22.974    [     L1C]TSKM_L1C  INF   [195][5371]       phy/tracking/phy_afc_atc.c:1960         FO:-40,-20833,16255,16255,-20833,-20833,7,8
+130802: 2026-11-11 15:20:22.974    [     L1C]TSKM_L1C  INF   [196][5371]       phy/tracking/phy_afc_atc.c:1200         time compensate:0,-1,1798,0,-1,0
+130803: 2026-11-11 15:20:22.974    [     L1C]TSKM_L1C  INF   [197][5372]       phy/tracking/phy_agc.c:1503             Agc start:1920,3,0,0,3,2,2
+130804: 2026-11-11 15:20:22.974    [     L1C]TSKM_L1C  INF   [198][5391]       phy/msg/phy_msg.c:2234                  Scell(CarrierFreq,CellId),rsrp,rsrq,rssi,snr,diff:196702,366,-128,-12,-115,-3,0
+130805: 2026-11-11 15:20:23.083    [     EMM]TSKM_MC STR   [199][5391]       ./ps/common/ps_common.cpp:166           TSKM_RRC recv L1C_RRC_IDLE_MEAS_RSLT_IND in state(RRC_MST_CAMP_NORMAL,RRC_SST_INIT)
+130806: 2026-11-11 15:20:23.084    [     EMM]TSKM_RRC  INF   [200][5391]       ./ps/rrc/BCFE/bcfe_utils.c:974          sib1 sQRxLevMin %d, PEMAX1 %d,PEMAX2 %d,PUmax %d:-70,23,23,23
+130807: 2026-11-11 15:20:23.084    [     EMM]TSKM_RRC  INF   [201][5391]       ./ps/rrc/RRCE/rrce_utils.c:970          Only fulfill S-cell meas
+130808: 2026-11-11 15:20:23.084    [     EMM]TSKM_RRC  INF   [202][5391]       ./ps/rrc/RRCE/rrce_utils.c:1164         Meas type match
+130809: 2026-11-11 15:20:23.084    [     EMM]TSKM_RRC  INF   [203][5391]       ./ps/rrc/RRCE/rrce_fsm_handlers.c:580   gu8PhyCanSleep edrxstate=%d  %d   %d  %d:0,0,0,0
+130810: 2026-11-11 15:20:23.084    [     L1C]TSKM_L1C  WARN  [204][5400]       phy/lpc/phy_lpc.c:3494                  cannot sleep
+130811: 2026-11-11 15:20:23.084    [     L1C]TSKM_L1C  INF   [205][5400]       phy/lpc/phy_lpc.c:3511                  LpcProc1:1,0,1,356634240,471215846,1,1799,1798
+130812: 2026-11-11 15:20:23.084    [     L1C]TSKM_L1C  INF   [207][5454]       phy/dl/phy_dl.c:3232                    NrsTfo:3,7,5,-61,-2,8800,48,3
+130813: 2026-11-11 15:20:23.084    [     L1C]TSKM_L1C  INF   [208][5455]       phy/dl/phy_dl.c:3232                    NrsTfo:4,7,-6,61,2,6512,14,3
+130814: 2026-11-11 15:20:23.084    [     L1C]TSKM_L1C  INF   [209][5457]       phy/dl/phy_dl.c:3232                    NrsTfo:6,7,-10,150,0,5184,17,3
+130815: 2026-11-11 15:20:23.084    [     L1C]TSKM_L1C  INF   [210][5458]       phy/dl/phy_dl.c:3232                    NrsTfo:7,7,-9,-11,-2,4016,24,3
+130816: 2026-11-11 15:20:23.084    [     L1C]TSKM_L1C  INF   [211][5459]       phy/dl/phy_dl.c:3232                    NrsTfo:8,7,-3,18,3,5664,11,3
+130817: 2026-11-11 15:20:23.084    [     L1C]TSKM_L1C  INF   [212][5460]       phy/dl/phy_dl.c:3232                    NrsTfo:9,7,-10,-124,2,8608,18,3
+130818: 2026-11-11 15:20:23.084    [     L1C]TSKM_L1C  INF   [213][5461]       phy/dl/phy_dl.c:3232                    NrsTfo:0,7,-6,-69,4,7152,11,3
+130819: 2026-11-11 15:20:23.084    [     L1C]TSKM_L1C  INF   [214][5461]       phy/meas/phy_meas.c:813                 finnal RsrpDbm:-128,1,16255,1387,8
+130820: 2026-11-11 15:20:23.084    [     L1C]TSKM_L1C  INF   [215][5461]       phy/tracking/phy_afc_atc.c:1638         foInfo cellid:-51,0,-20833,1799,-3,-5,-5,366
+130821: 2026-11-11 15:20:23.084    ----              ----  [  0][9999][99]   Pre-frameHeader data:0                  \x03
+130822: 2026-11-11 15:20:23.192    [     L1C]TSKM_L1C  DIS   [216][5461]       phy/tracking/phy_afc_atc.c:1954         DlFreqOffset UlFreqOffset AfcTotalFo DlRasterOffset UlRasterOffset:-16237,-20873,-4636,0,0,-20873,-20873,0
+130823: 2026-11-11 15:20:23.192    [     L1C]TSKM_L1C  INF   [217][5461]       phy/tracking/phy_afc_atc.c:1960         FO:-40,-20873,16255,16255,-20873,-20873,7,8
+130824: 2026-11-11 15:20:23.192    [     L1C]TSKM_L1C  INF   [218][5461]       phy/tracking/phy_afc_atc.c:1200         time compensate:0,0,1799,0,-1,0
+130825: 2026-11-11 15:20:23.192    [     L1C]TSKM_L1C  INF   [219][5531]       phy/dl/phy_dl.c:5880                    90msHeadToAdjust:1,1800,1799
+130826: 2026-11-11 15:20:23.192    [     L1C]TSKM_L1C  INF   [220][5544]       phy/dl/phy_dl.c:3232                    NrsTfo:3,7,-13,-81,-2,7776,47,3
+130827: 2026-11-11 15:20:23.192    [     L1C]TSKM_L1C  INF   [221][5545]       phy/dl/phy_dl.c:3232                    NrsTfo:4,7,1,-19,-3,4016,31,3
+130828: 2026-11-11 15:20:23.192    [     L1C]TSKM_L1C  INF   [222][5547]       phy/dl/phy_dl.c:3232                    NrsTfo:6,7,-13,-15,2,6912,16,3
+130829: 2026-11-11 15:20:23.192    [     L1C]TSKM_L1C  INF   [223][5548]       phy/dl/phy_dl.c:3232                    NrsTfo:7,7,-34,450,-14,4672,384,3
+130830: 2026-11-11 15:20:23.192    [     L1C]TSKM_L1C  INF   [224][5549]       phy/dl/phy_dl.c:3232                    NrsTfo:8,7,-19,-57,-5,6528,69,3
+130831: 2026-11-11 15:20:23.192    [     L1C]TSKM_L1C  INF   [225][5551]       phy/tracking/phy_agc.c:1656             Agc Conunter1:1,0,3,1820,1919,-10,-21,15
+130832: 2026-11-11 15:20:23.193    [     L1C]TSKM_L1C  INF   [226][5551]       phy/tracking/phy_agc.c:1443             Agc stop
+130833: 2026-11-11 15:20:23.193    [     L1C]TSKM_L1C  INF   [227][5551]       phy/dl/phy_dl.c:3232                    NrsTfo:0,7,-6,-34,3,5808,11,3
+130834: 2026-11-11 15:20:23.193    [     L1C]TSKM_L1C  INF   [228][5551]       phy/tracking/phy_afc_atc.c:1638         foInfo cellid:25,-13,-20873,1800,-3,-22,-11,366
+130835: 2026-11-11 15:20:23.193    [     L1C]TSKM_L1C  INF   [229][5551]       phy/tracking/phy_afc_atc.c:1960         FO:6,-20867,16255,16255,-20867,-20867,7,8
+130836: 2026-11-11 15:20:23.193    [     L1C]TSKM_L1C  INF   [230][5551]       phy/tracking/phy_afc_atc.c:1200         time compensate:0,-3,1803,0,-1,0
+130837: 2026-11-11 15:20:23.193    [     L1C]TSKM_L1C  INF   [231][5552]       phy/tracking/phy_agc.c:1503             Agc start:1920,3,0,0,3,2,2
+130838: 2026-11-11 15:20:23.193    [     L1C]TSKM_L1C  INF   [232][5591]       phy/msg/phy_msg.c:2234                  Scell(CarrierFreq,CellId),rsrp,rsrq,rssi,snr,diff:196702,366,-128,-12,-115,-3,0
+130839: 2026-11-11 15:20:23.193    [     EMM]TSKM_MC STR   [233][5591]       ./ps/common/ps_common.cpp:166           TSKM_RRC recv L1C_RRC_IDLE_MEAS_RSLT_IND in state(RRC_MST_CAMP_NORMAL,RRC_SST_INIT)
+130840: 2026-11-11 15:20:23.193    [     EMM]TSKM_RRC  INF   [234][5591]       ./ps/rrc/BCFE/bcfe_utils.c:974          sib1 sQRxLevMin %d, PEMAX1 %d,PEMAX2 %d,PUmax %d:-70,23,23,23
+130841: 2026-11-11 15:20:23.193    [     EMM]TSKM_RRC  INF   [235][5591]       ./ps/rrc/RRCE/rrce_utils.c:970          Only fulfill S-cell meas
+130842: 2026-11-11 15:20:23.193    [     EMM]TSKM_RRC  INF   [236][5591]       ./ps/rrc/RRCE/rrce_utils.c:1164         Meas type match
+130843: 2026-11-11 15:20:23.193    [     EMM]TSKM_RRC  INF   [237][5591]       ./ps/rrc/RRCE/rrce_fsm_handlers.c:580   gu8PhyCanSleep edrxstate=%d  %d   %d  %d:0,0,0,0
+130844: 2026-11-11 15:20:23.193    [     L1C]TSKM_L1C  WARN  [238][5600]       phy/lpc/phy_lpc.c:3494                  cannot sleep
+130845: 2026-11-11 15:20:23.193    [     L1C]TSKM_L1C  INF   [239][5600]       phy/lpc/phy_lpc.c:3511                  LpcProc1:1,0,1,368439424,471215846,1,1804,1803
+130846: 2026-11-11 15:20:23.193    [     L1C]TSKM_L1C  INF   [241][5634]       phy/dl/phy_dl.c:3232                    NrsTfo:3,7,-3,-9,5,5120,6,3
+130847: 2026-11-11 15:20:23.193    [     L1C]TSKM_L1C  INF   [242][5635]       phy/dl/phy_dl.c:3232                    NrsTfo:4,7,-4,28,1,1888,5,3
+130848: 2026-11-11 15:20:23.193    [     L1C]TSKM_L1C  INF   [243][5637]       phy/dl/phy_dl.c:3232                    NrsTfo:6,7,-2,-74,-1,2336,10,3
+130849: 2026-11-11 15:20:23.193    [     L1C]TSKM_L1C  INF   [244][5638]       phy/dl/phy_dl.c:3232                    NrsTfo:7,7,-3,42,0,5248,19,3
+130850: 2026-11-11 15:20:23.193    [     L1C]TSKM_L1C  INF   [245][5639]       phy/dl/phy_dl.c:3232                    NrsTfo:8,7,-12,67,8,5088,3,3
+130851: 2026-11-11 15:20:23.193    [     L1C]TSKM_L1C  INF   [246][5640]       phy/dl/phy_dl.c:3232                    NrsTfo:9,7,4,128,1,6096,18,3
+130852: 2026-11-11 15:20:23.193    [     L1C]TSKM_L1C  INF   [247][5641]       phy/dl/phy_dl.c:3232                    NrsTfo:0,7,-5,-219,-2,2080,12,3
+130853: 2026-11-11 15:20:23.193    ----              ----  [  0][9999][99]   Pre-frameHeader data:0                  \x03
+130854: 2026-11-11 15:20:23.302    [     L1C]TSKM_L1C  INF   [248][5641]       phy/meas/phy_meas.c:813                 finnal RsrpDbm:-128,2,16255,1347,8
+130855: 2026-11-11 15:20:23.302    [     L1C]TSKM_L1C  INF   [249][5641]       phy/tracking/phy_afc_atc.c:1638         foInfo cellid:36,-3,-20867,1804,-3,-3,-3,366
+130856: 2026-11-11 15:20:23.302    [     L1C]TSKM_L1C  INF   [250][5641]       phy/tracking/phy_afc_atc.c:1960         FO:9,-20858,16255,16255,-20858,-20858,7,8
+130857: 2026-11-11 15:20:23.302    [     L1C]TSKM_L1C  INF   [251][5641]       phy/tracking/phy_afc_atc.c:1200         time compensate:0,0,1804,0,-1,0
+130858: 2026-11-11 15:20:23.302    [     L1C]TSKM_L1C  INF   [252][5711]       phy/dl/phy_dl.c:5880                    90msHeadToAdjust:1,1805,1804
+130859: 2026-11-11 15:20:23.302    [     L1C]TSKM_L1C  INF   [253][5724]       phy/dl/phy_dl.c:3232                    NrsTfo:3,7,-11,75,-3,2400,18,3
+130860: 2026-11-11 15:20:23.302    [     L1C]TSKM_L1C  INF   [254][5725]       phy/dl/phy_dl.c:3232                    NrsTfo:4,7,-1,72,3,2272,4,3
+130861: 2026-11-11 15:20:23.302    [     L1C]TSKM_L1C  INF   [255][5727]       phy/dl/phy_dl.c:3232                    NrsTfo:6,7,-15,-79,3,2464,4,3
+130862: 2026-11-11 15:20:23.302    [     L1C]TSKM_L1C  INF   [  0][5728]       phy/dl/phy_dl.c:3232                    NrsTfo:7,7,39,-341,-11,4672,216,3
+130863: 2026-11-11 15:20:23.302    [     L1C]TSKM_L1C  INF   [  1][5729]       phy/dl/phy_dl.c:3232                    NrsTfo:8,7,-4,-160,-6,3072,43,3
+130864: 2026-11-11 15:20:23.411    [     L1C]TSKM_L1C  INF   [  2][5731]       phy/tracking/phy_agc.c:1656             Agc Conunter1:2,0,14,1674,1033,-11,-23,15
+130865: 2026-11-11 15:20:23.411    [     L1C]TSKM_L1C  INF   [  3][5731]       phy/tracking/phy_agc.c:1443             Agc stop
+130866: 2026-11-11 15:20:23.411    [     L1C]TSKM_L1C  INF   [  4][5731]       phy/dl/phy_dl.c:3232                    NrsTfo:0,7,-2,-111,3,2880,5,3
+130867: 2026-11-11 15:20:23.411    [     L1C]TSKM_L1C  INF   [  5][5731]       phy/tracking/phy_afc_atc.c:1638         foInfo cellid:-21,-10,-20858,1805,-3,-8,-9,366
+130868: 2026-11-11 15:20:23.411    [     L1C]TSKM_L1C  INF   [  6][5731]       phy/tracking/phy_afc_atc.c:1960         FO:-5,-20863,16255,16255,-20863,-20863,7,8
+130869: 2026-11-11 15:20:23.411    [     L1C]TSKM_L1C  INF   [  7][5731]       phy/tracking/phy_afc_atc.c:1200         time compensate:0,-2,1807,0,-1,0
+130870: 2026-11-11 15:20:23.411    [     L1C]TSKM_L1C  INF   [  8][5732]       phy/tracking/phy_agc.c:1503             Agc start:1920,3,0,0,3,2,2
+130871: 2026-11-11 15:20:23.411    [     L1C]TSKM_L1C  INF   [  9][5791]       phy/msg/phy_msg.c:2234                  Scell(CarrierFreq,CellId),rsrp,rsrq,rssi,snr,diff:196702,366,-128,-12,-115,-3,0
+130872: 2026-11-11 15:20:23.411    [     EMM]TSKM_MC STR   [ 10][5791]       ./ps/common/ps_common.cpp:166           TSKM_RRC recv L1C_RRC_IDLE_MEAS_RSLT_IND in state(RRC_MST_CAMP_NORMAL,RRC_SST_INIT)
+130873: 2026-11-11 15:20:23.411    [     EMM]TSKM_RRC  INF   [ 11][5791]       ./ps/rrc/BCFE/bcfe_utils.c:974          sib1 sQRxLevMin %d, PEMAX1 %d,PEMAX2 %d,PUmax %d:-70,23,23,23
+130874: 2026-11-11 15:20:23.411    [     EMM]TSKM_RRC  INF   [ 12][5791]       ./ps/rrc/RRCE/rrce_utils.c:970          Only fulfill S-cell meas
+130875: 2026-11-11 15:20:23.411    [     EMM]TSKM_RRC  INF   [ 13][5791]       ./ps/rrc/RRCE/rrce_utils.c:1164         Meas type match
+130876: 2026-11-11 15:20:23.411    [     EMM]TSKM_RRC  INF   [ 14][5791]       ./ps/rrc/RRCE/rrce_fsm_handlers.c:580   gu8PhyCanSleep edrxstate=%d  %d   %d  %d:0,0,0,0
+130877: 2026-11-11 15:20:23.411    [     L1C]TSKM_L1C  WARN  [ 15][5800]       phy/lpc/phy_lpc.c:3494                  cannot sleep
+130878: 2026-11-11 15:20:23.412    [     L1C]TSKM_L1C  INF   [ 16][5800]       phy/lpc/phy_lpc.c:3511                  LpcProc1:1,0,1,380178816,471215846,1,1808,1807
+130879: 2026-11-11 15:20:23.412    [     L1C]TSKM_L1C  INF   [ 18][5814]       phy/dl/phy_dl.c:3232                    NrsTfo:3,7,-7,43,5,1808,2,3
+130880: 2026-11-11 15:20:23.412    [     L1C]TSKM_L1C  INF   [ 19][5815]       phy/dl/phy_dl.c:3232                    NrsTfo:4,7,-14,-21,10,2944,1,3
+130881: 2026-11-11 15:20:23.412    [     L1C]TSKM_L1C  INF   [ 20][5817]       phy/dl/phy_dl.c:3232                    NrsTfo:6,7,-29,429,-10,624,24,3
+130882: 2026-11-11 15:20:23.412    [     L1C]TSKM_L1C  INF   [ 21][5818]       phy/dl/phy_dl.c:3232                    NrsTfo:7,7,-5,-74,-2,3392,19,3
+130883: 2026-11-11 15:20:23.412    [     L1C]TSKM_L1C  INF   [ 22][5819]       phy/dl/phy_dl.c:3232                    NrsTfo:8,7,-2,-169,-7,800,14,3
+130884: 2026-11-11 15:20:23.412    [     L1C]TSKM_L1C  INF   [ 23][5820]       phy/dl/phy_dl.c:3232                    NrsTfo:9,7,-13,73,2,2352,5,3
+130885: 2026-11-11 15:20:23.412    [     L1C]TSKM_L1C  INF   [ 24][5821]       phy/dl/phy_dl.c:3232                    NrsTfo:0,7,-5,14,2,1712,4,3
+130886: 2026-11-11 15:20:23.412    [     L1C]TSKM_L1C  INF   [ 25][5821]       phy/meas/phy_meas.c:813                 finnal RsrpDbm:-128,3,16255,1300,8
+130887: 2026-11-11 15:20:23.412    [     L1C]TSKM_L1C  INF   [ 26][5821]       phy/tracking/phy_afc_atc.c:1638         foInfo cellid:42,-7,-20863,1808,-3,-8,-8,366
+130888: 2026-11-11 15:20:23.412    [     L1C]TSKM_L1C  INF   [ 27][5821]       phy/tracking/phy_afc_atc.c:1960         FO:10,-20853,16255,16255,-20853,-20853,7,8
+130889: 2026-11-11 15:20:23.412    ----              ----  [  0][9999][99]   Pre-frameHeader data:0                  \x03
+130890: 2026-11-11 15:20:23.517    [     L1C]TSKM_L1C  INF   [ 28][5821]       phy/tracking/phy_afc_atc.c:1200         time compensate:0,-1,1809,0,-1,0
+
+===== L133530-L133580 =====
+133530: 2026-11-11 15:20:36.962    [     L1C]TSKM_L1C  INF   [100][9169]       phy/dl/phy_dl_sib.c:1385                SiValidFrameCalc:0,0,837,925,3
+133531: 2026-11-11 15:20:36.962    [     L1C]TSKM_L1C  INF   [101][9169]       phy/dl/phy_dl_sib.c:2589                Sibx s8:916,9,916,9,925,3,8,4
+133532: 2026-11-11 15:20:36.963    [     L1C]TSKM_L1C  INF   [102][9171]       phy/tracking/phy_agc.c:1656             Agc Conunter1:2,0,72,2790,2626,-8,-19,15
+133533: 2026-11-11 15:20:36.963    [     L1C]TSKM_L1C  INF   [103][9171]       phy/tracking/phy_agc.c:1443             Agc stop
+133534: 2026-11-11 15:20:36.963    [     L1C]TSKM_L1C  INF   [104][9171]       phy/dl/phy_dl.c:3232                    NrsTfo:0,7,-21,548,-10,2032,77,3
+133535: 2026-11-11 15:20:36.963    [     L1C]TSKM_L1C  INF   [105][9171]       phy/tracking/phy_afc_atc.c:477          S0:-41,6,3,36,0,7
+133536: 2026-11-11 15:20:36.963    [     L1C]TSKM_L1C  INF   [106][9171]       phy/tracking/phy_afc_atc.c:1638         foInfo cellid:186,36,-22147,236,-17,-41,6,366
+133537: 2026-11-11 15:20:36.961    ----              ----  [  0][9999][99]   Pre-frameHeader data:0                  \x03
+133538: 2026-11-11 15:20:37.068    [     L1C]TSKM_L1C  INF   [107][9171]       phy/tracking/phy_afc_atc.c:1960         FO:60,-22087,16255,16255,-22087,-22087,7,8
+133539: 2026-11-11 15:20:37.068    [     L1C]TSKM_L1C  INF   [108][9171]       phy/tracking/phy_afc_atc.c:1200         time compensate:0,8,228,0,-1,0
+133540: 2026-11-11 15:20:37.068    [     L1C]TSKM_L1C  INF   [109][9172]       phy/tracking/phy_agc.c:1503             Agc start:1920,3,0,0,3,2,2
+133541: 2026-11-11 15:20:37.068    [ console]0       STR   [110][9196]       platform/core/console.c:938             at+csq
+133542: 2026-11-11 15:20:37.068    [    ATMT]TSKM_MC STR   [111][9196]       ./ps/common/ps_common.cpp:166           TSKM_ATMT recv ATP_COMMAND_STRING
+133543: 2026-11-11 15:20:37.068    [    ATMT]TSKM_ATMT  STR   [112][9196]       at/MtMain.cpp:2449                      CMD IN:%s,at+csq
+133544: 2026-11-11 15:20:37.068    [     EMM]TSKM_MC STR   [113][9197]       ./ps/common/ps_common.cpp:166           TSKM_RRC recv ATMT_ERRC_RSRP_REQUEST in state(RRC_MST_CAMP_NORMAL,RRC_SST_INIT)
+133545: 2026-11-11 15:20:37.068    [     EMM]TSKM_L1C  INF   [114][9197]       phy/meas/phy_meas.c:2396                RsrpDiff:7,7,-17,2,0
+133546: 2026-11-11 15:20:37.068    [     EMM]TSKM_L1C  INF   [115][9197]       phy/meas/phy_meas.c:2038                DL_PathLoss:172,38,0,-134,0,0
+133547: 2026-11-11 15:20:37.068    [      MC]TSKM_MC INF   [116][9197]       ./ps/MasterCtrl/mc.c:1388               MC receive msg, msg id %d, msg name %k, state %d:170,1499922432,1
+133548: 2026-11-11 15:20:37.068    [      MC]TSKM_MC INF   [117][9197]       ./ps/MasterCtrl/mc.c:177                Start wait time %dms:10000
+133549: 2026-11-11 15:20:37.068    [      MC]TSKO_PLM  INF   [118][9197]       platform/core/pl_lk.c:1504              Timer reKilled
+133550: 2026-11-11 15:20:37.068    [    ATMT]TSKM_ATMT  STR   [119][9197]       at/MtMain.cpp:2484                      <----ATMT start Input AT Command TIMER:  %s---->,at+csq
+133551: 2026-11-11 15:20:37.068    [    ATMT]TSKM_MC STR   [120][9197]       ./ps/common/ps_common.cpp:166           TSKM_ATMT recv ERRC_ATMT_RSRP_CONFIRM
+133552: 2026-11-11 15:20:37.068    [    ATMT]TSKM_ATMT  INF   [121][9197]       at/MtMain.cpp:4122                      AT response space handle index %d, prefixIsPresent %d, isUrc %d:4,1,0
+133553: 2026-11-11 15:20:37.068    [      MC]TSKM_EMM  INF   [122][9197]       ./ps/NAS/EMM/EmmMain.cpp:1096           emm_set_sleep_state evt = %d, locked = %d:19,1
+133554: 2026-11-11 15:20:37.068    [     L1C]TSKM_L1C  WARN  [123][9200]       phy/lpc/phy_lpc.c:3494                  cannot sleep
+133555: 2026-11-11 15:20:37.068    [     L1C]TSKM_L1C  INF   [124][9200]       phy/lpc/phy_lpc.c:3511                  LpcProc1:1,0,1,603356544,606619289,0,0,603356800
+133556: 2026-11-11 15:20:37.068    [    ATMT]TSKM_ATMT  STR   [127][9206]       at/MtMain.cpp:4435                      CMD OUT: ,+CSQ:0,99
+133557: 2026-11-11 15:20:37.068    [    ATMT]TSKM_EMM  INF   [128][9206]       ./ps/NAS/EMM/EmmMain.cpp:1096           emm_set_sleep_state evt = %d, locked = %d:2,0
+133558: 2026-11-11 15:20:37.068    [     L1C]TSKM_L1C  INF   [129][9241]       phy/dl/phy_dl.c:5880                    90msHeadToAdjust:1,229,228
+133559: 2026-11-11 15:20:37.069    [     L1C]TSKM_L1C  INF   [130][9254]       phy/dl/phy_dl.c:3232                    NrsTfo:3,7,33,196,-6,256,4,3
+133560: 2026-11-11 15:20:37.069    [     L1C]TSKM_L1C  INF   [131][9254]       phy/dl/phy_dl_sib.c:1385                SiValidFrameCalc:0,0,837,925,4
+133561: 2026-11-11 15:20:37.069    [     L1C]TSKM_L1C  INF   [132][9254]       phy/dl/phy_dl_sib.c:2589                Sibx s8:925,4,925,4,925,4,8,5
+133562: 2026-11-11 15:20:37.069    [     L1C]TSKM_L1C  INF   [133][9255]       phy/dl/phy_dl.c:3232                    NrsTfo:4,7,31,-372,-6,1152,18,3
+133563: 2026-11-11 15:20:37.069    [     L1C]TSKM_L1C  INF   [134][9255]       phy/dl/phy_dl_sib.c:1385                SiValidFrameCalc:0,0,837,925,6
+133564: 2026-11-11 15:20:37.069    [     L1C]TSKM_L1C  INF   [135][9255]       phy/dl/phy_dl_sib.c:2589                Sibx s8:925,5,925,5,925,6,8,6
+133565: 2026-11-11 15:20:37.069    [     L1C]TSKM_L1C  INF   [136][9257]       phy/dl/phy_dl.c:3232                    NrsTfo:6,7,24,-492,-12,240,15,3
+133566: 2026-11-11 15:20:37.069    [     L1C]TSKM_L1C  INF   [137][9257]       phy/dl/phy_dl_sib.c:1385                SiValidFrameCalc:0,0,837,925,7
+133567: 2026-11-11 15:20:37.069    [     L1C]TSKM_L1C  INF   [138][9257]       phy/dl/phy_dl_sib.c:2589                Sibx s8:925,7,925,7,925,7,8,7
+133568: 2026-11-11 15:20:37.069    [     L1C]TSKM_L1C  INF   [139][9258]       phy/dl/phy_dl.c:3232                    NrsTfo:7,7,-39,-311,-7,368,7,3
+133569: 2026-11-11 15:20:37.069    [     L1C]TSKM_L1C  INF   [140][9260]       phy/dl/phy_dl_sib.c:1385                SiValidFrameCalc:0,0,838,18,3
+133570: 2026-11-11 15:20:37.069    [     L1C]TSKM_L1C  INF   [141][9260]       phy/dl/phy_dl_sib.c:1629                SiReCalc:838,18,3,0,858130,858016,858016,837
+133571: 2026-11-11 15:20:37.068    ----              ----  [  0][9999][99]   Pre-frameHeader data:0                  \x03
+133572: 2026-11-11 15:20:37.068    ----              ----  [  0][9999][99]   Pre-frameHeader data:0                  ?6\x13$?%\x1cH??\x0c@
+133573: 2026-11-11 15:20:37.177    [     L1C]TSKM_L1C  INF   [142][9260]       phy/dl/phy_dl_sib.c:2608                Sibx next:925,7,18,3,0,0
+133574: 2026-11-11 15:20:37.177    [     L1C]TSKM_L1C  INF   [143][9260]       phy/dl/phy_dl.c:3232                    NrsTfo:9,7,41,-505,-18,208,36,3
+133575: 2026-11-11 15:20:37.177    [     L1C]TSKM_L1C  INF   [144][9260]       phy/dl/phy_dl_sib.c:3018                sib skiptfo:0,8,837,925,7
+133576: 2026-11-11 15:20:37.177    [     L1C]TSKM_L1C  INF   [145][9260]       phy/dl/phy_dl.c:3232                    NrsTfo:9,7,29,366,-5,272,3,3
+133577: 2026-11-11 15:20:37.177    [     L1C]TSKM_L1C  INF   [146][9261]       phy/dl/phy_dl.c:3232                    NrsTfo:0,7,-28,-53,-4,736,6,3
+133578: 2026-11-11 15:20:37.177    [     L1C]TSKM_L1C  INF   [147][9261]       phy/meas/phy_meas.c:813                 finnal RsrpDbm:-134,3,16255,1300,8
+133579: 2026-11-11 15:20:37.177    [     L1C]TSKM_L1C  INF   [148][9331]       phy/dl/phy_dl.c:5880                    90msHeadToAdjust:1,230,229
+133580: 2026-11-11 15:20:37.177    [     L1C]TSKM_L1C  INF   [149][9344]       phy/dl/phy_dl.c:3232                    NrsTfo:3,7,28,-459,-8,288,7,3
+
+===== L133830-L133875 =====
+133830: 2026-11-11 15:20:38.373    [     L1C]TSKM_L1C  INF   [141][331]        phy/msg/phy_msg.c:2234                  Scell(CarrierFreq,CellId),rsrp,rsrq,rssi,snr,diff:196702,366,-134,-17,-116,-20,0
+133831: 2026-11-11 15:20:38.372    ----              ----  [  0][9999][99]   Pre-frameHeader data:0                  \x03
+133832: 2026-11-11 15:20:38.482    [     EMM]TSKM_MC STR   [142][331]        ./ps/common/ps_common.cpp:166           TSKM_RRC recv L1C_RRC_IDLE_MEAS_RSLT_IND in state(RRC_MST_CAMP_NORMAL,RRC_SST_INIT)
+133833: 2026-11-11 15:20:38.482    [     EMM]TSKM_RRC  INF   [143][331]        ./ps/rrc/BCFE/bcfe_utils.c:974          sib1 sQRxLevMin %d, PEMAX1 %d,PEMAX2 %d,PUmax %d:-70,23,23,23
+133834: 2026-11-11 15:20:38.482    [     EMM]TSKM_RRC  INF   [144][331]        ./ps/rrc/RRCE/rrce_utils.c:970          Only fulfill S-cell meas
+133835: 2026-11-11 15:20:38.482    [     EMM]TSKM_RRC  INF   [145][331]        ./ps/rrc/RRCE/rrce_utils.c:1164         Meas type match
+133836: 2026-11-11 15:20:38.482    [     EMM]TSKM_RRC  INF   [146][331]        ./ps/rrc/RRCE/rrce_fsm_handlers.c:580   gu8PhyCanSleep edrxstate=%d  %d   %d  %d:0,0,0,0
+133837: 2026-11-11 15:20:38.482    [     L1C]TSKM_L1C  INF   [147][351]        phy/dl/phy_dl.c:5880                    90msHeadToAdjust:1,226,225
+133838: 2026-11-11 15:20:38.482    [     L1C]TSKM_L1C  INF   [148][364]        phy/dl/phy_dl.c:3232                    NrsTfo:3,7,27,71,-8,352,7,3
+133839: 2026-11-11 15:20:38.482    [     L1C]TSKM_L1C  INF   [149][365]        phy/dl/phy_dl.c:3232                    NrsTfo:4,7,-23,-195,-5,1408,15,3
+133840: 2026-11-11 15:20:38.482    [     L1C]TSKM_L1C  INF   [150][367]        phy/dl/phy_dl.c:3232                    NrsTfo:6,7,-15,328,-8,1248,30,3
+133841: 2026-11-11 15:20:38.482    [     L1C]TSKM_L1C  INF   [151][368]        phy/dl/phy_dl.c:3232                    NrsTfo:7,7,-19,-72,-5,1264,15,3
+133842: 2026-11-11 15:20:38.482    [     L1C]TSKM_L1C  INF   [152][369]        phy/dl/phy_dl.c:3232                    NrsTfo:8,7,7,308,-8,400,10,3
+133843: 2026-11-11 15:20:38.482    [     L1C]TSKM_L1C  ERR   [153][370]        phy/dl/phy_dl_snr_est.c:894              Snr abnormal, out of service:26880,6407,4
+133844: 2026-11-11 15:20:38.482    [     EMM]TSKM_MC STR   [154][370]        ./ps/common/ps_common.cpp:166           TSKM_RRC recv L1C_RRC_OUT_OF_SERVICE_INDICATION in state(RRC_MST_CAMP_NORMAL,RRC_SST_INIT)
+133845: 2026-11-11 15:20:38.482    [     EMM]TSKM_RRC  ERR   [155][370]        ./ps/rrc/RRCE/rrce_fsm_handlers.c:1052  Recv l1c out of service ind,cause %d:5
+133846: 2026-11-11 15:20:38.482    [     EMM]TSKM_RRC  INF   [156][370]        ./ps/rrc/RRCE/rrce_utils.c:3969         Stop all meas
+133847: 2026-11-11 15:20:38.482    [     EMM]TSKM_RRC  LOG   [157][370]        ./ps/rrc/rrc_utils.c:2321               rrc_alloc_tar_sibs_mem
+133848: 2026-11-11 15:20:38.482    [     EMM]TSKM_RRC  ERR   [158][370]        ./ps/rrc/rrc_utils.c:2332               rrc code %k:24289152
+133849: 2026-11-11 15:20:38.482    [     EMM]TSKM_RRC  INF   [160][370]        ./ps/rrc/CSE/cse_utils.c:683            Start cell select common
+133850: 2026-11-11 15:20:38.482    [     EMM]TSKM_RRC  STR   [161][370]        ./ps/rrc/rrc_utils.c:71                 Set rrc state(RRC_MST_CELL_SEL,RRC_SST_W_CS_CFM)
+133851: 2026-11-11 15:20:38.482    [     EMM]TSKM_RRC  INF   [162][370]        ./ps/rrc/Procedures/cell_search.c:216   stBarPlmnCtrlNum %d:0
+133852: 2026-11-11 15:20:38.482    [     EMM]TSKM_RRC  INF   [163][370]        ./ps/rrc/Procedures/cell_search.c:269   Start cs timer %ds for freq %d,black cellNum %d:10,196702,0
+133853: 2026-11-11 15:20:38.482    [     L1C]TSKM_L1C  INF   [164][371]        phy/tracking/phy_agc.c:1656             Agc Conunter1:2,0,12,753,818,-14,-24,15
+133854: 2026-11-11 15:20:38.482    [     L1C]TSKM_L1C  INF   [165][371]        phy/tracking/phy_agc.c:1443             Agc stop
+133855: 2026-11-11 15:20:38.482    [     L1C]TSKM_L1C  INF   [166][371]        phy/dl/phy_dl.c:3232                    NrsTfo:0,7,-26,-319,-16,256,36,3
+133856: 2026-11-11 15:20:38.482    [     L1C]TSKM_L1C  INF   [167][371]        phy/tracking/phy_afc_atc.c:477          S0:-20,24,-25,-24,0,7
+133857: 2026-11-11 15:20:38.482    [     L1C]TSKM_L1C  INF   [168][371]        phy/tracking/phy_afc_atc.c:1638         foInfo cellid:38,-24,-22282,226,-21,-20,24,366
+133858: 2026-11-11 15:20:38.482    [     L1C]TSKM_L1C  INF   [169][371]        phy/tracking/phy_afc_atc.c:1960         FO:9,-22273,16255,16255,-22273,-22273,7,8
+133859: 2026-11-11 15:20:38.482    [     L1C]TSKM_L1C  INF   [170][371]        phy/tracking/phy_afc_atc.c:1200         time compensate:0,-6,232,0,-1,0
+133860: 2026-11-11 15:20:38.482    [     L1C]TSKM_L1C  INF   [171][371]        phy/msg/phy_msg.c:3062                  RFE state:0
+133861: 2026-11-11 15:20:38.487    [     L1C]TSKM_L1C  INF   [172][371]        phy/msg/phy_msg.c:3069                  curr state Sibx
+133862: 2026-11-11 15:20:38.487    [     L1C]TSKM_L1C  INF   [173][371]        phy/ul/phy_ul_npusch.c:1141             6666 TA UE_GNSS pos:0,22606,113840,29800
+133863: 2026-11-11 15:20:38.487    [     L1C]TSKM_L1C  INF   [174][371]        phy/ul/phy_ul_npusch.c:1403             6666 TA Ue DopF:477854,0,3935835,32194166,0,8581491,2147483647,-2147483647
+133864: 2026-11-11 15:20:38.487    [     L1C]TSKM_L1C  INF   [175][371]        phy/ul/phy_ul_npusch.c:1093             6666 TA total com ue sf ts DopF:941075,463221,477854,490,275,2147483647,917925,-2146542572
+133865: 2026-11-11 15:20:38.487    [     L1C]TSKM_L1C  INF   [176][371]        phy/cs/phy_cs_npss.c:5194               CsFreeMem
+133866: 2026-11-11 15:20:38.487    [     L1C]0       INF   [177][375]        phy/fe/phy_dfe.c:875                    srs rst over\n
+133867: 2026-11-11 15:20:38.487    [     L1C]TSKM_L1C  INF   [178][919]        phy/cs/phy_cs_nsss.c:455                timecom5 :91,9,1657,91,9,1661
+133868: 2026-11-11 15:20:38.487    [     L1C]TSKM_L1C  INF   [179][919]        phy/msg/phy_msg.c:1426                  MSG_CellSearchReq :196702,3
+133869: 2026-11-11 15:20:38.487    [     L1C]TSKM_L1C  INF   [180][919]        phy/dl/phy_dl_pdcch.c:163               rrmmode:0,0,60274048,474230523,0
+133870: 2026-11-11 15:20:38.487    [     L1C]TSKM_L1C  INF   [182][919]        phy/msg/phy_msg.c:1609                  Pss ProcCmpltFlg:196702,16255,1,1,0,0,0
+133871: 2026-11-11 15:20:38.487    [     L1C]TSKM_L1C  INF   [183][919]        phy/common/phy_common.c:1423            FreqSet:196702,249,16255,16255,196702,196702,0
+133872: 2026-11-11 15:20:38.487    [     L1C]TSKM_L1C  INF   [184][920]        phy/tracking/phy_agc.c:1503             Agc start:1920,1,0,0,1,0,0
+133873: 2026-11-11 15:20:38.487    [     L1C]TSKM_L1C  INF   [185][920]        phy/msg/phy_msg.c:1638                  adjust flash freq to 1
+133874: 2026-11-11 15:20:38.487    [     L1C]TSKM_L1C  INF   [186][920]        phy/msg/phy_msg.c:1811                  msg cs:196702,16255,0,2,196702,1,0
+133875: 2026-11-11 15:20:38.487    [     L1C]TSKM_L1C  INF   [187][920]        phy/msg/phy_msg.c:1816                  msg ntn %d lock %d %d %d %d band %d %d %d:1,1,1,196702,0,0,0,0
+
+===== L135230-L135250 =====
+135230: 2026-11-11 15:20:44.527    [     L1C]TSKM_L1C  INF   [250][4480]       phy/dl/phy_dl.c:3232                    NrsTfo:9,7,-6,-473,-7,688,12,2
+135231: 2026-11-11 15:20:44.527    [     L1C]TSKM_L1C  INF   [251][4481]       phy/tracking/phy_agc.c:1656             Agc Conunter1:3,0,0,0,0,-10,-18,16
+135232: 2026-11-11 15:20:44.527    [     L1C]TSKM_L1C  INF   [252][4481]       phy/dl/phy_dl.c:3232                    NrsTfo:0,7,24,106,-5,1408,15,2
+135233: 2026-11-11 15:20:44.527    [     L1C]TSKM_L1C  INF   [253][4481]       phy/dl/phy_dl_npbch.c:862               pbchavg:36,-6,0,2,2
+135234: 2026-11-11 15:20:44.527    [     L1C]TSKM_L1C  INF   [254][4486]       phy/dl/phy_dl_npbch.c:1760              npbchend
+135235: 2026-11-11 15:20:44.527    [     L1C]TSKM_L1C  INF   [255][4486]       phy/tracking/phy_afc_atc.c:1638         foInfo cellid:151,26,-6470,1595,-18,25,25,122
+135236: 2026-11-11 15:20:44.527    [     L1C]TSKM_L1C  INF   [  0][4486]       phy/tracking/phy_afc_atc.c:1960         FO:60,-6410,16255,16255,-6410,-6410,7,8
+135237: 2026-11-11 15:20:44.527    [     L1C]TSKM_L1C  INF   [  1][4486]       phy/tracking/phy_afc_atc.c:1200         time compensate:0,6,1589,0,-1,0
+135238: 2026-11-11 15:20:44.527    [     L1C]TSKM_L1C  INF   [  2][4486]       phy/dl/phy_dl_npbch.c:1790              NPBCHFAILED %d %d :448,122,448,6
+135239: 2026-11-11 15:20:44.527    [     L1C]TSKM_L1C  INF   [  3][4486]       phy/dl/phy_dl_npbch.c:1812              Pbche %x:122,448,6
+135240: 2026-11-11 15:20:44.527    [     EMM]TSKM_MC STR   [  4][4486]       ./ps/common/ps_common.cpp:166           TSKM_RRC recv L1C_RRC_RECEIVE_MIB_CONFIRM in state(RRC_MST_CELL_SEL,RRC_SST_W_MIB)
+135241: 2026-11-11 15:20:44.527    [     EMM]TSKO_PLM  INF   [  5][4486]       platform/core/pl_lk.c:1508              Timer Killed caller %p,timer:%p,:0x4810FB20,0x400DD4C4
+135242: 2026-11-11 15:20:44.527    [     EMM]TSKM_RRC  WARN  [  6][4486]       ./ps/rrc/CSE/cse_fsm_handlers.c:1198    cell(%d,%d) rec mib fail:196702,122
+135243: 2026-11-11 15:20:44.527    [     EMM]TSKM_RRC  INF   [  7][4486]       ./ps/rrc/CSE/cse_utils.c:396            Retry select suitable cell in state %d:2
+135244: 2026-11-11 15:20:44.527    [     EMM]TSKM_RRC  LOG   [  8][4486]       ./ps/rrc/rrc_utils.c:2321               rrc_alloc_tar_sibs_mem
+135245: 2026-11-11 15:20:44.527    [     EMM]TSKM_RRC  ERR   [  9][4486]       ./ps/rrc/rrc_utils.c:2270               rrc code %k:293997184
+135246: 2026-11-11 15:20:44.527    [     EMM]TSKM_RRC  STR   [ 11][4487]       ./ps/rrc/rrc_utils.c:71                 Set rrc state(RRC_MST_CELL_SEL,RRC_SST_W_CS_CFM)
+135247: 2026-11-11 15:20:44.527    [     EMM]TSKM_RRC  INF   [ 12][4487]       ./ps/rrc/Procedures/cell_search.c:216   stBarPlmnCtrlNum %d:0
+135248: 2026-11-11 15:20:44.527    [     EMM]TSKM_RRC  INF   [ 13][4487]       ./ps/rrc/Procedures/cell_search.c:269   Start cs timer %ds for freq %d,black cellNum %d:10,196702,0
+135249: 2026-11-11 15:20:44.527    [     L1C]TSKM_L1C  INF   [ 14][4488]       phy/ul/phy_ul_npusch.c:1141             6666 TA UE_GNSS pos:0,22606,113840,29800
+135250: 2026-11-11 15:20:44.527    [     L1C]TSKM_L1C  INF   [ 15][4488]       phy/ul/phy_ul_npusch.c:1403             6666 TA Ue DopF:477854,0,3935835,32194166,0,4488,2147483647,-2147483647
+
+===== L136727-L136770 =====
+136727: 2026-11-11 15:20:49.769    [     EMM]TSKM_RRC  STR   [193][1404]       ./ps/rrc/rrc_utils.c:71                 Set rrc state(RRC_MST_CAMP_NORMAL,RRC_SST_INIT)
+136728: 2026-11-11 15:20:49.769    [     EMM]TSKM_RRC  INF   [194][1404]       ./ps/rrc/CSE/cse_utils.c:1732           Kill timer T311
+136729: 2026-11-11 15:20:49.770    [     EMM]TSKM_RRC  INF   [195][1404]       ./ps/rrc/CSE/cse_fsm_handlers.c:2303    Camp on cell(%d,%d):196702,116
+136730: 2026-11-11 15:20:49.770    [     EMM]TSKM_RRC  INF   [196][1404]       ./ps/rrc/rrc_buffer.c:73                Output %s from buffer, state: (%s,%s):1074526296,3,0
+136731: 2026-11-11 15:20:49.770    [     EMM]TSKM_RRC  INF   [197][1404]       ./ps/rrc/rrc_buffer.c:418               Send buffer msg(%k) to itself,state:(%k,%k):1951268864,-1108279296,-1998782464
+136732: 2026-11-11 15:20:49.770    [     EMM]TSKM_MC STR   [198][1404]       ./ps/common/ps_common.cpp:166           TSKM_EMM recv RRC_EMM_CELL_SELE_IND in state(EMM_SERVICE_REQUEST_INITIATED,EMM_REGISTERED_NORMAL_SERVICE)
+136733: 2026-11-11 15:20:49.770    [     EMM]TSKM_MC STR   [199][1404]       ./ps/common/ps_common.cpp:166           TSKM_EMM recv RRC_EMM_SIB_INFO_UPDATE in state(EMM_SERVICE_REQUEST_INITIATED,EMM_REGISTERED_NORMAL_SERVICE)
+136734: 2026-11-11 15:20:49.770    [     EMM]TSKM_EMM  INF   [200][1404]       ./ps/NAS/EMM/EmmSndMessage.cpp:1797     EMM register status update to %d:6
+136735: 2026-11-11 15:20:49.770    [     EMM]TSKM_EMM  INF   [201][1404]       ./ps/NAS/EMM/EmmTrackingAreaUpdate.cpp:1533  Plmn not changed with sibinfo
+136736: 2026-11-11 15:20:49.770    [     EMM]TSKM_EMM  INF   [202][1404]       ./ps/NAS/EMM/EmmTrackingAreaUpdate.cpp:1558  TAC and PLMN not changed
+136737: 2026-11-11 15:20:49.770    [     EMM]TSKM_EMM  INF   [203][1404]       ./ps/NAS/EMM/EmmTrackingAreaUpdate.cpp:1595  cell changed with sibinfo
+136738: 2026-11-11 15:20:49.770    [     EMM]TSKM_EMM  INF   [204][1404]       ./ps/NAS/EMM/EmmPlmnFuncs.cpp:428       FPLMN list is invalid.
+136739: 2026-11-11 15:20:49.770    [     EMM]TSKM_EMM  INF   [205][1404]       ./ps/NAS/EMM/EmmTrackingAreaUpdate.cpp:1715  EPS update status %d, don't need with sib info update:0
+136740: 2026-11-11 15:20:49.770    [     EMM]TSKM_MC STR   [206][1405]       ./ps/common/ps_common.cpp:166           TSKM_RRC recv EMM_RRC_CONNECTION_REQ in state(RRC_MST_CAMP_NORMAL,RRC_SST_INIT)
+136741: 2026-11-11 15:20:49.770    [     EMM]TSKM_RRC  LOG   [207][1405]       ./ps/rrc/rrc_buffer.c:162               Input the rrc msg to buffer,msg id:224
+136742: 2026-11-11 15:20:49.770    [     EMM]TSKM_RRC  ERR   [208][1405]       ./ps/rrc/rrc_utils.c:2375               rrc code %k:196702
+136743: 2026-11-11 15:20:49.770    [     EMM]TSKM_L1C  INF   [209][1405]       phy/meas/phy_meas.c:2396                RsrpDiff:12,12,6,0,0
+136744: 2026-11-11 15:20:49.770    [     EMM]TSKM_L1C  INF   [210][1405]       phy/meas/phy_meas.c:2038                DL_PathLoss:167,38,0,-129,0,0
+136745: 2026-11-11 15:20:49.770    [     EMM]TSKM_RRC  INF   [211][1405]       ./ps/rrc/RRCE/rrce_fsm_handlers.c:168   time_value=%dms:7680
+136746: 2026-11-11 15:20:49.770    [     EMM]TSKM_RRC  INF   [212][1405]       ./ps/rrc/RRCE/rrce_fsm_handlers.c:169   Start timer TID_UPDATE_SIB_STEP %d:7680
+136747: 2026-11-11 15:20:49.770    [    ATMT]TSKM_MC STR   [213][1405]       ./ps/common/ps_common.cpp:166           TSKM_ATMT recv RRC_ATMT_SIB_INFO_UPDATE
+136748: 2026-11-11 15:20:49.770    [    ATMT]TSKM_ATMT  INF   [214][1405]       at/MtMain.cpp:1492                      Network support attach_without_pdn:0
+136749: 2026-11-11 15:20:49.770    [    ATMT]TSKM_MC STR   [215][1405]       ./ps/common/ps_common.cpp:166           TSKM_ATMT recv EMM_ATMT_REGISTER_STATUS_UPDATE
+136750: 2026-11-11 15:20:49.770    [    ATMT]TSKM_ATMT  INF   [216][1405]       at/Mt3GPP/mtpacketdomaincommand.cpp:104 Report to AT ATP : Tac is changed to %2x,%2x :0,25
+136751: 2026-11-11 15:20:49.770    [    ATMT]TSKM_MC STR   [217][1405]       ./ps/common/ps_common.cpp:166           TSKM_ATMT recv PS_APP_NETWORK_RESTORED_IND
+136752: 2026-11-11 15:20:49.770    [    ATMT]TSKM_ATMT  INF   [218][1405]       at/Hisi/source/AtHisiCommand.cpp:2793   sockQueueSendAsynHandle queue begin
+136753: 2026-11-11 15:20:49.770    [    ATMT]TSKM_ATMT  ERR   [219][1405]       at/Hisi/source/AtHisiCommand.cpp:2797   sockQueueSendHandleTask queue  isTaskRunning 1
+136754: 2026-11-11 15:20:49.770    [    ATMT]TSKM_ATMT  INF   [220][1405]       at/Hisi/source/AtHisiCommand.cpp:6059   aepQueueSendAsynHandle queue begin
+136755: 2026-11-11 15:20:49.770    [    ATMT]TSKM_ATMT  ERR   [221][1405]       at/Hisi/source/AtHisiCommand.cpp:6063   aepQueueSendHandleTask queue NULL or isTaskRunning 1
+136756: 2026-11-11 15:20:49.770    [     L1C]TSKM_L1C  INF   [222][1406]       phy/msg/phy_msg.c:2696                  msgsibx:255,0,1
+136757: 2026-11-11 15:20:49.770    [     L1C]TSKM_L1C  INF   [223][1406]       phy/msg/phy_msg.c:2787                  sibx[%d] %d %d %d %d %d sib31 %d %d:1,128,16,4,2,1,2,1
+136758: 2026-11-11 15:20:49.770    [     L1C]TSKM_L1C  INF   [224][1406]       phy/dl/phy_dl_sib.c:2179                sibxPar:2,160,0,128,16,328
+136759: 2026-11-11 15:20:49.770    [     L1C]TSKM_L1C  INF   [225][1406]       phy/dl/phy_dl_sib.c:2179                sibxPar:2,160,0,128,16,328
+136760: 2026-11-11 15:20:49.770    [     L1C]TSKM_L1C  INF   [226][1406]       phy/dl/phy_dl_sib.c:3050                ready dec sib:196702,116,5,0
+136761: 2026-11-11 15:20:49.770    [     L1C]TSKM_L1C  INF   [227][1406]       phy/dl/phy_dl_sib.c:3054                req dec sib cell is curr sync cell
+136762: 2026-11-11 15:20:49.770    [     L1C]TSKM_L1C  INF   [228][1406]       phy/msg/phy_msg.c:2821                  TimeCheck:8592766,8592761,5,0
+136763: 2026-11-11 15:20:49.770    [     L1C]TSKM_L1C  INF   [229][1407]       phy/dl/phy_dl_sib.c:2179                sibxPar:2,160,0,128,16,328
+136764: 2026-11-11 15:20:49.770    [     L1C]TSKM_L1C  INF   [230][1407]       phy/dl/phy_dl_sib.c:2179                sibxPar:2,160,0,128,16,328
+136765: 2026-11-11 15:20:49.770    [     L1C]TSKM_L1C  INF   [231][1407]       phy/dl/phy_dl_sib.c:1385                SiValidFrameCalc:0,0,839,148,3
+136766: 2026-11-11 15:20:49.771    [     L1C]TSKM_L1C  INF   [232][1407]       phy/dl/phy_dl_sib.c:1546                Sibx fcheck0:839,148,3,0,3
+136767: 2026-11-11 15:20:49.771    [     L1C]TSKM_L1C  INF   [233][1471]       phy/dl/phy_dl.c:5880                    90msHeadToAdjust:2,113,111
+136768: 2026-11-11 15:20:49.771    [     L1C]TSKM_L1C  INF   [234][1484]       phy/dl/phy_dl_sib.c:2078                Sibx sjudge:0,1,148,3,0,839,839
+136769: 2026-11-11 15:20:49.771    [     L1C]TSKM_L1C  INF   [235][1484]       phy/dl/phy_dl_sib.c:1608                SiWinCalc:839,148,839,144,0,128,859296,859296
+136770: 2026-11-11 15:20:49.771    [     L1C]TSKM_L1C  INF   [236][1484]       phy/dl/phy_dl_sib.c:2088                sib31window:839,160,0,148,3,160,839,1
+
+===== L137385-L137435 =====
+137385: 2026-11-11 15:20:52.830    [     L1C]TSKM_L1C  INF   [ 72][4400]       phy/lpc/phy_lpc.c:3511                  LpcProc1:3,0,1,291064192,471215846,2,196,194
+137386: 2026-11-11 15:20:52.830    [     L1C]TSKM_L1C  INF   [ 74][4454]       phy/dl/phy_dl.c:3232                    NrsTfo:3,7,-3,77,4,688,1,3
+137387: 2026-11-11 15:20:52.830    [     L1C]TSKM_L1C  INF   [ 75][4455]       phy/dl/phy_dl.c:3232                    NrsTfo:4,7,-1,-51,5,944,1,3
+137388: 2026-11-11 15:20:52.830    [     L1C]TSKM_L1C  INF   [ 76][4457]       phy/dl/phy_dl.c:3232                    NrsTfo:6,7,-3,43,4,784,1,3
+137389: 2026-11-11 15:20:52.830    [     L1C]TSKM_L1C  INF   [ 77][4458]       phy/dl/phy_dl.c:3232                    NrsTfo:7,7,9,-446,-6,432,6,3
+137390: 2026-11-11 15:20:52.830    [     L1C]TSKM_L1C  INF   [ 78][4459]       phy/dl/phy_dl.c:3232                    NrsTfo:8,7,6,6,6,1088,1,3
+137391: 2026-11-11 15:20:52.830    [     L1C]TSKM_L1C  INF   [ 79][4459]       phy/meas/phy_meas.c:426                 SnrCal :-2,0,3,3
+137392: 2026-11-11 15:20:52.830    [     L1C]TSKM_L1C  INF   [ 80][4459]       phy/meas/phy_meas.c:457                 ----TestMode,newSnr,AgcValue,L1Status:0,-2,0,3
+137393: 2026-11-11 15:20:52.830    [     L1C]TSKM_L1C  INF   [ 81][4460]       phy/dl/phy_dl.c:3232                    NrsTfo:9,7,-19,-113,-3,1808,13,3
+137394: 2026-11-11 15:20:52.830    [     L1C]TSKM_L1C  INF   [ 82][4461]       phy/tracking/phy_agc.c:1656             Agc Conunter1:1,0,0,0,0,-10,-18,16
+137395: 2026-11-11 15:20:52.830    [     L1C]TSKM_L1C  INF   [ 83][4461]       phy/dl/phy_dl.c:3232                    NrsTfo:0,7,-1,-76,7,1584,1,3
+137396: 2026-11-11 15:20:52.830    [     L1C]TSKM_L1C  INF   [ 84][4461]       phy/meas/phy_meas.c:813                 finnal RsrpDbm:-132,1,16255,1387,8
+137397: 2026-11-11 15:20:52.830    [     L1C]TSKM_L1C  INF   [ 85][4461]       phy/tracking/phy_afc_atc.c:1638         foInfo cellid:62,-6,-23595,196,3,-2,-2,116
+137398: 2026-11-11 15:20:52.830    [     L1C]TSKM_L1C  INF   [ 86][4461]       phy/tracking/phy_afc_atc.c:1960         FO:40,-23555,16255,16255,-23555,-23555,7,8
+137399: 2026-11-11 15:20:52.830    [     L1C]TSKM_L1C  INF   [ 87][4461]       phy/tracking/phy_afc_atc.c:1200         time compensate:0,-1,197,0,-1,0
+137400: 2026-11-11 15:20:52.830    [     L1C]TSKM_L1C  INF   [ 88][4531]       phy/dl/phy_dl.c:5880                    90msHeadToAdjust:2,199,197
+137401: 2026-11-11 15:20:52.830    [    ATMT]TSKM_MC STR   [ 89][4540]       ./ps/common/ps_common.cpp:166           TSKM_ATMT recv TIMER_EXPIRY_MSG,timer id 35,dwPara 0
+137402: 2026-11-11 15:20:52.830    [    ATMT]TSKM_ATMT  INF   [ 90][4540]       at/MtMain.cpp:2114                      timer expiry %d:35
+137403: 2026-11-11 15:20:52.830    [    ATMT]TSKM_ATMT  INF   [ 91][4540]       at/MtMain.cpp:2178                      PING TIMER OUT
+137404: 2026-11-11 15:20:52.831    [    ATMT]TSKM_EMM  INF   [ 92][4540]       ./ps/NAS/EMM/EmmMain.cpp:1096           emm_set_sleep_state evt = %d, locked = %d:16,1
+137405: 2026-11-11 15:20:52.831    [    ATMT]TSKM_ATMT  STR   [ 93][4540]       at/MtMain.cpp:4680                      CMD URC:%s,+MKPING:timeout
+137406: 2026-11-11 15:20:52.831    [    ATMT]TSKM_ATMT  INF   [ 94][4540]       at/MtMain.cpp:4122                      AT response space handle index %d, prefixIsPresent %d, isUrc %d:9,1,1
+137407: 2026-11-11 15:20:52.831    [     L1C]TSKM_L1C  INF   [ 95][4544]       phy/dl/phy_dl.c:3232                    NrsTfo:3,7,4,-94,5,992,1,3
+137408: 2026-11-11 15:20:52.831    [     L1C]TSKM_L1C  INF   [ 96][4545]       phy/dl/phy_dl.c:3232                    NrsTfo:4,7,2,-53,6,1072,1,3
+137409: 2026-11-11 15:20:52.831    [     L1C]TSKM_L1C  INF   [ 97][4547]       phy/dl/phy_dl.c:3232                    NrsTfo:6,7,-12,-100,3,1568,3,3
+137410: 2026-11-11 15:20:52.831    [     L1C]TSKM_L1C  INF   [ 98][4548]       phy/dl/phy_dl.c:3232                    NrsTfo:7,7,6,-53,5,912,1,3
+137411: 2026-11-11 15:20:52.831    [     L1C]TSKM_L1C  INF   [ 99][4549]       phy/dl/phy_dl.c:3232                    NrsTfo:8,7,1,-78,1,720,2,3
+137412: 2026-11-11 15:20:52.831    [    ATMT]TSKM_EMM  INF   [100][4550]       ./ps/NAS/EMM/EmmMain.cpp:1096           emm_set_sleep_state evt = %d, locked = %d:0,0
+137413: 2026-11-11 15:20:52.831    [    ATMT]TSKM_EMM  INF   [101][4550]       ./ps/NAS/EMM/EmmMain.cpp:1096           emm_set_sleep_state evt = %d, locked = %d:16,0
+137414: 2026-11-11 15:20:52.831    [    ATMT]TSKO_PLM  INF   [102][4550]       platform/core/pl_lk.c:1508              Timer Killed caller %p,timer:%p,:0x481D1F10,0x400CDA18
+137415: 2026-11-11 15:20:52.831    [    ATMT]TSKM_ATMT  INF   [103][4550]       at/Mt3GPP/Mt3GPPCommand.cpp:7279        PingTimeoutNum %d:2
+137416: 2026-11-11 15:20:52.831    [     L1C]TSKM_L1C  INF   [104][4551]       phy/dl/phy_dl.c:3232                    NrsTfo:0,7,-11,-102,1,1552,4,3
+137417: 2026-11-11 15:20:52.831    [     L1C]TSKM_L1C  INF   [105][4551]       phy/meas/phy_meas.c:426                 SnrCal :-1,0,4,4
+137418: 2026-11-11 15:20:52.831    [     L1C]TSKM_L1C  INF   [106][4551]       phy/meas/phy_meas.c:457                 ----TestMode,newSnr,AgcValue,L1Status:0,-1,0,3
+137419: 2026-11-11 15:20:52.830    ----              ----  [  0][9999][99]   Pre-frameHeader data:0                  \x02
+137420: 2026-11-11 15:20:52.940    [     L1C]TSKM_L1C  INF   [107][4551]       phy/tracking/phy_afc_atc.c:1638         foInfo cellid:-98,-1,-23555,199,4,-3,-1,116
+137421: 2026-11-11 15:20:52.940    [     L1C]TSKM_L1C  INF   [108][4551]       phy/tracking/phy_afc_atc.c:1960         FO:-40,-23595,16255,16255,-23595,-23595,7,8
+137422: 2026-11-11 15:20:52.940    [     L1C]TSKM_L1C  INF   [109][4551]       phy/tracking/phy_afc_atc.c:1200         time compensate:0,0,199,0,-1,0
+137423: 2026-11-11 15:20:52.940    [     L1C]TSKM_L1C  INF   [110][4574]       phy/msg/phy_msg.c:2234                  Scell(CarrierFreq,CellId),rsrp,rsrq,rssi,snr,diff:196702,116,-132,-9,-122,4,0
+137424: 2026-11-11 15:20:52.940    [     EMM]TSKM_MC STR   [111][4574]       ./ps/common/ps_common.cpp:166           TSKM_RRC recv L1C_RRC_IDLE_MEAS_RSLT_IND in state(RRC_MST_CAMP_NORMAL,RRC_SST_INIT)
+137425: 2026-11-11 15:20:52.940    [     EMM]TSKM_RRC  INF   [112][4574]       ./ps/rrc/BCFE/bcfe_utils.c:974          sib1 sQRxLevMin %d, PEMAX1 %d,PEMAX2 %d,PUmax %d:-70,23,23,23
+137426: 2026-11-11 15:20:52.940    [     EMM]TSKM_RRC  INF   [113][4574]       ./ps/rrc/RRCE/rrce_utils.c:970          Only fulfill S-cell meas
+137427: 2026-11-11 15:20:52.940    [     EMM]TSKM_RRC  INF   [114][4574]       ./ps/rrc/RRCE/rrce_utils.c:1164         Meas type match
+137428: 2026-11-11 15:20:52.940    [     EMM]TSKM_RRC  INF   [115][4574]       ./ps/rrc/RRCE/rrce_fsm_handlers.c:580   gu8PhyCanSleep edrxstate=%d  %d   %d  %d:0,0,0,0
+137429: 2026-11-11 15:20:52.940    [     L1C]TSKM_L1C  WARN  [116][4600]       phy/lpc/phy_lpc.c:3494                  cannot sleep
+137430: 2026-11-11 15:20:52.940    [     L1C]TSKM_L1C  INF   [117][4600]       phy/lpc/phy_lpc.c:3511                  LpcProc1:3,0,1,302872192,471215846,2,201,199
+137431: 2026-11-11 15:20:52.940    [     L1C]TSKM_L1C  INF   [119][4634]       phy/dl/phy_dl.c:3232                    NrsTfo:3,7,-13,-197,-6,368,5,3
+137432: 2026-11-11 15:20:52.940    [     L1C]TSKM_L1C  INF   [120][4635]       phy/dl/phy_dl.c:3232                    NrsTfo:4,7,-5,-11,6,1088,1,3
+137433: 2026-11-11 15:20:52.940    [     L1C]TSKM_L1C  INF   [121][4637]       phy/dl/phy_dl.c:3232                    NrsTfo:6,7,-6,-154,1,768,2,3
+137434: 2026-11-11 15:20:52.940    [     L1C]TSKM_L1C  INF   [122][4638]       phy/dl/phy_dl.c:3232                    NrsTfo:7,7,16,-46,1,1552,4,3
+137435: 2026-11-11 15:20:52.940    [     L1C]TSKM_L1C  INF   [123][4639]       phy/dl/phy_dl.c:3232                    NrsTfo:8,7,-5,75,8,1920,1,3
+
+===== L137850-L138075 =====
+137850: 2026-11-11 15:20:55.023    [     L1C]TSKM_L1C  INF   [ 23][6704]       phy/dl/phy_dl.c:3232                    NrsTfo:3,7,-2,13,2,496,1,3
+137851: 2026-11-11 15:20:55.023    [     L1C]TSKM_L1C  INF   [ 24][6704]       phy/dl/phy_dl_sib.c:1385                SiValidFrameCalc:0,0,839,670,6
+137852: 2026-11-11 15:20:55.023    [     L1C]TSKM_L1C  INF   [ 25][6704]       phy/dl/phy_dl_sib.c:2589                Sibx s8:670,4,670,4,670,6,8,7
+137853: 2026-11-11 15:20:55.023    [     L1C]TSKM_L1C  INF   [ 26][6705]       phy/dl/phy_dl.c:3232                    NrsTfo:4,7,38,164,-5,400,5,3
+137854: 2026-11-11 15:20:55.023    [     L1C]TSKM_L1C  INF   [ 27][6707]       phy/dl/phy_dl.c:3232                    NrsTfo:6,7,-11,-41,6,1056,1,3
+137855: 2026-11-11 15:20:55.023    [     L1C]TSKM_L1C  INF   [ 28][6707]       phy/dl/phy_dl_sib.c:1073                sibcrcokIdx:0
+137856: 2026-11-11 15:20:55.023    [     L1C]TSKM_L1C  INF   [ 29][6707]       phy/dl/phy_dl_sib.c:2427                SibxOK:1,1
+137857: 2026-11-11 15:20:55.024    [     L1C]TSKM_L1C  INF   [ 30][6707]       phy/dl/phy_dl_sib.c:2463                7777 store sib31 data:0x002146E0,0x002146E0,0x00000148,0x00000003
+137858: 2026-11-11 15:20:55.024    [     L1C]TSKM_L1C  INF   [ 31][6707]       phy/dl/phy_dl_sib.c:2490                sib31ok:0,1,0,1,1,3,0
+137859: 2026-11-11 15:20:55.024    [     L1C]TSKM_L1C  INF   [ 32][6708]       phy/dl/phy_dl.c:3232                    NrsTfo:7,7,-7,29,-1,912,4,3
+137860: 2026-11-11 15:20:55.024    [     L1C]TSKM_L1C  INF   [ 33][6709]       phy/dl/phy_dl.c:3232                    NrsTfo:8,7,-9,-110,1,688,2,3
+137861: 2026-11-11 15:20:55.024    [     L1C]TSKM_L1C  INF   [ 34][6711]       phy/dl/phy_dl.c:3232                    NrsTfo:0,7,-2,35,6,1008,1,3
+137862: 2026-11-11 15:20:55.024    [     L1C]TSKM_L1C  INF   [ 35][6711]       phy/tracking/phy_afc_atc.c:1638         foInfo cellid:-104,-7,-23795,258,0,-7,-6,116
+137863: 2026-11-11 15:20:55.024    [     L1C]TSKM_L1C  INF   [ 36][6711]       phy/tracking/phy_afc_atc.c:1960         FO:-60,-23855,16255,16255,-23855,-23855,7,8
+137864: 2026-11-11 15:20:55.024    [     L1C]TSKM_L1C  INF   [ 37][6711]       phy/tracking/phy_afc_atc.c:1200         time compensate:0,-1,259,0,-1,0
+137865: 2026-11-11 15:20:55.024    [     L1C]TSKM_L1C  INF   [ 38][6721]       phy/dl/phy_dl_sib.c:2230                8888 report sib31 datapend:0x002146E0,0x00000148,0x002146E0
+137866: 2026-11-11 15:20:55.024    [     L1C]TSKM_L1C  INF   [ 39][6721]       phy/dl/phy_dl_sib.c:2244                Sibx ALL ok:1,3
+137867: 2026-11-11 15:20:55.024    [    DMAC]TSKC_DMAC  INF   [ 40][6721]       ./ps/L2/dmac.cpp:1442                   Recv msg %k in state %k:1931345920,-1506934784
+137868: 2026-11-11 15:20:55.024    [    DMAC]TSKC_DMAC  TRC   [ 41][6721]       ./ps/L2/dmac.cpp:2065                   DMAC Recv DMAC_RRC_SIB_DATA_IND_MSG BCH Len = %d,CarrierFreq = %d,PhysCellId = %d:41,196702,116
+137869: 2026-11-11 15:20:55.024    [    DMAC]TSKC_DMAC  TRC   [ 42][6721]       ./ps/L2/dmac.cpp:2110                   Dmac succ send DMAC_RRC_SIB_DATA_IND to RRC!
+137870: 2026-11-11 15:20:55.024    [     EMM]TSKM_MC STR   [ 43][6721]       ./ps/common/ps_common.cpp:166           TSKM_RRC recv DMAC_RRC_SIB_DATA_IND in state(RRC_MST_CAMP_NORMAL,RRC_SST_INIT)
+137871: 2026-11-11 15:20:55.024    [     EMM]TSKM_RRC  INF   [ 44][6721]       ./ps/rrc/RRCE/rrce_utils.c:3520         Handle idle sib31
+137872: 2026-11-11 15:20:55.024    [     EMM]TSKM_RRC  OTA   [ 45][6721]       ./ps/rrc/asn1/rrc_asn1.c:141            7,002146e07c49b16448e468b88a4a307c3e56f949b8032b57c1402815b3c00000000000000000000000
+137873: 2026-11-11 15:20:55.024    [     EMM]TSKM_RRC  INF   [ 46][6721]       ./ps/rrc/SICE/sice_utils.c:2466         nta common present
+137874: 2026-11-11 15:20:55.024    [     EMM]TSKM_RRC  ERR   [ 47][6721]       ./ps/rrc/SICE/sice_utils.c:2998         rrc code %k:440479872
+137875: 2026-11-11 15:20:55.024    [     EMM]TSKM_RRC  INF   [ 49][6721]       ./ps/rrc/RRCE/rrce_utils.c:3570         Stop timer TID_UPDATE_SIB_STEP
+137876: 2026-11-11 15:20:55.024    [     EMM]TSKM_RRC  INF   [ 50][6721]       ./ps/rrc/rrc_utils.c:1283               Stop(%d,%d)SI req:196702,116
+137877: 2026-11-11 15:20:55.024    [     EMM]TSKM_RRC  INF   [ 51][6721]       ./ps/rrc/rrc_utils.c:2951               malloc sib31 mem err
+137878: 2026-11-11 15:20:55.024    [     EMM]TSKM_RRC  INF   [ 52][6721]       ./ps/rrc/rrc_utils.c:2970               rrc_send_l1c_sib31_common_config: copy v1900 t_ModeSwitching_r19Present=%d,copy v1900 k_Mac_r19Present=%d:720,440481152
+137879: 2026-11-11 15:20:55.024    [     EMM]TSKM_RRC  INF   [ 54][6721]       ./ps/rrc/Procedures/rrc_setup.c:1359    RRC recv nas conn req msg. estab_cause is %d:2
+137880: 2026-11-11 15:20:55.024    [     EMM]TSKM_RRC  INF   [ 55][6721]       ./ps/rrc/Procedures/rrc_setup.c:1380    RRC setup: start connection setup proc. estab_cause is %d:2
+137881: 2026-11-11 15:20:55.024    [     EMM]TSKM_RRC  INF   [ 56][6721]       ./ps/rrc/Procedures/rrc_setup.c:29      SETUP: init connection for setup
+137882: 2026-11-11 15:20:55.024    [     L1C]TSKM_L1C  INF   [ 57][6722]       phy/msg/phy_msg.c:2844                  rel sibx
+137883: 2026-11-11 15:20:55.024    [     L1C]TSKM_L1C  INF   [ 58][6722]       phy/msg/phy_msg.c:832                   r19 kmac:720
+137884: 2026-11-11 15:20:55.024    [     L1C]TSKM_L1C  INF   [ 59][6722]       phy/msg/phy_msg.c:899                   curr and epoch:0,839,672,2,839,672,0
+137885: 2026-11-11 15:20:55.024    [     L1C]TSKM_L1C  INF   [ 60][6722]       phy/dl/phy_dl_sib.c:1385                SiValidFrameCalc:0,0,840,528,3
+137886: 2026-11-11 15:20:55.024    [     L1C]TSKM_L1C  INF   [ 61][6722]       phy/msg/phy_msg.c:803                   T317 sibxFrame:927,410,0,1,927,528,3,9497763
+137887: 2026-11-11 15:20:55.024    [     L1C]TSKM_L1C  INF   [ 62][6722]       phy/ul/phy_ul_npusch.c:1403             6666 TA Ue DopF:24579,-23428,-973113,4492863,3023515,2,2147483647,2147460221
+137888: 2026-11-11 15:20:55.024    [     L1C]TSKM_L1C  INF   [ 63][6722]       phy/ul/phy_ul_npusch.c:1665             6666 TA Ue DopF Orbita:2,24579,-23428,162,2147483647,-1,2147460221,0
+137889: 2026-11-11 15:20:55.024    [     L1C]TSKM_L1C  INF   [ 64][6722]       phy/ul/phy_ul_npusch.c:1093             6666 TA total com ue sf ts DopF:27824,3245,24579,14,944,2147483647,917925,-2147455823
+137890: 2026-11-11 15:20:55.024    [     L1C]TSKM_L1C  INF   [ 65][6722]       phy/msg/phy_msg.c:1017                  sib31 Ta:51925,0,0
+137891: 2026-11-11 15:20:55.024    [     L1C]TSKM_L1C  INF   [ 66][6722]       phy/msg/phy_msg.c:1023                  sib31 pos:1,-973115,4492870,3023506,12412,-67237,103579
+137892: 2026-11-11 15:20:55.024    [     L1C]TSKM_L1C  INF   [ 67][6722]       phy/msg/phy_msg.c:1035                  NtnT317Time:839,672,0,900000,0,0,9496580
+137893: 2026-11-11 15:20:55.024    [     L1C]TSKM_L1C  INF   [ 68][6722]       phy/msg/phy_msg.c:1040                  onlysib31para
+137894: 2026-11-11 15:20:55.024    [     EMM]TSKM_RRC  INF   [ 69][6722]       ./ps/rrc/RRCE/rrce_utils.c:3969         Stop all meas
+137895: 2026-11-11 15:20:55.024    [     EMM]TSKM_RRC  STR   [ 70][6722]       ./ps/rrc/rrc_utils.c:71                 Set rrc state(RRC_MST_CONN_SETUP,RRC_SST_W_URLC_SRB0_CFM)
+137896: 2026-11-11 15:20:55.024    [     L1C]TSKM_L1C  INF   [ 71][6723]       phy/msg/phy_msg.c:3062                  RFE state:0
+137897: 2026-11-11 15:20:55.024    [     L1C]TSKM_L1C  INF   [ 72][6723]       phy/msg/phy_msg.c:3100                  T3324:0,0
+137898: 2026-11-11 15:20:55.025    [     L1C]TSKM_L1C  INF   [ 73][6723]       phy/msg/phy_msg.c:3194                  multstate:0,0,0
+137899: 2026-11-11 15:20:55.025    [     L1C]TSKM_L1C  INF   [ 74][6723]       phy/msg/phy_msg.c:3206                  No Mult cellMeas:0
+137900: 2026-11-11 15:20:55.025    [     L1C]TSKM_L1C  INF   [ 75][6723]       phy/msg/phy_msg.c:3241                  mult state:0,255,4
+137901: 2026-11-11 15:20:55.025    [     L1C]TSKM_L1C  INF   [ 76][6723]       phy/msg/phy_msg.c:3262                  stop all meas
+137902: 2026-11-11 15:20:55.025    [     L1C]TSKM_L1C  INF   [ 77][6723]       phy/msg/phy_msg.c:3295                  msg meas idle:0,0,4,0
+137903: 2026-11-11 15:20:55.025    [     L1C]TSKM_L1C  INF   [ 78][6723]       phy/msg/phy_msg.c:3470                  release paging:0
+137904: 2026-11-11 15:20:55.025    [     EMM]TSKM_MC STR   [ 79][6723]       ./ps/common/ps_common.cpp:166           TSKM_RRC recv L1C_RRC_MEAS_IN_IDLE_CONFIRM in state(RRC_MST_CONN_SETUP,RRC_SST_W_URLC_SRB0_CFM)
+137905: 2026-11-11 15:20:55.025    [     EMM]TSKO_PLM  INF   [ 80][6723]       platform/core/pl_lk.c:1508              Timer Killed caller %p,timer:%p,:0x48102EB8,0x400DD4C4
+137906: 2026-11-11 15:20:55.025    [    DMAC]TSKC_DRLC  INF   [ 81][6723]       ./ps/L2/drlc.cpp:148                    drlc_entry receive msg: %k:725286912
+137907: 2026-11-11 15:20:55.025    [    DMAC]TSKC_DRLC  LOG   [ 82][6723]       ./ps/L2/drlc.cpp:247                    Add srb num:%d,Add drb num:%d,rls drb num:%d:1,0,0
+137908: 2026-11-11 15:20:55.025    [    DMAC]TSKC_DRLC  INF   [ 83][6723]       ./ps/L2/drlc.cpp:538                    config SRB[0] SUCC
+137909: 2026-11-11 15:20:55.025    [    DMAC]TSKC_DRLC  LOG   [ 84][6723]       ./ps/L2/drlc.cpp:289                    drlc_recv_rrc_cfg_req_msg send DRLC_RRC_CFG_CFM Flag:%d:1
+137910: 2026-11-11 15:20:55.025    [     EMM]TSKM_RRC  STR   [ 85][6723]       ./ps/rrc/rrc_utils.c:71                 Set rrc state(RRC_MST_CONN_SETUP,RRC_SST_W_L1C_DFLT_CFM)
+137911: 2026-11-11 15:20:55.025    [     EMM]TSKM_MC STR   [ 86][6723]       ./ps/common/ps_common.cpp:166           TSKM_RRC recv DRLC_RRC_CFG_CFM in state(RRC_MST_CONN_SETUP,RRC_SST_W_L1C_DFLT_CFM)
+137912: 2026-11-11 15:20:55.025    [     EMM]TSKO_PLM  INF   [ 87][6723]       platform/core/pl_lk.c:1508              Timer Killed caller %p,timer:%p,:0x48104A6C,0x400DD4C4
+137913: 2026-11-11 15:20:55.025    [    DMAC]TSKC_DMAC  INF   [ 88][6723]       ./ps/L2/dmac.cpp:1442                   Recv msg %k in state %k:1397751808,-1506934784
+137914: 2026-11-11 15:20:55.025    [    DMAC]TSKC_DMAC  INF   [ 89][6723]       ./ps/L2/dmac.cpp:446                    DMAC receive config LCID:%d,Config RBID:%d,Config RbType(0:SRB,1:SRBbis,2:DRB):%d:0,0,0
+137915: 2026-11-11 15:20:55.025    [    DMAC]TSKC_DMAC  INF   [ 90][6723]       ./ps/L2/dmac.cpp:454                    Default config ,LCID 0  is actived!
+137916: 2026-11-11 15:20:55.025    [    DMAC]TSKC_DMAC  INF   [ 91][6723]       ./ps/L2/dmac.cpp:462                    send DMAC_RRC_DFLT_CFG_CFM
+137917: 2026-11-11 15:20:55.025    [    DMAC]TSKC_DMAC  INF   [ 92][6723]       ./ps/L2/dmac.cpp:906                    Recv msg RRC_DMAC_DFLT_CFG_REQ,DMAC_INIT-->DMAC_DFLT_CFG_SUCC!
+137918: 2026-11-11 15:20:55.025    [     EMM]TSKM_RRC  TRC   [ 93][6723]       ./ps/rrc/rrc_if.c:2169                  UE RRC sent RRC_DMAC_DEFAULT_CONFIG_REQUEST to UE DMAC!
+137919: 2026-11-11 15:20:55.025    [     EMM]TSKM_RRC  STR   [ 94][6723]       ./ps/rrc/rrc_utils.c:71                 Set rrc state(RRC_MST_CONN_SETUP,RRC_SST_W_UMAC_DFLT_CFM)
+137920: 2026-11-11 15:20:55.025    [     EMM]TSKM_MC STR   [ 95][6723]       ./ps/common/ps_common.cpp:166           TSKM_RRC recv DMAC_RRC_DFLT_CFG_CFM in state(RRC_MST_CONN_SETUP,RRC_SST_W_UMAC_DFLT_CFM)
+137921: 2026-11-11 15:20:55.025    [     EMM]TSKO_PLM  INF   [ 96][6723]       platform/core/pl_lk.c:1508              Timer Killed caller %p,timer:%p,:0x48104B58,0x400DD4C4
+137922: 2026-11-11 15:20:55.025    [    UMAC]TSKC_UMAC  INF   [ 97][6723]       ./ps/L2/umac.cpp:8919                   add DataInactivityTimer %d:538116096
+137923: 2026-11-11 15:20:55.025    [    UMAC]TSKC_UMAC  ERR   [ 98][6723]       ./ps/L2/umac.cpp:7850                   Umac received an error Msg = [%d][%k] in status %d:538116096,440689536,748635787
+137924: 2026-11-11 15:20:55.025    [    UMAC]TSKC_UMAC  INF   [100][6724]       ./ps/L2/umac.cpp:4352                   umac_hdl_rrc_lc_config UMAC_LC_SUSPEND !=
+137925: 2026-11-11 15:20:55.025    [    UMAC]TSKC_UMAC  INF   [101][6724]       ./ps/L2/umac.cpp:4362                   umac_hdl_rrc_lc_config SrProhibitTimer = %d:1
+137926: 2026-11-11 15:20:55.025    [    UMAC]TSKC_UMAC  INF   [102][6724]       ./ps/L2/umac.cpp:7890                   RECV msg RRC_UMAC_RLS_REQ,UMAC_INIT_W_DFLT_CFG-->UMAC_INIT!
+137927: 2026-11-11 15:20:55.025    [     EMM]TSKM_RRC  TRC   [103][6724]       ./ps/rrc/rrc_if.c:2118                  UE RRC sent RRC_UMAC_DEFAULT_CONFIG_REQUEST to UE UMAC!
+137928: 2026-11-11 15:20:55.025    [     EMM]TSKM_RRC  STR   [104][6724]       ./ps/rrc/rrc_utils.c:71                 Set rrc state(RRC_MST_CONN_SETUP,RRC_SST_W_DPDCP_CFG_CFM)
+137929: 2026-11-11 15:20:55.025    [     EMM]TSKM_MC STR   [105][6724]       ./ps/common/ps_common.cpp:166           TSKM_RRC recv UMAC_RRC_DFLT_CFG_CFM in state(RRC_MST_CONN_SETUP,RRC_SST_W_DPDCP_CFG_CFM)
+137930: 2026-11-11 15:20:55.025    [     EMM]TSKO_PLM  INF   [106][6724]       platform/core/pl_lk.c:1508              Timer Killed caller %p,timer:%p,:0x48104CCA,0x400DD4C4
+137931: 2026-11-11 15:20:55.025    [    UMAC]TSKC_URLC  INF   [107][6724]       ./ps/L2/urlc.cpp:6612                   send rel ack to rrc
+137932: 2026-11-11 15:20:55.025    [    UMAC]TSKC_URLC  INF   [108][6724]       ./ps/L2/urlc.cpp:284                    Add srb num:%d,Add drb num:%d,rls drb num:%d:1,0,0
+137933: 2026-11-11 15:20:55.025    [    UMAC]TSKC_URLC  INF   [109][6724]       ./ps/L2/urlc.cpp:333                    urlc handle RRC_URLC_CFG_REQ succ!
+137934: 2026-11-11 15:20:55.025    [     EMM]TSKM_RRC  STR   [110][6724]       ./ps/rrc/rrc_utils.c:71                 Set rrc state(RRC_MST_CONN_SETUP,RRC_SST_W_DRLC_CFG_CFM)
+137935: 2026-11-11 15:20:55.025    [     EMM]TSKM_MC STR   [111][6724]       ./ps/common/ps_common.cpp:166           TSKM_RRC recv URLC_RRC_CFG_CFM in state(RRC_MST_CONN_SETUP,RRC_SST_W_DRLC_CFG_CFM)
+137936: 2026-11-11 15:20:55.025    [     EMM]TSKO_PLM  INF   [112][6724]       platform/core/pl_lk.c:1508              Timer Killed caller %p,timer:%p,:0x48104DB6,0x400DD4C4
+137937: 2026-11-11 15:20:55.025    [     EMM]TSKM_RRC  OTA   [113][6724]       ./ps/rrc/asn1/rrc_asn1.c:109            4,2814a7d0001aa00000
+137938: 2026-11-11 15:20:55.025    [    UMAC]TSKC_URLC  INF   [114][6724]       ./ps/L2/urlc.cpp:6612                   send rel ack to rrc
+137939: 2026-11-11 15:20:55.025    [    UMAC]TSKC_URLC  INF   [116][6724]       ./ps/L2/urlc.cpp:1638                   urlc_recv_tm_sdu_from_rrc, MsgLen=%d:440694144
+137940: 2026-11-11 15:20:55.026    [     EMM]TSKM_RRC  INF   [118][6724]       ./ps/rrc/Procedures/rrc_setup.c:296     RrcAirSig: RRC sent rrc connection request message
+137941: 2026-11-11 15:20:55.026    [    UMAC]TSKC_UMAC  INF   [119][6724]       ./ps/L2/umac.cpp:8919                   add DataInactivityTimer %d:1378877440
+137942: 2026-11-11 15:20:55.026    [    UMAC]TSKC_UMAC  ERR   [120][6724]       ./ps/L2/umac.cpp:7910                   Umac received an error Msg [%d][%k] in UMAC_INIT_W_DFLT_CFG:1378877440,440695168
+137943: 2026-11-11 15:20:55.026    [    UMAC]TSKO_PLM  INF   [122][6724]       platform/core/pl_lk.c:1504              Timer reKilled
+137944: 2026-11-11 15:20:55.026    [    UMAC]TSKO_PLM  INF   [123][6724]       platform/core/pl_lk.c:1504              Timer reKilled
+137945: 2026-11-11 15:20:55.026    [    UMAC]TSKC_UMAC  WARN  [124][6724]       ./ps/L2/umac.cpp:6460                   fail to send msg5
+137946: 2026-11-11 15:20:55.026    [    UMAC]TSKM_L1C  INF   [125][6724]       phy/meas/phy_meas.c:2396                RsrpDiff:6,6,0,1,0
+137947: 2026-11-11 15:20:55.026    [    UMAC]TSKM_L1C  INF   [126][6724]       phy/meas/phy_meas.c:2038                DL_PathLoss:173,38,0,-135,0,0
+137948: 2026-11-11 15:20:55.026    [    UMAC]TSKM_RRC  INF   [127][6724]       ./ps/rrc/BCFE/bcfe_utils.c:974          sib1 sQRxLevMin %d, PEMAX1 %d,PEMAX2 %d,PUmax %d:-70,23,23,23
+137949: 2026-11-11 15:20:55.026    [    UMAC]TSKC_UMAC  INF   [128][6724]       ./ps/L2/umac.cpp:6272                   increase 3 db rsrpthreshold
+137950: 2026-11-11 15:20:55.026    [    UMAC]TSKC_UMAC  INF   [129][6724]       ./ps/L2/umac.cpp:6287                   Rsrp Resource %d:0
+137951: 2026-11-11 15:20:55.026    [    UMAC]TSKM_L1C  INF   [130][6725]       phy/cs/phy_cs.c:3475                    currState %d:0
+137952: 2026-11-11 15:20:55.026    [    UMAC]TSKC_UMAC  INF   [131][6725]       ./ps/L2/umac.cpp:5727                   carrier_index is: %d :0
+137953: 2026-11-11 15:20:55.026    [    UMAC]TSKC_UMAC  INF   [132][6725]       ./ps/L2/umac.cpp:5118                   rec stop ind on on_idle_w_ra_rsp, add one prach prieod
+137954: 2026-11-11 15:20:55.026    [    UMAC]TSKC_UMAC  LOG   [133][6725]       ./ps/L2/umac.cpp:5175                   TEST calculate_ra_rnti hfn%d calc_snf%d sfn_tx%d->%d:839,8,705,712
+137955: 2026-11-11 15:20:55.026    [    UMAC]TSKC_UMAC  LOG   [134][6725]       ./ps/L2/umac.cpp:5180                   TEST calculate_ra_rnti hfn%d calc_snf%d sf_tx%d sfn_tx%d->%d:839,8,6,1
+137956: 2026-11-11 15:20:55.026    [    UMAC]TSKC_UMAC  LOG   [135][6725]       ./ps/L2/umac.cpp:5227                   TEST calculate_ra_rnti nprach_CP_len%d sfn_current%d sf_current%d hfn%d calc_snf%d sf_tx%d sfn_tx%d:7121,7107,179,14,6725,440764544,752109195
+137957: 2026-11-11 15:20:55.026    [    UMAC]TSKM_L1C  INF   [137][6725]       phy/meas/phy_meas.c:2396                RsrpDiff:6,6,0,1,0
+137958: 2026-11-11 15:20:55.026    [    UMAC]TSKM_L1C  INF   [138][6725]       phy/meas/phy_meas.c:2038                DL_PathLoss:173,38,0,-135,0,0
+137959: 2026-11-11 15:20:55.026    [    UMAC]TSKC_UMAC  INF   [139][6725]       ./ps/L2/umac.cpp:5989                   cancel prach
+137960: 2026-11-11 15:20:55.026    [    UMAC]TSKC_UMAC  ERR   [140][6725]       ./ps/L2/umac.cpp:6084                   There no time to send preamble,tx_sf %d - cur sf %d < 5:128,1280
+137961: 2026-11-11 15:20:55.026    [    UMAC]TSKC_UMAC  INF   [141][6725]       ./ps/L2/umac.cpp:6112                   T=%d p_ractrl->ra_window=%d:710,7
+137962: 2026-11-11 15:20:55.135    [    UMAC]TSKC_UMAC  INF   [142][6725]       ./ps/L2/umac.cpp:6125                   l1c send preamble tx_sfn=%d,tx_sf=%d,cur_sfn=%d,cur_sf=%d,rsp_timer=%d,npdcch_sfn=%d,npdcch_sf=%d:357,440766336,759056011,440766592,540690216,0,440766848
+137963: 2026-11-11 15:20:55.135    [     EMM]TSKM_RRC  STR   [146][6725]       ./ps/rrc/rrc_utils.c:71                 Set rrc state(RRC_MST_CONN_SETUP,RRC_SST_W_BACK_START_PAGING_CFM)
+137964: 2026-11-11 15:20:55.135    [     L1C]TSKM_L1C  INF   [147][6781]       phy/ul/phy_ul_npusch.c:1665             6666 TA Ue DopF Orbita:73,24583,-23434,162,-23434,-6,0,1
+137965: 2026-11-11 15:20:55.135    [     L1C]TSKM_L1C  INF   [148][6781]       phy/ul/phy_ul_npusch.c:1093             6666 TA total com ue sf ts DopF:27828,3245,24583,14,948,27828,4,0
+137966: 2026-11-11 15:20:55.135    [     L1C]TSKM_L1C  INF   [149][6781]       phy/ul/phy_ul_npusch.c:2461             90msHead TaDopFAdj:4,27828,-6,-23434,261,259,-23861,-23855
+137967: 2026-11-11 15:20:55.135    [     L1C]TSKM_L1C  INF   [150][6794]       phy/meas/phy_meas.c:426                 SnrCal :-4,-4,0,0
+137968: 2026-11-11 15:20:55.135    [     L1C]TSKM_L1C  INF   [151][6794]       phy/meas/phy_meas.c:457                 ----TestMode,newSnr,AgcValue,L1Status:0,-4,0,255
+137969: 2026-11-11 15:20:55.135    [     L1C]TSKM_L1C  WARN  [152][6800]       phy/lpc/phy_lpc.c:3494                  cannot sleep
+137970: 2026-11-11 15:20:55.135    [     L1C]TSKM_L1C  INF   [153][6800]       phy/lpc/phy_lpc.c:3511                  LpcProc1:3,0,1,445749888,470036222,1,0,0
+137971: 2026-11-11 15:20:55.135    [     L1C]TSKM_L1C  INF   [155][6801]       phy/meas/phy_meas.c:813                 finnal RsrpDbm:-135,1,16255,1387,8
+137972: 2026-11-11 15:20:55.135    [     L1C]TSKM_L1C  INF   [156][6801]       phy/ul/phy_ul_npusch.c:1665             6666 TA Ue DopF Orbita:81,24584,-23434,162,-23434,0,0,0
+137973: 2026-11-11 15:20:55.136    [     L1C]TSKM_L1C  INF   [157][6801]       phy/ul/phy_ul_npusch.c:1093             6666 TA total com ue sf ts DopF:27829,3245,24584,14,949,27829,1,0
+137974: 2026-11-11 15:20:55.136    [     L1C]TSKM_L1C  INF   [158][6801]       phy/tracking/phy_afc_atc.c:1638         foInfo cellid:34,-6,-23861,261,0,-4,-4,116
+137975: 2026-11-11 15:20:55.136    [     L1C]TSKM_L1C  INF   [159][6801]       phy/tracking/phy_afc_atc.c:1960         FO:34,-23827,16255,16255,-23827,23041,7,8
+137976: 2026-11-11 15:20:55.136    [     L1C]TSKM_L1C  INF   [160][6801]       phy/tracking/phy_afc_atc.c:1200         time compensate:0,-1,262,0,-1,0
+137977: 2026-11-11 15:20:55.135    ----              ----  [  0][9999][99]   Pre-frameHeader data:0                  "G\x01 p\x17
+137978: 2026-11-11 15:20:55.244    [     L1C]TSKM_L1C  INF   [161][6871]       phy/ul/phy_ul_npusch.c:1665             6666 TA Ue DopF Orbita:163,24588,-23441,162,-23441,-7,0,1
+137979: 2026-11-11 15:20:55.244    [     L1C]TSKM_L1C  INF   [162][6871]       phy/ul/phy_ul_npusch.c:1093             6666 TA total com ue sf ts DopF:27833,3245,24588,14,953,27833,4,0
+137980: 2026-11-11 15:20:55.245    [     L1C]TSKM_L1C  INF   [163][6871]       phy/ul/phy_ul_npusch.c:2461             90msHead TaDopFAdj:4,27833,-7,-23441,264,262,-23834,-23827
+137981: 2026-11-11 15:20:55.245    [     L1C]TSKM_L1C  INF   [164][6885]       phy/meas/phy_meas.c:426                 SnrCal :-3,-4,0,0
+137982: 2026-11-11 15:20:55.245    [     L1C]TSKM_L1C  INF   [165][6885]       phy/meas/phy_meas.c:457                 ----TestMode,newSnr,AgcValue,L1Status:0,-3,0,255
+137983: 2026-11-11 15:20:55.245    [     L1C]TSKM_L1C  INF   [166][6891]       phy/ul/phy_ul_npusch.c:1665             6666 TA Ue DopF Orbita:171,24589,-23441,162,-23441,0,0,0
+137984: 2026-11-11 15:20:55.245    [     L1C]TSKM_L1C  INF   [167][6891]       phy/ul/phy_ul_npusch.c:1093             6666 TA total com ue sf ts DopF:27834,3245,24589,14,954,27834,1,0
+137985: 2026-11-11 15:20:55.245    [     L1C]TSKM_L1C  INF   [168][6891]       phy/tracking/phy_afc_atc.c:1638         foInfo cellid:20,-2,-23834,264,0,3,-3,116
+137986: 2026-11-11 15:20:55.245    [     L1C]TSKM_L1C  INF   [169][6891]       phy/tracking/phy_afc_atc.c:1960         FO:20,-23814,16255,16255,-23814,23068,7,8
+137987: 2026-11-11 15:20:55.355    [     L1C]TSKM_L1C  INF   [170][6891]       phy/tracking/phy_afc_atc.c:1200         time compensate:0,0,264,0,-1,0
+137988: 2026-11-11 15:20:55.355    [     L1C]TSKM_L1C  INF   [171][6961]       phy/ul/phy_ul_npusch.c:1665             6666 TA Ue DopF Orbita:253,24593,-23448,162,-23448,-7,0,1
+137989: 2026-11-11 15:20:55.355    [     L1C]TSKM_L1C  INF   [172][6961]       phy/ul/phy_ul_npusch.c:1093             6666 TA total com ue sf ts DopF:27838,3245,24593,14,958,27838,4,0
+137990: 2026-11-11 15:20:55.355    [     L1C]TSKM_L1C  INF   [173][6961]       phy/ul/phy_ul_npusch.c:2461             90msHead TaDopFAdj:4,27838,-7,-23448,266,264,-23821,-23814
+137991: 2026-11-11 15:20:55.355    [     L1C]TSKM_L1C  INF   [174][6978]       phy/meas/phy_meas.c:426                 SnrCal :-1,-3,1,1
+137992: 2026-11-11 15:20:55.355    [     L1C]TSKM_L1C  INF   [175][6978]       phy/meas/phy_meas.c:457                 ----TestMode,newSnr,AgcValue,L1Status:0,-1,0,255
+137993: 2026-11-11 15:20:55.355    [     L1C]TSKM_L1C  INF   [176][6981]       phy/tracking/phy_agc.c:1656             Agc Conunter1:1,0,0,0,0,-10,-18,16
+137994: 2026-11-11 15:20:55.355    [     L1C]TSKM_L1C  INF   [177][6981]       phy/meas/phy_meas.c:813                 finnal RsrpDbm:-135,1,16255,1387,8
+137995: 2026-11-11 15:20:55.355    [     L1C]TSKM_L1C  INF   [178][6981]       phy/ul/phy_ul_npusch.c:1665             6666 TA Ue DopF Orbita:261,24594,-23449,162,-23449,-1,0,0
+137996: 2026-11-11 15:20:55.355    [     L1C]TSKM_L1C  INF   [179][6981]       phy/ul/phy_ul_npusch.c:1093             6666 TA total com ue sf ts DopF:27839,3245,24594,14,959,27839,1,0
+137997: 2026-11-11 15:20:55.355    [     L1C]TSKM_L1C  INF   [180][6981]       phy/tracking/phy_afc_atc.c:1638         foInfo cellid:42,-2,-23821,266,1,0,0,116
+137998: 2026-11-11 15:20:55.355    [     L1C]TSKM_L1C  INF   [181][6981]       phy/tracking/phy_afc_atc.c:1960         FO:42,-23779,16255,16255,-23779,23119,7,8
+137999: 2026-11-11 15:20:55.355    [     L1C]TSKM_L1C  INF   [182][6981]       phy/tracking/phy_afc_atc.c:1200         time compensate:0,0,266,0,-1,0
+138000: 2026-11-11 15:20:55.355    [     L1C]TSKM_L1C  WARN  [183][7000]       phy/lpc/phy_lpc.c:3494                  cannot sleep
+138001: 2026-11-11 15:20:55.356    [     L1C]TSKM_L1C  INF   [184][7000]       phy/lpc/phy_lpc.c:3511                  LpcProc1:3,0,1,462141824,470232833,343,24598,-23455
+138002: 2026-11-11 15:20:55.356    [     L1C]TSKM_L1C  INF   [186][7051]       phy/ul/phy_ul_npusch.c:1093             6666 TA total com ue sf ts DopF:27843,3245,24598,14,963,27843,4,0
+138003: 2026-11-11 15:20:55.356    [     L1C]TSKM_L1C  INF   [187][7051]       phy/ul/phy_ul_npusch.c:2461             90msHead TaDopFAdj:4,27843,-6,-23455,268,266,-23785,-23779
+138004: 2026-11-11 15:20:55.356    [     L1C]TSKM_L1C  INF   [188][7069]       phy/meas/phy_meas.c:426                 SnrCal :1,-3,1,1
+138005: 2026-11-11 15:20:55.356    [     L1C]TSKM_L1C  INF   [189][7069]       phy/meas/phy_meas.c:457                 ----TestMode,newSnr,AgcValue,L1Status:0,1,0,255
+138006: 2026-11-11 15:20:55.356    [     L1C]TSKM_L1C  INF   [190][7071]       phy/ul/phy_ul_npusch.c:1665             6666 TA Ue DopF Orbita:351,24599,-23456,162,-23456,-1,0,0
+138007: 2026-11-11 15:20:55.356    [     L1C]TSKM_L1C  INF   [191][7071]       phy/ul/phy_ul_npusch.c:1093             6666 TA total com ue sf ts DopF:27844,3245,24599,14,964,27844,1,0
+138008: 2026-11-11 15:20:55.356    [     L1C]TSKM_L1C  INF   [192][7071]       phy/tracking/phy_afc_atc.c:1638         foInfo cellid:-56,-5,-23785,268,1,-4,-5,116
+138009: 2026-11-11 15:20:55.356    [     L1C]TSKM_L1C  INF   [193][7071]       phy/tracking/phy_afc_atc.c:1960         FO:-56,-23835,16255,16255,-23835,23077,7,8
+138010: 2026-11-11 15:20:55.356    [     L1C]TSKM_L1C  INF   [194][7071]       phy/tracking/phy_afc_atc.c:1200         time compensate:0,-1,269,0,-1,0
+138011: 2026-11-11 15:20:55.356    [    UMAC]TSKC_UMAC  INF   [195][7082]       ./ps/L2/umac.cpp:8919                   add DataInactivityTimer %d:966197248
+138012: 2026-11-11 15:20:55.356    [    UMAC]TSKC_UMAC  ERR   [196][7082]       ./ps/L2/umac.cpp:8055                   Umac received an error Msg = [%d][%k] in status %d:966197248,464176512,759907979
+138013: 2026-11-11 15:20:55.356    [    UMAC]TSKC_UMAC  WARN  [198][7082]       ./ps/L2/umac.cpp:6965                   fail to send msg5
+138014: 2026-11-11 15:20:55.356    [    UMAC]TSKO_PLM  INF   [199][7082]       platform/core/pl_lk.c:1508              Timer Killed caller %p,timer:%p,:0x4812FF7A,0x400CDE1C
+138015: 2026-11-11 15:20:55.356    [    UMAC]TSKM_L1C  INF   [200][7082]       phy/msg/phy_msg.c:3803                  stop prach for ul outsync
+138016: 2026-11-11 15:20:55.356    [    UMAC]TSKM_L1C  INF   [201][7082]       phy/msg/phy_msg.c:3803                  stop prach for ul outsync
+138017: 2026-11-11 15:20:55.356    [    UMAC]TSKM_L1C  INF   [202][7082]       phy/msg/phy_msg.c:3803                  stop prach for ul outsync
+138018: 2026-11-11 15:20:55.356    [    UMAC]TSKC_UMAC  INF   [203][7082]       ./ps/L2/umac.cpp:150                    Get RTT value=%d:735
+138019: 2026-11-11 15:20:55.356    [    UMAC]TSKC_UMAC  INF   [204][7082]       ./ps/L2/umac.cpp:7004                   rach stop and SR retigger RA
+138020: 2026-11-11 15:20:55.361    [     L1C]TSKM_L1C  INF   [206][7083]       phy/msg/phy_msg.c:3948                  timediff:839,708
+138021: 2026-11-11 15:20:55.361    [     L1C]TSKM_L1C  INF   [207][7083]       phy/msg/phy_msg.c:4104                  rach calc err
+138022: 2026-11-11 15:20:55.361    [     L1C]TSKM_L1C  ERR   [208][7083]       phy/msg/phy_msg.c:4114                  Error CPLength
+138023: 2026-11-11 15:20:55.361    [     L1C]TSKM_L1C  INF   [209][7083]       phy/ul/phy_ul_npusch.c:1665             6666 TA Ue DopF Orbita:363,24599,-23457,162,-23457,-1,0,0
+138024: 2026-11-11 15:20:55.362    [     L1C]TSKM_L1C  INF   [210][7083]       phy/ul/phy_ul_npusch.c:1093             6666 TA total com ue sf ts DopF:27844,3245,24599,14,964,27844,0,0
+138025: 2026-11-11 15:20:55.362    [     L1C]TSKM_L1C  INF   [211][7083]       phy/ul/phy_ul_npusch.c:2382             UL DopF:-23835,-23835,-23457,23079,-23457,269,308
+138026: 2026-11-11 15:20:55.362    [     L1C]TSKM_L1C  INF   [212][7083]       phy/ul/phy_ul_npusch.c:1665             6666 TA Ue DopF Orbita:401,24601,-23460,162,-23457,-1,-3,0
+138027: 2026-11-11 15:20:55.362    [     L1C]TSKM_L1C  INF   [213][7083]       phy/ul/phy_ul_npusch.c:1093             6666 TA total com ue sf ts DopF:27846,3245,24601,14,966,27844,0,2
+138028: 2026-11-11 15:20:55.362    [     L1C]TSKM_L1C  INF   [214][7083]       phy/ul/phy_ul_nprach.c:986              6666 RACH TaCom sfn,, txPoit, hp, delay, taAdjTs, adjustTs:7107,7106,893,269,53,966,1027
+138029: 2026-11-11 15:20:55.356    ----              ----  [  0][9999][99]   Pre-frameHeader data:0                  ?
+138030: 2026-11-11 15:20:55.356    ----              ----  [  0][9999][99]   Pre-frameHeader data:0                  ?\x02
+138031: 2026-11-11 15:20:55.356    ----              ----  [  0][9999][99]   Pre-frameHeader data:0                  ?\x02
+138032: 2026-11-11 15:20:55.356    ----              ----  [  0][9999][99]   Pre-frameHeader data:0                  ?\x02
+138033: 2026-11-11 15:20:55.361    ----              ----  [  0][9999][99]   raw data:0                              0x001babcd:7e000080cdab1b002f011c07000000060000000000000001000000
+138034: 2026-11-11 15:20:55.361    ----              ----  [  0][9999][99]   Pre-frameHeader data:0                  >\x19
+138035: 2026-11-11 15:20:55.361    ----              ----  [  0][9999][99]   Pre-frameHeader data:0                  \x03
+138036: 2026-11-11 15:20:55.361    ----              ----  [  0][9999][99]   Pre-frameHeader data:0                  ?3?
+138037: 2026-11-11 15:20:55.361    ----              ----  [  0][9999][99]   Pre-frameHeader data:0                  ?\x02
+138038: 2026-11-11 15:20:55.464    [     L1C]TSKM_L1C  INF   [215][7083]       phy/msg/phy_msg.c:4197                  SR rach:839,710,6,0,179
+138039: 2026-11-11 15:20:55.464    [     L1C]TSKM_L1C  ERR   [216][7083]       phy/msg/phy_msg.c:4237                  stop paging
+138040: 2026-11-11 15:20:55.464    [     L1C]TSKM_L1C  INF   [217][7083]       phy/msg/phy_msg.c:4395                  c_rnti stop
+138041: 2026-11-11 15:20:55.464    [     L1C]TSKM_L1C  INF   [218][7084]       phy/common/phy_common.c:1423            FreqSet:196702,249,16255,16255,196702,196702,0
+138042: 2026-11-11 15:20:55.465    [     L1C]TSKM_L1C  INF   [219][7084]       phy/ul/phy_ul_tpc.c:927                 FeTxFreqSet1:16255
+138043: 2026-11-11 15:20:55.465    [     L1C]TSKM_L1C  INF   [220][7084]       phy/ul/phy_ul_nprach.c:359              rach addr:0x400A4200
+138044: 2026-11-11 15:20:55.465    [     L1C]TSKM_L1C  INF   [221][7084]       phy/meas/phy_meas.c:2038                DL_PathLoss:173,38,0,-135,0,0
+138045: 2026-11-11 15:20:55.465    [     L1C]TSKM_L1C  INF   [222][7084]       phy/ul/phy_ul_tpc.c:365                 6666 rfTest testmode power:0,0,0,23,1,-135,23
+138046: 2026-11-11 15:20:55.465    [     L1C]TSKM_L1C  DIS   [223][7084]       phy/ul/phy_ul_tpc.c:366                 ulPower,ulrnti,UL Channel,UL Freq:23,4097,196702,16255
+138047: 2026-11-11 15:20:55.465    [     L1C]TSKM_L1C  INF   [224][7105]       phy/tracking/phy_agc.c:1443             Agc stop
+138048: 2026-11-11 15:20:55.465    [     L1C]0       DIS   [225][7105]       phy/fe/phy_fe_driver.c:347              apc find:0,23,23
+138049: 2026-11-11 15:20:55.465    [     L1C]0       INF   [226][7105]       phy/fe/phy_dfe.c:4415                   APC IQLO: DCI:, DCQ:, IQ1:, IQ2:\n:65525,2,-32,40
+138050: 2026-11-11 15:20:55.465    [     L1C]0       DIS   [227][7105]       phy/fe/phy_rfe.c:4075                   CALC:-5,-423500,21,-11,10
+138051: 2026-11-11 15:20:55.465    [     L1C]0       INF   [228][7105]       phy/fe/phy_rfe.c:4077                   Apc:Freq freq,L_freq,H_freq,L_gain=, H_gain,k, gain:15842500,16266000,16300000,-11,-13,-5,10
+138052: 2026-11-11 15:20:55.465    [     L1C]0       INF   [229][7105]       phy/fe/phy_dfe.c:4526                   Apc Temp::1973,1979,0,-12
+138053: 2026-11-11 15:20:55.465    [     L1C]0       DIS   [230][7105]       phy/fe/phy_fe_driver.c:388              apc ORI:0,240,0,-10,255,23,255,2
+138054: 2026-11-11 15:20:55.465    [     L1C]0       DIS   [231][7105]       phy/fe/phy_dfe.c:4673                   SrcCoeff:143,945
+138055: 2026-11-11 15:20:55.465    [     L1C]0       INF   [232][7105]       phy/fe/phy_dfe.c:4701                   Apc SRC:-10,221
+138056: 2026-11-11 15:20:55.465    [     L1C]TSKM_L1C  INF   [233][7105]       phy/ul/phy_ul_nprach.c:463              Rach dfe config:893,16255,2688,0,0
+138057: 2026-11-11 15:20:55.465    [     L1C]TSKM_L1C  INF   [234][7105]       phy/ul/phy_ul_nprach.c:487              Rach time0:710,1,0,995,1,1,1893
+138058: 2026-11-11 15:20:55.465    [     L1C]TSKM_L1C  INF   [235][7112]       phy/ul/phy_ul_nprach.c:518              Prach tx over
+138059: 2026-11-11 15:20:55.465    [     L1C]TSKM_L1C  INF   [236][7112]       phy/msg/phy_msg.c:3803                  stop prach for ul outsync
+138060: 2026-11-11 15:20:55.465    [     L1C]TSKM_L1C  INF   [237][7112]       phy/ul/phy_ul_nprach.c:601              TxPreambleOk:23079,269,8599204
+138061: 2026-11-11 15:20:55.465    [     L1C]TSKM_L1C  INF   [238][7112]       phy/ul/phy_ul_nprach.c:613              readyToDL:196702,16255,196702,116,2,-5,-56,1
+138062: 2026-11-11 15:20:55.465    [     L1C]TSKM_L1C  INF   [239][7112]       phy/dl/phy_dl_pdcch.c:5482              AddKmac:839,711,2,722,839,783,4
+138063: 2026-11-11 15:20:55.465    [     L1C]TSKM_L1C  INF   [240][7112]       phy/common/phy_common.c:1423            FreqSet:196702,249,16255,16255,196702,196702,0
+138064: 2026-11-11 15:20:55.465    [     L1C]TSKM_L1C  INF   [241][7112]       phy/dl/phy_dl.c:3567                    RxOnSimple:1
+138065: 2026-11-11 15:20:55.465    [     L1C]TSKM_L1C  INF   [242][7112]       phy/ul/phy_ul_npusch.c:8640             RAtoDL:196702,196702,116,2,-5,-56,1,65535
+138066: 2026-11-11 15:20:55.465    [     L1C]TSKM_L1C  INF   [243][7112]       phy/tracking/phy_agc.c:1503             Agc start:1920,6,0,0,3,2,2
+138067: 2026-11-11 15:20:55.465    [     L1C]TSKM_L1C  INF   [244][7141]       phy/ul/phy_ul_npusch.c:1665             6666 TA Ue DopF Orbita:433,24603,-23462,162,-23462,-5,0,1
+138068: 2026-11-11 15:20:55.465    [     L1C]TSKM_L1C  INF   [245][7141]       phy/ul/phy_ul_npusch.c:1093             6666 TA total com ue sf ts DopF:27848,3245,24603,14,968,27848,4,0
+138069: 2026-11-11 15:20:55.465    [     L1C]TSKM_L1C  INF   [246][7141]       phy/ul/phy_ul_npusch.c:2461             90msHead TaDopFAdj:4,27848,-5,-23462,271,269,-23841,-23836
+138070: 2026-11-11 15:20:55.466    [     L1C]TSKM_L1C  INF   [247][7154]       phy/dl/phy_dl.c:3232                    NrsTfo:3,7,-11,142,-4,3248,30,6
+138071: 2026-11-11 15:20:55.466    [     L1C]TSKM_L1C  INF   [248][7155]       phy/dl/phy_dl.c:3232                    NrsTfo:4,7,10,47,-1,4352,18,6
+138072: 2026-11-11 15:20:55.466    [     L1C]TSKM_L1C  INF   [249][7157]       phy/dl/phy_dl.c:3232                    NrsTfo:6,7,-4,-26,-1,5968,26,6
+138073: 2026-11-11 15:20:55.466    [     L1C]TSKM_L1C  INF   [250][7158]       phy/dl/phy_dl.c:3232                    NrsTfo:7,7,10,-70,3,13136,24,6
+138074: 2026-11-11 15:20:55.466    [     L1C]TSKM_L1C  INF   [251][7159]       phy/dl/phy_dl.c:3232                    NrsTfo:8,7,1,68,12,12432,3,6
+138075: 2026-11-11 15:20:55.466    [     L1C]TSKM_L1C  INF   [252][7160]       phy/dl/phy_dl.c:3232                    NrsTfo:9,7,-8,125,-3,4800,34,6
+
+===== L138300-L138315 =====
+138300: 2026-11-11 15:20:56.337    [     L1C]TSKM_L1C  INF   [221][8041]       phy/ul/phy_ul_npusch.c:1093             6666 TA total com ue sf ts DopF:27898,3245,24653,14,1018,27898,4,0
+138301: 2026-11-11 15:20:56.337    [     L1C]TSKM_L1C  INF   [222][8041]       phy/ul/phy_ul_npusch.c:2461             90msHead TaDopFAdj:4,27898,-6,-23534,297,295,-23983,-23977
+138302: 2026-11-11 15:20:56.338    [     L1C]TSKM_L1C  INF   [223][8054]       phy/dl/phy_dl.c:3232                    NrsTfo:3,7,1,-126,0,2048,7,7
+138303: 2026-11-11 15:20:56.338    [     L1C]TSKM_L1C  INF   [224][8054]       phy/dl/phy_dl_pdsch.c:1386              bit:1,39,0,-128,-16,127,31,-8
+138304: 2026-11-11 15:20:56.338    [     L1C]TSKM_L1C  INF   [225][8054]       phy/dl/phy_dl_pdsch.c:1387              bit1:0,0,0,0,1,0,0,0
+138305: 2026-11-11 15:20:56.338    [     L1C]TSKM_L1C  INF   [226][8055]       phy/dl/phy_dl.c:3232                    NrsTfo:4,7,-40,-385,-14,6592,527,7
+138306: 2026-11-11 15:20:56.338    [     L1C]TSKM_L1C  INF   [227][8055]       phy/dl/phy_dl_pdsch.c:1189              pdschredec
+138307: 2026-11-11 15:20:56.338    [     L1C]TSKM_L1C  INF   [228][8055]       phy/dl/phy_dl_pdsch.c:2787              multiState:2,0,0,839,805,4,0,1822
+138308: 2026-11-11 15:20:56.338    [     L1C]TSKM_L1C  ERR   [229][8055]       phy/dl/phy_dl_pdsch.c:2896              Snr: %d msg2 pdsch failed:1
+138309: 2026-11-11 15:20:56.338    [     L1C]TSKM_L1C  ERR   [230][8055]       phy/dl/phy_dl_pdsch.c:2930              npdsch Failed snr:-1,1,1,0
+138310: 2026-11-11 15:20:56.338    [     L1C]TSKM_L1C  INF   [231][8057]       phy/dl/phy_dl.c:3232                    NrsTfo:6,7,-3,85,4,2112,3,6
+138311: 2026-11-11 15:20:56.338    [     L1C]TSKM_L1C  INF   [232][8058]       phy/dl/phy_dl.c:3232                    NrsTfo:7,7,-14,-37,9,6112,3,6
+138312: 2026-11-11 15:20:56.338    [     L1C]TSKM_L1C  INF   [233][8059]       phy/dl/phy_dl.c:3232                    NrsTfo:8,7,-8,115,0,2848,9,6
+138313: 2026-11-11 15:20:56.338    [     L1C]TSKM_L1C  INF   [234][8060]       phy/dl/phy_dl.c:3232                    NrsTfo:9,7,-25,412,-11,1952,78,6
+138314: 2026-11-11 15:20:56.338    [     L1C]TSKM_L1C  INF   [235][8061]       phy/dl/phy_dl.c:3232                    NrsTfo:0,7,0,131,-4,3664,33,6
+138315: 2026-11-11 15:20:56.338    [     L1C]TSKM_L1C  INF   [236][8061]       phy/meas/phy_meas.c:813                 finnal RsrpDbm:-133,3,16255,1300,8
+
+===== L139500-L139585 =====
+139500: 2026-11-11 15:21:01.074    [     L1C]TSKM_L1C  INF   [145][2411]       phy/tracking/phy_afc_atc.c:1960         FO:53,-24195,16255,16255,-24195,23591,7,8
+139501: 2026-11-11 15:21:01.074    [     L1C]TSKM_L1C  INF   [146][2411]       phy/tracking/phy_afc_atc.c:1200         time compensate:0,0,428,0,-1,0
+139502: 2026-11-11 15:21:01.074    [     L1C]TSKM_L1C  INF   [147][2412]       phy/tracking/phy_agc.c:1503             Agc start:1920,6,0,0,3,2,2
+139503: 2026-11-11 15:21:01.074    [     L1C]TSKM_L1C  INF   [148][2433]       phy/dl/phy_dl_pdcch.c:4232              pdcchStart:840,243,2,0,0,0
+139504: 2026-11-11 15:21:01.074    [     L1C]TSKM_L1C  INF   [149][2481]       phy/ul/phy_ul_npusch.c:1665             6666 TA Ue DopF Orbita:6013,24915,-23899,158,-23899,-6,0,1
+139505: 2026-11-11 15:21:01.074    [     L1C]TSKM_L1C  INF   [150][2481]       phy/ul/phy_ul_npusch.c:1093             6666 TA total com ue sf ts DopF:28160,3245,24915,14,1280,28160,4,0
+139506: 2026-11-11 15:21:01.074    [     L1C]TSKM_L1C  INF   [151][2481]       phy/ul/phy_ul_npusch.c:2461             90msHead TaDopFAdj:4,28160,-6,-23899,430,428,-24201,-24195
+139507: 2026-11-11 15:21:01.074    [     EMM]TSKM_MC STR   [152][2485]       ./ps/common/ps_common.cpp:166           TSKM_RRC recv TIMER_EXPIRY_MSG in state(RRC_MST_CONN_SETUP,RRC_SST_W_BACK_START_PAGING_CFM),timer name TID300,dwPara 0
+139508: 2026-11-11 15:21:01.074    [     EMM]TSKM_RRC  WARN  [153][2485]       ./ps/rrc/Procedures/rrc_setup.c:2868    T300 timeout
+139509: 2026-11-11 15:21:01.074    [     EMM]TSKM_RRC  INF   [154][2485]       ./ps/rrc/CSE/cse_utils.c:1897           Restart cell(%d,%d) dwPara %d bar time len %ds:196702,116,1,1
+139510: 2026-11-11 15:21:01.074    [     EMM]TSKM_RRC  INF   [155][2485]       ./ps/rrc/Procedures/rrc_setup.c:2879    back to service cell
+139511: 2026-11-11 15:21:01.074    [     EMM]TSKM_RRC  WARN  [156][2485]       ./ps/rrc/Procedures/rrc_setup.c:991     SETUP:fail before setup signal,start rls dflt cfg
+139512: 2026-11-11 15:21:01.074    [    UMAC]TSKC_URLC  INF   [157][2485]       ./ps/L2/urlc.cpp:6612                   send rel ack to rrc
+139513: 2026-11-11 15:21:01.074    [    UMAC]TSKC_URLC  ERR   [158][2485]       ./ps/L2/urlc.cpp:622                    ERROR SRB TYPE in urlc_cfg_srb_add_mod
+139514: 2026-11-11 15:21:01.074    [    UMAC]TSKC_URLC  INF   [159][2485]       ./ps/L2/urlc.cpp:157                    Urlc SRB[0] release
+139515: 2026-11-11 15:21:01.074    [    UMAC]TSKC_URLC  INF   [160][2485]       ./ps/L2/urlc.cpp:165                    urlc_rb_release:discard TM SDU Num[%d],Total SDU Len[%d]:1,9
+139516: 2026-11-11 15:21:01.074    [    UMAC]TSKC_URLC  ERR   [161][2485]       ./ps/L2/urlc.cpp:1373                   urlc_sdu_list_flush:sdu num mismatch
+139517: 2026-11-11 15:21:01.074    [    UMAC]TSKC_URLC  ERR   [162][2485]       ./ps/L2/urlc.cpp:721                    urlc_recv_rrc_operate_req_msg fail, EC[%d]:162898816
+139518: 2026-11-11 15:21:01.074    [    UMAC]TSKC_UMAC  ERR   [164][2485]       ./ps/L2/umac.cpp:8055                   Umac received an error Msg = [%d][%k] in status %d:1373044736,162899328,748308107
+139519: 2026-11-11 15:21:01.074    [    UMAC]TSKO_PLM  INF   [166][2485]       platform/core/pl_lk.c:1504              Timer reKilled
+139520: 2026-11-11 15:21:01.074    [    UMAC]TSKO_PLM  INF   [167][2485]       platform/core/pl_lk.c:1504              Timer reKilled
+139521: 2026-11-11 15:21:01.074    [    UMAC]TSKO_PLM  INF   [168][2485]       platform/core/pl_lk.c:1504              Timer reKilled
+139522: 2026-11-11 15:21:01.074    [    UMAC]TSKO_PLM  INF   [169][2485]       platform/core/pl_lk.c:1504              Timer reKilled
+139523: 2026-11-11 15:21:01.074    [    UMAC]TSKO_PLM  INF   [170][2485]       platform/core/pl_lk.c:1504              Timer reKilled
+139524: 2026-11-11 15:21:01.075    [    UMAC]TSKO_PLM  INF   [171][2485]       platform/core/pl_lk.c:1504              Timer reKilled
+139525: 2026-11-11 15:21:01.075    [    UMAC]TSKO_PLM  INF   [172][2485]       platform/core/pl_lk.c:1504              Timer reKilled
+139526: 2026-11-11 15:21:01.075    [    UMAC]TSKC_UMAC  INF   [173][2485]       ./ps/L2/umac.cpp:4191                   reset sr counter %u to 0:0
+139527: 2026-11-11 15:21:01.075    [    UMAC]TSKC_UMAC  INF   [174][2485]       ./ps/L2/umac.cpp:6502                   Rrc rach req cause %d,msg5size %d:65535,162901888
+139528: 2026-11-11 15:21:01.075    [    DMAC]TSKC_DMAC  INF   [176][2485]       ./ps/L2/dmac.cpp:1442                   Recv msg %k in state %k:1080557568,-1481965568
+139529: 2026-11-11 15:21:01.075    [    DMAC]TSKC_DMAC  INF   [177][2485]       ./ps/L2/dmac.cpp:933                    Receive Message %k at dmac_handle_msg_on_dflt_cfg_succ_state!:1080557568
+139530: 2026-11-11 15:21:01.075    [    DMAC]TSKC_DMAC  INF   [178][2485]       ./ps/L2/dmac.cpp:216                    dmac_release_proc!
+139531: 2026-11-11 15:21:01.075    [    DMAC]TSKO_PLM  INF   [179][2485]       platform/core/pl_lk.c:1504              Timer reKilled
+139532: 2026-11-11 15:21:01.075    [    DMAC]TSKO_PLM  INF   [180][2485]       platform/core/pl_lk.c:1504              Timer reKilled
+139533: 2026-11-11 15:21:01.075    [    DMAC]TSKC_DMAC  INF   [181][2485]       ./ps/L2/dmac.cpp:966                    Recv msg RRC_DMAC_RLS_REQ,DMAC_DFLT_CFG_SUCC-->DMAC_INIT!
+139534: 2026-11-11 15:21:01.075    [    DMAC]TSKC_DRLC  INF   [182][2485]       ./ps/L2/drlc.cpp:148                    drlc_entry receive msg: %k:1562771456
+139535: 2026-11-11 15:21:01.075    [    DMAC]TSKC_DRLC  INF   [183][2485]       ./ps/L2/drlc.cpp:594                    drlc recv RRC_DRLC_OPERATE_RB_REQ_MSG_S Action[%d] Range[%d]:1,3
+139536: 2026-11-11 15:21:01.075    [    DMAC]TSKC_DRLC  INF   [184][2485]       ./ps/L2/drlc.cpp:876                    Drlc SRB[0] release
+139537: 2026-11-11 15:21:01.075    [    DMAC]TSKC_DRLC  INF   [185][2485]       ./ps/L2/drlc.cpp:633                    drlc_recv_rrc_operate_req_msg Succ
+139538: 2026-11-11 15:21:01.075    [     EMM]TSKM_RRC  WARN  [186][2485]       ./ps/rrc/rrc_if.c:6799                  Rrc send l1c back serv req,cause setup fail
+139539: 2026-11-11 15:21:01.075    [     EMM]TSKM_RRC  STR   [187][2485]       ./ps/rrc/rrc_utils.c:71                 Set rrc state(RRC_MST_CONN_SETUP,RRC_SST_W_BACK_START_IMEAS_CFM)
+139540: 2026-11-11 15:21:01.075    [     EMM]TSKM_MC STR   [188][2485]       ./ps/common/ps_common.cpp:166           TSKM_RRC recv URLC_RRC_OPERATE_RB_CFM in state(RRC_MST_CONN_SETUP,RRC_SST_W_BACK_START_IMEAS_CFM)
+139541: 2026-11-11 15:21:01.075    [     EMM]TSKM_RRC  ERR   [189][2485]       ./ps/rrc/rrc_main.c:2359                Unexpect msg in current state:252
+139542: 2026-11-11 15:21:01.075    [     EMM]TSKM_MC STR   [190][2485]       ./ps/common/ps_common.cpp:166           TSKM_RRC recv UMAC_RRC_CRNTI_IND in state(RRC_MST_CONN_SETUP,RRC_SST_W_BACK_START_IMEAS_CFM)
+139543: 2026-11-11 15:21:01.075    [     L1C]TSKM_L1C  INF   [191][2486]       phy/msg/phy_msg.c:4372                  rx on:162971776,479801083,2,0,162972032
+139544: 2026-11-11 15:21:01.075    [     EMM]TSKM_RRC  ERR   [194][2486]       ./ps/rrc/rrc_main.c:2359                Unexpect msg in current state:285
+139545: 2026-11-11 15:21:01.075    [     EMM]TSKM_MC STR   [195][2486]       ./ps/common/ps_common.cpp:166           TSKM_RRC recv DRLC_RRC_OPERATE_RB_CFM in state(RRC_MST_CONN_SETUP,RRC_SST_W_BACK_START_IMEAS_CFM)
+139546: 2026-11-11 15:21:01.075    [     EMM]TSKM_RRC  ERR   [196][2486]       ./ps/rrc/rrc_main.c:2359                Unexpect msg in current state:294
+139547: 2026-11-11 15:21:01.075    [     EMM]TSKM_MC STR   [197][2486]       ./ps/common/ps_common.cpp:166           TSKM_RRC recv L1C_RRC_BACK_TO_SERV_CELL_CONFIRM in state(RRC_MST_CONN_SETUP,RRC_SST_W_BACK_START_IMEAS_CFM)
+139548: 2026-11-11 15:21:01.075    [     EMM]TSKO_PLM  INF   [198][2486]       platform/core/pl_lk.c:1508              Timer Killed caller %p,timer:%p,:0x48105E6E,0x400DD4C4
+139549: 2026-11-11 15:21:01.075    [     EMM]TSKM_RRC  INF   [199][2486]       ./ps/rrc/Procedures/rrc_setup.c:2286    CONN:recv l1c back serv cfm
+139550: 2026-11-11 15:21:01.075    [     EMM]TSKM_RRC  INF   [200][2486]       ./ps/rrc/RRCE/rrce_utils.c:1218         Scell meas req
+139551: 2026-11-11 15:21:01.075    [     EMM]TSKM_RRC  STR   [201][2486]       ./ps/rrc/rrc_utils.c:71                 Set rrc state(RRC_MST_CONN_SETUP,RRC_SST_W_DMAC_DFLT_CFM)
+139552: 2026-11-11 15:21:01.075    [     L1C]TSKM_L1C  INF   [202][2487]       phy/msg/phy_msg.c:3062                  RFE state:0
+139553: 2026-11-11 15:21:01.075    [     L1C]TSKM_L1C  INF   [203][2487]       phy/msg/phy_msg.c:3100                  T3324:0,0
+139554: 2026-11-11 15:21:01.075    [     L1C]TSKM_L1C  INF   [204][2487]       phy/msg/phy_msg.c:3194                  multstate:0,0,0
+139555: 2026-11-11 15:21:01.075    [     L1C]TSKM_L1C  INF   [205][2487]       phy/msg/phy_msg.c:3206                  No Mult cellMeas:0
+139556: 2026-11-11 15:21:01.076    [     L1C]TSKM_L1C  INF   [206][2487]       phy/msg/phy_msg.c:3295                  msg meas idle:1,0,4,0
+139557: 2026-11-11 15:21:01.076    [     L1C]TSKM_L1C  INF   [207][2487]       phy/lpc/phy_lpc.c:843                   the next PO is out of PTW:8604199,840
+139558: 2026-11-11 15:21:01.076    [     L1C]TSKM_L1C  INF   [208][2487]       phy/msg/phy_msg.c:3313                  TimeDiff:112,0,0,1,128,0,0,-1
+139559: 2026-11-11 15:21:01.076    [     EMM]TSKM_MC STR   [209][2487]       ./ps/common/ps_common.cpp:166           TSKM_RRC recv L1C_RRC_MEAS_IN_IDLE_CONFIRM in state(RRC_MST_CONN_SETUP,RRC_SST_W_DMAC_DFLT_CFM)
+139560: 2026-11-11 15:21:01.076    [     EMM]TSKO_PLM  INF   [210][2487]       platform/core/pl_lk.c:1508              Timer Killed caller %p,timer:%p,:0x48105D76,0x400DD4C4
+139561: 2026-11-11 15:21:01.076    [     EMM]TSKM_RRC  INF   [211][2487]       ./ps/rrc/rrc_if.c:2400                  Rrc send emm rrc_connection_status_upd
+139562: 2026-11-11 15:21:01.076    [     EMM]TSKM_RRC  STR   [212][2487]       ./ps/rrc/rrc_utils.c:71                 Set rrc state(RRC_MST_CAMP_NORMAL,RRC_SST_INIT)
+139563: 2026-11-11 15:21:01.076    [     EMM]TSKM_RRC  TRC   [213][2487]       ./ps/rrc/rrc_if.c:1764                  UE RRC sent ERRC_EMM_SIB_INFO_UPDATE to EMM!
+139564: 2026-11-11 15:21:01.076    [     EMM]TSKM_MC STR   [214][2487]       ./ps/common/ps_common.cpp:166           TSKM_EMM recv RRC_EMM_RRC_CONNECTION_STATUS_UPD in state(EMM_SERVICE_REQUEST_INITIATED,EMM_REGISTERED_NORMAL_SERVICE)
+139565: 2026-11-11 15:21:01.076    [     EMM]TSKM_EMM  INF   [215][2487]       ./ps/NAS/EMM/EmmServiceRequest.cpp:598  Change EMM mode to EMM_IDLE
+139566: 2026-11-11 15:21:01.081    [     EMM]TSKM_EMM  INF   [216][2487]       ./ps/NAS/EMM/EmmStateDependentMessageProcess.cpp:2710  Trans failure of UNKNOWN MESSAGE in EMM_TRACKING_AREA_UPDATING_INITIATED
+139567: 2026-11-11 15:21:01.081    [     EMM]TSKM_EMM  INF   [217][2487]       ./ps/NAS/EMM/EmmStateTransition.cpp:46  EMM main state transit to %d:3
+139568: 2026-11-11 15:21:01.081    [     EMM]TSKM_EMM  INF   [218][2487]       ./ps/NAS/EMM/EmmStateTransition.cpp:60  EMM substate transit to %d:7
+139569: 2026-11-11 15:21:01.081    [     EMM]TSKM_EMM  INF   [219][2487]       ./ps/NAS/EMM/EmmMain.cpp:1096           emm_set_sleep_state evt = %d, locked = %d:1,0
+139570: 2026-11-11 15:21:01.084    [     EMM]TSKM_EMM  INF   [220][2487]       ./ps/NAS/EMM/EmmServiceRequest.cpp:806  Service Request Procedure has been aborted
+139571: 2026-11-11 15:21:01.084    [     EMM]TSKO_PLM  INF   [221][2487]       platform/core/pl_lk.c:1504              Timer reKilled
+139572: 2026-11-11 15:21:01.084    [     EMM]TSKM_MC STR   [222][2487]       ./ps/common/ps_common.cpp:166           TSKM_EMM recv RRC_EMM_SIB_INFO_UPDATE in state(EMM_REGISTERED,EMM_REGISTERED_NORMAL_SERVICE)
+139573: 2026-11-11 15:21:01.085    [     EMM]TSKM_EMM  INF   [223][2487]       ./ps/NAS/EMM/EmmTrackingAreaUpdate.cpp:1497  TAC&&CellId no change
+139574: 2026-11-11 15:21:01.085    [     EMM]TSKM_EMM  INF   [224][2487]       ./ps/NAS/EMM/EmmTrackingAreaUpdate.cpp:1533  Plmn not changed with sibinfo
+139575: 2026-11-11 15:21:01.085    [     EMM]TSKM_EMM  INF   [225][2487]       ./ps/NAS/EMM/EmmTrackingAreaUpdate.cpp:1558  TAC and PLMN not changed
+139576: 2026-11-11 15:21:01.085    [     EMM]TSKM_EMM  INF   [226][2487]       ./ps/NAS/EMM/EmmTrackingAreaUpdate.cpp:1600  cell NOT changed with sibinfo
+139577: 2026-11-11 15:21:01.085    [     EMM]TSKM_EMM  INF   [227][2487]       ./ps/NAS/EMM/EmmPlmnFuncs.cpp:428       FPLMN list is invalid.
+139578: 2026-11-11 15:21:01.085    [     EMM]TSKM_EMM  INF   [228][2487]       ./ps/NAS/EMM/EmmTrackingAreaUpdate.cpp:1715  EPS update status %d, don't need with sib info update:0
+139579: 2026-11-11 15:21:01.085    [    ATMT]TSKM_MC STR   [229][2487]       ./ps/common/ps_common.cpp:166           TSKM_ATMT recv RRC_ATMT_SIB_INFO_UPDATE
+139580: 2026-11-11 15:21:01.085    [    ATMT]TSKM_ATMT  INF   [230][2487]       at/MtMain.cpp:1492                      Network support attach_without_pdn:0
+139581: 2026-11-11 15:21:01.085    [     L1C]TSKM_L1C  INF   [231][2488]       phy/msg/phy_msg.c:3408                  msg paging:0,2,1,39,128,3,1
+139582: 2026-11-11 15:21:01.085    [     EMM]TSKM_MC STR   [232][2488]       ./ps/common/ps_common.cpp:166           TSKM_RRC recv L1C_RRC_RECEIVE_PAGING_START_CONFIRM in state(RRC_MST_CAMP_NORMAL,RRC_SST_INIT)
+139583: 2026-11-11 15:21:01.085    [     L1C]TSKM_L1C  INF   [233][2494]       phy/dl/phy_dl.c:3232                    NrsTfo:3,7,29,-402,-9,1072,28,6
+139584: 2026-11-11 15:21:01.085    [     L1C]TSKM_L1C  INF   [234][2495]       phy/dl/phy_dl.c:3232                    NrsTfo:4,7,3,-191,-5,2528,31,6
+139585: 2026-11-11 15:21:01.085    [     L1C]TSKM_L1C  INF   [235][2497]       phy/dl/phy_dl.c:3232                    NrsTfo:6,7,32,415,-9,2448,67,6
+
+===== L142170-L142250 =====
+142170: 2026-11-11 15:21:11.239    [     L1C]TSKM_L1C  WARN  [209][2400]       phy/lpc/phy_lpc.c:3494                  cannot sleep
+142171: 2026-11-11 15:21:11.240    [     L1C]TSKM_L1C  INF   [210][2400]       phy/lpc/phy_lpc.c:3511                  LpcProc1:0,0,1,158061440,470232833,16183,25499,-24652
+142172: 2026-11-11 15:21:11.240    [     L1C]TSKM_L1C  INF   [212][2411]       phy/ul/phy_ul_npusch.c:1093             6666 TA total com ue sf ts DopF:28744,3245,25499,14,1864,28744,5,0
+142173: 2026-11-11 15:21:11.240    [     L1C]TSKM_L1C  INF   [213][2411]       phy/ul/phy_ul_npusch.c:2461             90msHead TaDopFAdj:5,28744,-6,-24652,701,699,-23880,-23874
+142174: 2026-11-11 15:21:11.240    [     L1C]TSKM_L1C  INF   [214][2424]       phy/dl/phy_dl.c:3232                    NrsTfo:3,7,29,-287,-4,208,2,6
+142175: 2026-11-11 15:21:11.240    [     L1C]TSKM_L1C  INF   [215][2425]       phy/dl/phy_dl.c:3232                    NrsTfo:4,7,-35,196,-7,560,10,6
+142176: 2026-11-11 15:21:11.240    [     L1C]TSKM_L1C  INF   [216][2427]       phy/dl/phy_dl.c:3232                    NrsTfo:6,7,-24,385,-10,176,6,6
+142177: 2026-11-11 15:21:11.240    [     L1C]TSKM_L1C  INF   [217][2428]       phy/dl/phy_dl.c:3232                    NrsTfo:7,7,11,458,-15,32,3,6
+142178: 2026-11-11 15:21:11.240    [     L1C]TSKM_L1C  INF   [218][2429]       phy/dl/phy_dl.c:3232                    NrsTfo:8,7,34,-345,-11,96,4,6
+142179: 2026-11-11 15:21:11.240    [     L1C]TSKM_L1C  ERR   [219][2430]       phy/dl/phy_dl_snr_est.c:894              Snr abnormal, out of service:87008,15319,5
+142180: 2026-11-11 15:21:11.240    [     EMM]TSKM_MC STR   [220][2430]       ./ps/common/ps_common.cpp:166           TSKM_RRC recv L1C_RRC_OUT_OF_SERVICE_INDICATION in state(RRC_MST_CAMP_NORMAL,RRC_SST_INIT)
+142181: 2026-11-11 15:21:11.240    [     EMM]TSKM_RRC  ERR   [221][2430]       ./ps/rrc/RRCE/rrce_fsm_handlers.c:1052  Recv l1c out of service ind,cause %d:5
+142182: 2026-11-11 15:21:11.240    [     EMM]TSKM_RRC  INF   [222][2430]       ./ps/rrc/RRCE/rrce_utils.c:3969         Stop all meas
+142183: 2026-11-11 15:21:11.240    [     EMM]TSKM_RRC  LOG   [223][2430]       ./ps/rrc/rrc_utils.c:2321               rrc_alloc_tar_sibs_mem
+142184: 2026-11-11 15:21:11.240    [     EMM]TSKM_RRC  ERR   [224][2430]       ./ps/rrc/rrc_utils.c:2332               rrc code %k:159310208
+142185: 2026-11-11 15:21:11.240    [     EMM]TSKM_RRC  INF   [226][2430]       ./ps/rrc/CSE/cse_utils.c:683            Start cell select common
+142186: 2026-11-11 15:21:11.240    [     EMM]TSKM_RRC  STR   [227][2430]       ./ps/rrc/rrc_utils.c:71                 Set rrc state(RRC_MST_CELL_SEL,RRC_SST_W_CS_CFM)
+142187: 2026-11-11 15:21:11.240    [     EMM]TSKM_RRC  INF   [228][2430]       ./ps/rrc/Procedures/cell_search.c:216   stBarPlmnCtrlNum %d:0
+142188: 2026-11-11 15:21:11.240    [     EMM]TSKM_RRC  INF   [229][2430]       ./ps/rrc/Procedures/cell_search.c:269   Start cs timer %ds for freq %d,black cellNum %d:10,196702,0
+142189: 2026-11-11 15:21:11.240    [     L1C]TSKM_L1C  INF   [230][2431]       phy/tracking/phy_agc.c:1656             Agc Conunter1:4,0,235,5074,4185,-6,-17,15
+142190: 2026-11-11 15:21:11.240    [     L1C]TSKM_L1C  INF   [231][2431]       phy/tracking/phy_agc.c:1443             Agc stop
+142191: 2026-11-11 15:21:11.240    [     L1C]TSKM_L1C  INF   [232][2431]       phy/dl/phy_dl.c:3232                    NrsTfo:0,7,-42,324,-11,272,13,6
+142192: 2026-11-11 15:21:11.240    [     L1C]TSKM_L1C  INF   [233][2431]       phy/ul/phy_ul_npusch.c:1665             6666 TA Ue DopF Orbita:16191,25499,-24652,150,-24652,0,0,0
+142193: 2026-11-11 15:21:11.240    [     L1C]TSKM_L1C  INF   [234][2431]       phy/ul/phy_ul_npusch.c:1093             6666 TA total com ue sf ts DopF:28744,3245,25499,14,1864,28744,0,0
+142194: 2026-11-11 15:21:11.240    [     L1C]TSKM_L1C  INF   [235][2431]       phy/tracking/phy_afc_atc.c:477          S0:-40,33,37,35,0,7
+142195: 2026-11-11 15:21:11.240    [     L1C]TSKM_L1C  INF   [236][2431]       phy/tracking/phy_afc_atc.c:1638         foInfo cellid:-148,35,-23880,701,-21,-40,33,116
+142196: 2026-11-11 15:21:11.240    [     L1C]TSKM_L1C  INF   [237][2431]       phy/tracking/phy_afc_atc.c:1960         FO:-100,-23930,16255,16255,-23930,25374,7,8
+142197: 2026-11-11 15:21:11.240    [     L1C]TSKM_L1C  INF   [238][2431]       phy/tracking/phy_afc_atc.c:1200         time compensate:0,2,699,0,-1,0
+142198: 2026-11-11 15:21:11.240    [     L1C]TSKM_L1C  INF   [239][2431]       phy/msg/phy_msg.c:3062                  RFE state:0
+142199: 2026-11-11 15:21:11.240    [     L1C]TSKM_L1C  INF   [240][2431]       phy/msg/phy_msg.c:3100                  T3324:0,0
+142200: 2026-11-11 15:21:11.240    [     L1C]TSKM_L1C  INF   [241][2431]       phy/msg/phy_msg.c:3194                  multstate:0,0,0
+142201: 2026-11-11 15:21:11.241    [     L1C]TSKM_L1C  INF   [242][2431]       phy/msg/phy_msg.c:3206                  No Mult cellMeas:0
+142202: 2026-11-11 15:21:11.241    [     L1C]TSKM_L1C  INF   [243][2431]       phy/msg/phy_msg.c:3241                  mult state:0,6,4
+142203: 2026-11-11 15:21:11.241    [     L1C]TSKM_L1C  INF   [244][2431]       phy/msg/phy_msg.c:3262                  stop all meas
+142204: 2026-11-11 15:21:11.241    [     L1C]TSKM_L1C  INF   [245][2431]       phy/msg/phy_msg.c:3295                  msg meas idle:0,0,4,0
+142205: 2026-11-11 15:21:11.241    [     L1C]TSKM_L1C  INF   [246][2431]       phy/ul/phy_ul_npusch.c:1141             6666 TA UE_GNSS pos:0,22606,113840,29800
+142206: 2026-11-11 15:21:11.241    [     L1C]TSKM_L1C  INF   [247][2431]       phy/ul/phy_ul_npusch.c:1403             6666 TA Ue DopF:477854,0,3935835,32194166,0,16191,-24652,24652
+142207: 2026-11-11 15:21:11.241    [     L1C]TSKM_L1C  INF   [248][2432]       phy/ul/phy_ul_npusch.c:1093             6666 TA total com ue sf ts DopF:941075,463221,477854,490,275,941075,912331,0
+142208: 2026-11-11 15:21:11.241    [     L1C]TSKM_L1C  INF   [249][2432]       phy/cs/phy_cs_npss.c:5194               CsFreeMem
+142209: 2026-11-11 15:21:11.241    [     L1C]0       INF   [250][2436]       phy/fe/phy_dfe.c:875                    srs rst over\n
+142210: 2026-11-11 15:21:11.241    [     L1C]TSKM_L1C  INF   [251][2977]       phy/cs/phy_cs_nsss.c:455                timecom5 :297,7,1012,297,7,1013
+142211: 2026-11-11 15:21:11.241    [     L1C]TSKM_L1C  INF   [252][2977]       phy/msg/phy_msg.c:1426                  MSG_CellSearchReq :196702,6
+142212: 2026-11-11 15:21:11.241    [     L1C]TSKM_L1C  INF   [253][2977]       phy/msg/phy_msg.c:1515                  BS status:0
+142213: 2026-11-11 15:21:11.241    [     L1C]TSKM_L1C  INF   [254][2977]       phy/msg/phy_msg.c:1609                  Pss ProcCmpltFlg:196702,16255,1,1,0,0,0
+142214: 2026-11-11 15:21:11.241    [     L1C]TSKM_L1C  INF   [255][2977]       phy/common/phy_common.c:1423            FreqSet:196702,249,16255,16255,196702,196702,0
+142215: 2026-11-11 15:21:11.241    [     L1C]TSKM_L1C  INF   [  0][2977]       phy/tracking/phy_agc.c:1503             Agc start:1920,1,0,1,3,7,0
+142216: 2026-11-11 15:21:11.241    [     L1C]TSKM_L1C  INF   [  1][2977]       phy/msg/phy_msg.c:1638                  adjust flash freq to 1
+142217: 2026-11-11 15:21:11.241    [     L1C]TSKM_L1C  INF   [  2][2977]       phy/msg/phy_msg.c:1811                  msg cs:196702,16255,0,2,196702,1,0
+142218: 2026-11-11 15:21:11.241    [     L1C]TSKM_L1C  INF   [  3][2977]       phy/msg/phy_msg.c:1816                  msg ntn %d lock %d %d %d %d band %d %d %d:1,1,1,196702,0,0,0,0
+142219: 2026-11-11 15:21:11.241    [     L1C]TSKM_L1C  INF   [  4][2978]       phy/cs/phy_cs_npss.c:5194               CsFreeMem
+142220: 2026-11-11 15:21:11.241    [     L1C]TSKM_L1C  INF   [  5][2978]       phy/dl/phy_dl_pdcch.c:163               rrmmode:0,0,195167872,469905150,1920
+142221: 2026-11-11 15:21:11.241    [     L1C]TSKM_L1C  INF   [  7][2978]       phy/meas/phy_meas.c:554                 Init CS MeasCnt0:0
+142222: 2026-11-11 15:21:11.241    [     L1C]TSKM_L1C  INF   [  8][2978]       phy/msg/phy_msg.c:1837                  re initial
+142223: 2026-11-11 15:21:11.241    [     EMM]TSKM_MC STR   [  9][2978]       ./ps/common/ps_common.cpp:166           TSKM_RRC recv L1C_RRC_MEAS_IN_IDLE_CONFIRM in state(RRC_MST_CELL_SEL,RRC_SST_W_CS_CFM)
+142224: 2026-11-11 15:21:11.241    [ console]0       STR   [ 10][2978]       platform/core/console.c:938             AT+MKCELLINFO
+142225: 2026-11-11 15:21:11.241    [    ATMT]TSKM_MC STR   [ 11][2978]       ./ps/common/ps_common.cpp:166           TSKM_ATMT recv ATP_COMMAND_STRING
+142226: 2026-11-11 15:21:11.241    [    ATMT]TSKM_ATMT  STR   [ 12][2978]       at/MtMain.cpp:2449                      CMD IN:%s,AT+MKCELLINFO
+142227: 2026-11-11 15:21:11.241    [     EMM]TSKM_MC STR   [ 13][2978]       ./ps/common/ps_common.cpp:166           TSKM_RRC recv ATMT_ERRC_CELLINFO_REQUEST in state(RRC_MST_CELL_SEL,RRC_SST_W_CS_CFM)
+142228: 2026-11-11 15:21:11.241    [      MC]TSKM_MC INF   [ 14][2978]       ./ps/MasterCtrl/mc.c:1388               MC receive msg, msg id %d, msg name %k, state %d:170,1499922432,1
+142229: 2026-11-11 15:21:11.241    [      MC]TSKM_MC INF   [ 15][2978]       ./ps/MasterCtrl/mc.c:177                Start wait time %dms:10000
+142230: 2026-11-11 15:21:11.241    [      MC]TSKO_PLM  INF   [ 16][2978]       platform/core/pl_lk.c:1504              Timer reKilled
+142231: 2026-11-11 15:21:11.241    [    ATMT]TSKM_ATMT  STR   [ 17][2978]       at/MtMain.cpp:2484                      <----ATMT start Input AT Command TIMER:  %s---->,AT+MKCELLINFO
+142232: 2026-11-11 15:21:11.241    [    ATMT]TSKM_MC STR   [ 18][2978]       ./ps/common/ps_common.cpp:166           TSKM_ATMT recv ERRC_ATMT_CELLINFO_CONFIRM
+142233: 2026-11-11 15:21:11.239    ----              ----  [  0][9999][99]   Pre-frameHeader data:0                  \x05
+142234: 2026-11-11 15:21:11.240    ----              ----  [  0][9999][99]   Pre-frameHeader data:0                  ?
+142235: 2026-11-11 15:21:11.240    ----              ----  [  0][9999][99]   Pre-frameHeader data:0                  \x1cG* x
+142236: 2026-11-11 15:21:11.241    ----              ----  [  0][9999][99]   Pre-frameHeader data:0                  \x01
+142237: 2026-11-11 15:21:11.348    [    ATMT]TSKM_ATMT  INF   [ 19][2978]       at/MtMain.cpp:4122                      AT response space handle index %d, prefixIsPresent %d, isUrc %d:11,1,0
+142238: 2026-11-11 15:21:11.348    [      MC]TSKM_EMM  INF   [ 20][2979]       ./ps/NAS/EMM/EmmMain.cpp:1096           emm_set_sleep_state evt = %d, locked = %d:19,1
+142239: 2026-11-11 15:21:11.348    [    ATMT]TSKM_EMM  INF   [ 21][2987]       ./ps/NAS/EMM/EmmMain.cpp:1096           emm_set_sleep_state evt = %d, locked = %d:0,0
+142240: 2026-11-11 15:21:11.348    [    ATMT]TSKO_PLM  INF   [ 22][2988]       platform/core/pl_lk.c:1508              Timer Killed caller %p,timer:%p,:0x481C259A,0x400CB7C0
+142241: 2026-11-11 15:21:11.348    [    ATMT]TSKM_ATMT  STR   [ 23][2988]       at/MtMain.cpp:4435                      CMD OUT: ,+MKCELLINFO:
+142242: RAT:NB-NTN
+142243: PCI:116
+142244: FREQ:196702
+142245: RSRP:-1725
+142246: RSRQ:16361
+142247: RSSI:31
+142248: SNR:0
+142249: 2026-11-11 15:21:11.348    [    ATMT]TSKM_EMM  INF   [ 24][2988]       ./ps/NAS/EMM/EmmMain.cpp:1096           emm_set_sleep_state evt = %d, locked = %d:2,0
+142250: 2026-11-11 15:21:11.348    [     L1C]TSKM_L1C  WARN  [ 25][3000]       phy/lpc/phy_lpc.c:3494                  cannot sleep

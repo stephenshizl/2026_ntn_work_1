@@ -1,0 +1,2153 @@
+
+
+===== PDF PAGE 1 =====
+MS150 AT 指令集
+北京智联安科技股份有限公司 http://www.mlink-tech.cn
+MS150 AT 指令集
+MS150
+Version： V2.5
+Date： 2026-06-01
+
+===== PDF PAGE 2 =====
+MS150 AT 指令集
+北京智联安科技股份有限公司 http://www.mlink-tech.cn
+版本历史
+版本 变更日期 描述 修改人
+V1.0 2024.02.09 初始版本 赵康康
+V1.1 2024.03.24 添加 AT+LOCATION 赵康康
+V1.2 2024.09.04 AT 指令命名变更 赵康康
+V1.3 2024.10.21 删除 3GPP 短信相关命令 赵康康
+V1.4 2025.01.17 添加 AT+COPN 赵康康
+V1.5
+2025.01.20
+修改以下命令响应：
+AT+CPSMS
+AT+CEDRXS
+AT+NPING
+AT+NBAND
+AT+MKBAUDRATE
+AT+MKEDRXPTWS
+AT+MKULRATE
+AT+MKRATESHOW
+赵康康
+V1.6
+2025.01.22
+修改 NPING 为 MKPING
+添加 AT+MKDATTYPE 备注信息
+修改 AT+MKUDPSEND
+赵康康
+V1.7
+2025.02.17
+修改 AT+CPIN
+修改 AT+CEDRXRDP
+修改 AT+MKCELLINFO 返回格式
+添加附近小区信息查询 AT+NUESTATUS
+赵康康
+V1.8
+2025.03.04
+删除 AT+NUESTATUS
+添加 AT+MKCLIF
+修改 NBAND 为 MKBAND
+修改 NPSMR 为 MKPSMR
+修改 NPING 为 MKPING
+删除 AT+MKULRATE
+赵康康
+V1.9 2025.03.19 添加运营商命令 赵康康
+V1.0 2025.05.22 发布 V1.0 赵康康
+V2.1 2025.09.03 整理文档格式 赵康康
+V2.2 2025.09.11
+AT+MKEARFCN 中 act 改为 mode
+cid 范围改为 0-3
+EDRX 值不支持 0000 和 0001
+备注锁小区与锁频点单独使用
+修改 NTN 错误码
+赵康康
+V2.3 2025.09.12 合入运营商相关命令 赵康康
+V2.4 2026.01.22 删除运营商相关命令 赵康康
+
+===== PDF PAGE 3 =====
+MS150 AT 指令集
+北京智联安科技股份有限公司 http://www.mlink-tech.cn
+V2.5 2026.06.01 整理文档格式 赵康康
+
+===== PDF PAGE 4 =====
+MS150 AT 指令集
+北京智联安科技股份有限公司 http://www.mlink-tech.cn
+目录
+版本历史 ........................................................................................................................................................................ 1
+目录 ................................................................................................................................................................................ 3
+1. 介绍 ........................................................................................................................................................................... 5
+1.1. 文档范围 ........................................................................................................................................................ 5
+1.2. AT 命令语法 .................................................................................................................................................... 5
+1.3. 字符集支持 .................................................................................................................................................... 5
+1.4. Unsolicited Result Code ...................................................................................................................................5
+2. 定义和缩写 ............................................................................................................................................................... 6
+2.1. 定义 ................................................................................................................................................................ 6
+2.2. 缩写词 ............................................................................................................................................................ 6
+3. 3GPP 命令（27.007） ............................................................................................................................................... 8
+3.1. ATI 制造商信息查询 ...................................................................................................................................... 8
+3.2. ATE 指令回显模式设置 ................................................................................................................................. 8
+3.3. AT+CGMI 查询制造商名称 .............................................................................................................................9
+3.4. AT+CGMM 查询型号识别 ............................................................................................................................. 9
+3.5. AT+CGMR 查询固件版本信息 .....................................................................................................................10
+3.6. AT+CGSN 查询 IMEI 号 ................................................................................................................................ 10
+3.7. AT+CEREG EPS 网络注册状态 ...................................................................................................................... 11
+3.8. AT+CSCON信令连接状态 ..............................................................................................................................13
+3.9. AT+CSQ 查询信号质量 ................................................................................................................................ 14
+3.10. AT+CGPADDR 显示 PDP 地址 .................................................................................................................... 15
+3.11. AT+CGACT PDP 上下文激活和去激活 ....................................................................................................... 16
+3.12. AT+CGDCONT 定义 PDP 上下文 ................................................................................................................16
+3.13. AT+CGCONTRDP 查询已经激活的 PDP 信息 ........................................................................................... 18
+3.14. AT+COPS PLMN 选择 ...................................................................................................................................18
+3.15. AT+CGATT PS 附着和去附着 ...................................................................................................................... 20
+3.16. AT+CIMI 查询 IMSI 号 ................................................................................................................................ 20
+3.17. AT+CFUN 设置 UE 功能 ............................................................................................................................. 21
+3.18. AT+CMEE 上报 UE 错误 .............................................................................................................................21
+3.19. AT+CCLK 查询实时时间 .............................................................................................................................22
+3.20. AT+CPSMS PSM 设置 .................................................................................................................................. 23
+3.21. AT+CEDRXS eDRX 设置 ................................................................................................................................25
+3.22. AT+CEDRXRDP读取 eDRX 的动态参数 ...................................................................................................... 26
+3.23. AT+CSIM 通用 SIM 访问 ............................................................................................................................ 28
+3.24. AT+CRSM 受限 SIM 卡访问 ..................................................................................................................... 28
+3.25. AT+CSODCP 控制面发送原始数据 ........................................................................................................... 29
+3.26. AT+CRTDCP 下行控制面数据 URC 上报开关 ...........................................................................................30
+3.27. AT+CPIN 输入 PIN 码 ................................................................................................................................. 31
+3.28. AT+COPN 查询运营商列表 ....................................................................................................................... 31
+4. 网络通信命令 ......................................................................................................................................................... 33
+
+===== PDF PAGE 5 =====
+MS150 AT 指令集
+北京智联安科技股份有限公司 http://www.mlink-tech.cn
+4.1. AT+MKOPEN 打开 Socket ..............................................................................................................................33
+4.2. AT+MKUDPSEND 发送 UDP 数据包 ............................................................................................................. 34
+4.3. AT+MKRECEIVE 接收 Socket 数据包 ............................................................................................................ 34
+4.4. AT+MKTCPSEND 发送 TCP 数据包 ............................................................................................................... 35
+4.5. AT+MKCLOSE 关闭 Socket .............................................................................................................................36
+4.6. AT+MKDATTYPE TCP/UDP 数据格式设置 .................................................................................................... 36
+5.1. AT+ICCID 读取 ICCID .................................................................................................................................... 39
+4.7. AT+MKPING PING 一个远程服务器 ............................................................................................................. 37
+5. 一般命令 ................................................................................................................................................................. 39
+5.2. AT+MKBAND 设置支持的频段 ....................................................................................................................39
+5.3. AT+MKBAUDRATE 修改 AT 输出口的波特率 ..............................................................................................40
+5.4. AT+MKEDRXPTWS 设置 PTW 和 eDRX 参数 ...............................................................................................41
+5.5. AT+MKSEND 发送 Non-IP 数据 .................................................................................................................... 43
+5.6. AT+MKCELLINFO 查询主小区注册信息 .......................................................................................................43
+5.7. AT+MKNCCCONF 设置 NAS CIoT 能力 ........................................................................................................ 44
+5.8. AT+MKEARFCN 锁定频点 ............................................................................................................................ 45
+5.9. AT+MKCELLLOCK 锁定小区 ID ..................................................................................................................... 46
+5.10. AT+MKPSMR 省电模式状态上报 ..............................................................................................................47
+5.11. AT+MKCSEARFCN 清除历史频点 .............................................................................................................. 47
+5.12. AT+MKRB 重启 UE ......................................................................................................................................47
+5.13. AT+ MKDNS 配置 DNS 服务器地址 ..........................................................................................................48
+5.14. AT+MKNTP NTP 服务器同步时间 .............................................................................................................. 48
+5.15. AT+MKRATESHOW 数据传输速率显示 .....................................................................................................49
+5.16. AT+LOCATION 设置终端位置信息 ............................................................................................................ 50
+5.17. AT+MKCLIF 查询主小区注册信息 ..............................................................................................................51
+5.18. AT+PRECHANNEL 预置频点 .......................................................................................................................51
+6. 错误码 ..................................................................................................................................................................... 53
+
+===== PDF PAGE 6 =====
+MS150 AT 指令集
+北京智联安科技股份有限公司 http://www.mlink-tech.cn
+1. 介绍
+1.1. 文档范围
+本文档展示了用于 MS150 芯片的 AT 命令集。
+1.2. AT 命令语法
+必须在每个命令行的开头设置”AT”或”at”前缀。 终止命令行输入<CR>。 命令后
+通常会包含以下响应：”<CR> <LF> <response> <CR> <LF>”。 在整个文档中，仅给
+出了答复，故意省略”<CR> <LF>”。
+由 MS150 实现的 AT 命令集是参考 3GPP TS 27.007、3GPP TS 27.005，以及 MLink
+开发的 AT 命令。
+所有这些 AT 命令都可以在语法上分为两类：“基本”和“扩展”。如下所示：
+ 基本语法
+这些 AT 命令的格式为”AT <x> <n>”或”AT＆<x> <n>”，其中”<x>”是命令，”<n>”是
+该命令的变量。例如”ATE <n>”，它告诉 DCE 是否应根据”<n>”的值将收到的字符
+回显到 DTE。 “<n>”是可选的，如果缺少默认值，将使用默认值。
+ 扩展语法
+这些命令可以在多种模式下操作，如下表：
+Set Command AT+<x>[=<…>] 此命令设置用户可定义的参数值。
+Read command AT+<x>? 该命令返回一个或多个参数的当前设置值。
+Test command AT+<x>=? 该命令返回相应的“Set Command”或内部设
+置的参数，以及参数值范围的列表。
+1.3. 字符集支持
+MS150 芯片的 AT 命令界面默认为 GSM 字符集。
+字符集影响 SMS 的发送和接收和 SMS 小区广播消息，以及电话簿条目文本字段
+的输入和显示。
+1.4. Unsolicited Result Code
+作为未经请求的结果代码和上报消息，URC 不是已执行的 AT 命令相关响应的一
+部分。 URC 由 MS150 发出，而没有向 TE 发出请求，并且在发生特定事件时自
+动发出。 导致 URC 的典型事件是：高/低压警报，高/低温警报等。
+
+===== PDF PAGE 7 =====
+MS150 AT 指令集
+北京智联安科技股份有限公司 http://www.mlink-tech.cn
+2. 定义和缩写
+2.1. 定义
+在本文档中，适用下列语法定义：
+<CR> 回车字符。
+<LF> 换行字符。
+<…> 用尖括号括起来的名称是一个语法元素。命令行中不会出现方括号。
+[…] 命令的可选子参数或 TA 信息响应的可选部分被括在方括号中。命令行中
+不 会出现方括号。当在参数类型命令中没有给出子参数时，新值等于它
+的前一 个值。在操作类型命令中，应该根据子参数的推荐默认设置执行操
+作。
+2.2. 缩写词
+AT Attention; this two-character abbreviation is always used to start a
+command line to be sent from TE to TA
+APN Access Point Name
+CIoT Cellular Internet of Things
+DRX Discontinuous Reception
+EARCFN E-UTRA Absolute Radio Frequency Channel Number
+eDRX Extended idle-mode DRX
+EPS Evolved Packet System
+E-UTRAN Evolved UMTS Terrestrial Radio Access Network
+ICCID Integrate Circuit Card Identity
+IMEI International Mobile station Equipment Identity
+IMSI International Mobile Subscriber Identity
+IP Internet Protocol
+ME Mobile Equipment
+MT Mobile Termination
+NB-IoT NarrowBand Internet of Things
+PCI physical-layer Cell identity
+PLMN Public Land Mobile Network
+PSM Power Saving Mode
+RAT Radio Access Technology
+RSRP Reference Signal Receiving Power
+RSRQ Reference Signal Receiving Quality
+RSSI Received Signal Strength Indicator
+SIM Subscriber Identity Module
+SNR Signal Noise Ratio
+
+===== PDF PAGE 8 =====
+MS150 AT 指令集
+北京智联安科技股份有限公司 http://www.mlink-tech.cn
+TA Terminal Adaptor
+TAC Tracking Area Code
+TE Terminal Equipment
+UE User Equipment
+UICC Universal Integrated Circuit Card
+URC Unsolicited Result Code
+USIM Universal Subscriber Identity Module
+
+===== PDF PAGE 9 =====
+MS150 AT 指令集
+北京智联安科技股份有限公司 http://www.mlink-tech.cn
+3. 3GPP 命令（27.007）
+3.1. ATI 制造商信息查询
+Command Type Response
+Set Command
+ATI
+Manufacturer:<manufacturer>
+Model:<model>
+Version:<revision>
+IMEI:<imei>
+OK
+参数：
+参数 取值 说明
+<manufacturer> 制造商名称
+<model> 型号
+<revision> 固件版本信息
+<imei> 国际移动设备识别码
+示例：
+ATI
+Manufacturer:Mlink-tech Corporation
+Model:MS150
+Version:V00_R005-CA005
+IMEI:866818030002271
+OK
+3.2. ATE 指令回显模式设置
+Command Type Response
+Set Command
+ATE<value>
+OK
+If there is any error, response:
+ERROR
+参数：
+参数 取值 说明
+<value> 0 回显方式关闭
+1 回显方式打开
+
+===== PDF PAGE 10 =====
+MS150 AT 指令集
+北京智联安科技股份有限公司 http://www.mlink-tech.cn
+示例：
+ATE0
+OK
+3.3. AT+CGMI 查询制造商名称
+Command Type Response
+Set Command
+AT+CGMI
+<manufacturer>
+OK
+Test Command
+AT+CGMI=?
+OK
+参数：
+参数 取值 说明
+<manufacturer> 制造商名称
+示例：
+AT+CGMI
+Mlink-tech Corporation
+OK
+3.4. AT+CGMM 查询型号识别
+Command Type Response
+Set Command
+AT+CGMM
+<model>
+OK
+Test Command
+AT+CGMM=?
+OK
+参数：
+参数 取值 说明
+<model> 型号
+示例：
+AT+CGMM
+MS150
+OK
+
+===== PDF PAGE 11 =====
+MS150 AT 指令集
+北京智联安科技股份有限公司 http://www.mlink-tech.cn
+3.5. AT+CGMR 查询固件版本信息
+Command Type Response
+Set Command
+AT+CGMR
+firmware:<fw>
+hardware:<hw>
+rfe:<rfe>
+OK
+Test Command
+AT+CGMR=?
+OK
+参数：
+参数 取值 说明
+<fw> 软件版本号
+<hw> 硬件版本号
+<rfe> RF 版本信息
+示例：
+AT+CGMR
+firmware:V00-R005-CA005
+hardware:1.0
+rfe:1.0
+OK
+3.6. AT+CGSN 查询 IMEI 号
+Command Type Response
+Set Command
+AT+CGSN[=<snt>]
+When<snt>=0 or does not exist：
+<sn>
+OK
+when <snt>=1:
++CGSN:<imei>
+OK
+when <snt>=2:
++CGSN:<imeisv>
+OK
+when <snt>=3:
++CGSN:<svn>
+
+===== PDF PAGE 12 =====
+MS150 AT 指令集
+北京智联安科技股份有限公司 http://www.mlink-tech.cn
+OK
+If there is any error, response:
++CME ERROR：<err>
+Test Command
+AT+CGSN=?
++CGSN: (list of supported <snt>s)
+参数：
+参数 取值 说明
+<snt> 0-3 整型，请求的查询类型
+0：返回<sn>
+1：返回 IMEI
+2：返回 IMEISV
+3：返回 SVN
+<sn> 产品序列号，用于标识产品身份，长度最长 60 个字符
+<imei> 国际移动设备识别码，长度为 15 个字符；
+<imeisv> IMEI+软件版本号，长度为 16 个字符
+<svn> IMEI 的软件版本号，长度为 2 个字符
+示例：
+AT+CGSN=1
++CGSN:866818030004103
+OK
+3.7. AT+CEREG EPS 网络注册状态
+Command Type Response
+Set Command
+AT+CEREG=[n]
+OK
+If there is any error, response:
+ERROR
+Read Command
+AT+CEREG?
+When <n>=0,1,2:
++CEREG:<n>,<stat>[,[<tac>],[<ci>],[<AcT>]]
+OK
+when <n>=4:
++CEREG:<n>,<stat>[,[<tac>],[<ci>],[<AcT>][, ,[,[<Active-
+Time>],[<PeriodicTAU>]]]]
+OK
+Test Command +CEREG:(list of supported <n>s)
+
+===== PDF PAGE 13 =====
+MS150 AT 指令集
+北京智联安科技股份有限公司 http://www.mlink-tech.cn
+AT+CEREG=?
+OK
+参数：
+参数 取值 说明
+<n> 0 关闭网络注册 URC 上报
+1 打开网络注册 URC 上报：+CEREG:<stat>
+2 打开网络注册和位置信息 URC 上报：
++CEREG:<stat>[,<tac>,<ci>[,<AcT>]]
+3 打开网络注册、位置信息和 EMM 原因值信息未经请求的
+结果代码：
++CEREG:<stat>[,[<tac>],[<ci>],[<AcT>]
+[,<cause_type>,<reject_cause>]]
+4 对于已应用 PSM 的 UE，并且网络将 T3324 分配给 UE，
+打开网络注册和位置信息 URC 上报：
++CEREG:<n>,<stat>[,[<tac>],[<ci>],[<AcT>][, ,[,[<Activ
+e-Time>],[<PeriodicTAU>]]]]
+5 对于想要应用 PSM 的 UE，启用网络注册、位置信息和
+EMM 原因值信息未经请求的结果代码：
++CEREG: <stat>[,[<tac>],[<ci>],[<AcT>]
+[,[<cause_type>],[<reject_cause>][,[<Active-
+Time>],[<Periodic-TAU>]]]]
+<stat> 0 未注册，MT 不搜索可注册的运营商网络
+1 已注册，本地网络（非漫游）
+2 未注册，MT 尝试附着或搜索可注册的运营商网络
+3 注册被拒
+4 未知（例如：无 E-UTRAN 覆盖）
+5 已注册，漫游
+<tac> - 字符串类型；十六进制格式的 2 个字节，跟踪区编码
+<ci> - 字符串类型；十六进制格式的 4 个字节，小区识别
+<Act> 14 整数类型；satellite E-UTRAN (NB-S1 mode)
+<cause_type> 0 表 示 <reject_cause> 为 EMM 原 因 值 ， 请 参 阅 3GPP TS
+24.301[83]附录 A。
+1 表示<reject_cause>为制造商特定原因。
+<reject_cause> 包含注册失败的原因。该值的类型由<cause_type>定义。
+<Active-Time> 字符串类型；8bit 格式的 1 个字节。E-UTRAN 系统中分
+配给 UE 的 Active Time value(T3324)。编码格式和取值范
+围 请 参 考 3GPP TS 24.008 [8] Table 10.5.163/3GPP TS
+24.008 GPRS Timer 2。
+Bits 5 to 1 represent the binary coded timer value.
+Bits 6 to 8 defines the timer value unit for the GPRS timer as
+follows:
+Bits
+
+===== PDF PAGE 14 =====
+MS150 AT 指令集
+北京智联安科技股份有限公司 http://www.mlink-tech.cn
+8 7 6 Unit
+0 0 0 value is incremented in multiples of 2 seconds
+0 0 1 value is incremented in multiples of 1 minute
+0 1 0 value is incremented in multiples of decihours
+1 1 1 value indicates that the timer is deactivated.
+Other values shall be interpreted as multiples of 1 minute
+in
+this version of the protocol.
+<PeriodicTAU> 字符串类型；8bit 格式的 1 个字节。E-UTRAN 系统中分
+配给 UE 的 exteanded periodic TAU value(T3412)。编码格
+式 和 取 值 范 围 参 考 3GPP TS 24.008 [8] Table
+10.5.163a/3GPP TS 24.008 GPRS Timer 3。
+Bits 5 to 1 represent the binary coded timer value.
+Bits 6 to 8 defines the timer value unit for the GPRS timer as
+follows:
+Bits
+8 7 6 Unit
+0 0 0 value is incremented in multiples of 10 minutes
+0 0 1 value is incremented in multiples of 1 hour
+0 1 0 value is incremented in multiples of 10 hours
+0 1 1 value is incremented in multiples of 2 seconds
+1 0 0 value is incremented in multiples of 30 seconds
+1 0 1 value is incremented in multiples of 1 minute
+1 1 1 value indicates that the timer is deactivated.
+Other values shall be interpreted as multiples of 1 hour in
+this
+version of the protocol.
+示例：
+AT+CEREG=1
+OK
+AT+CEREG?
++CEREG:1,1
+OK
+3.8. AT+CSCON 信令连接状态
+Command Type Response
+Set Command
+AT+CSCON=<n>
+OK
+If there is any error, response:
+
+===== PDF PAGE 15 =====
+MS150 AT 指令集
+北京智联安科技股份有限公司 http://www.mlink-tech.cn
+ERROR
+Read Command
+AT+CSCON?
++CSCON:<n>,<mode>
+OK
+Test Command
+AT+CSCON =?
++CSCON:(list of supported <n>s)
+OK
+参数：
+参数 取值 说明
+<n> 0 关闭 URC 上报
+1 打开 URC 上报；
++CSCON:<n>,<mode>
+<mode> 0 idle 空闲态
+1 connected 连接态
+示例：
+AT+CSCON=1 //使能信令连接状态的 URC 上报
+OK
++CSCON:1,1
+AT+CSCON? //查询当前信令连接状态
++CSCON:1,1
+OK
+3.9. AT+CSQ 查询信号质量
+Command Type Response
+Set Command
+AT+CSQ
++CSQ:<rssi>,<ber>
+OK
+Read Command
+AT+CSQ?
+ERROR
+Test Command
+AT+CSQ=?
++CSQ:(list of supported <rssi>s),(list of supported <ber>s)
+OK
+参数：
+参数 取值 说明
+<rssi> 0 整数类型；接收信号强度指示；小于等于-113dBm
+1 -111dBm
+
+===== PDF PAGE 16 =====
+MS150 AT 指令集
+北京智联安科技股份有限公司 http://www.mlink-tech.cn
+2…30 -109…-53dBm
+31 大于等于-51dBm
+99 未知，或无法检测
+<ber> 0…7 整数类型；参考 3GPP TS 45.008 章节 8.2.4 中表格中的
+RXQUAL 值
+99 未知，或无法检测
+示例：
+AT+CSQ
++CSQ:20,99
+OK
+1. 当前不支持 <ber>，该值始终为 99。
+3.10. AT+CGPADDR 显示 PDP 地址
+Command Type Response
+Set Command
+AT+CGPADDR=[<cid>]
++CGPADDR:<cid>,<PDP_addr>
+[+CGPADDR:<cid>,<PDP_addr>]
+OK
+If there is any error, response:
+ERROR
+Test Command
+AT+CGPADDR=?
++CGPADDR:(list of defined <cid>s)
+OK
+参数：
+参数 取值 说明
+<cid> 0~3 整数类型；指定特定的 PDP 上下文
+<PDP_addr> 字符串类型；指示 MT 的 PDP 地址。该地址可以是静态
+的也可以是动态的。对于静态地址,它将是定义上下文时
+AT + CGDCONT 命令设置的地址。对于动态地址，它将
+是在上一个 PDP 上下文激活期间使用<cid>引用的上下
+文定义分配的地址。如果没有可用的<PDP_address>，将
+被忽略。
+示例：
+AT+CGPADDR=0
+备注
+
+===== PDF PAGE 17 =====
+MS150 AT 指令集
+北京智联安科技股份有限公司 http://www.mlink-tech.cn
++CGPADDR:0,100.72.5.13
+OK
+3.11. AT+CGACT PDP 上下文激活和去激活
+Command Type Response
+Set Command
+AT+CGACT=<state>,<cid>
+OK
+If there is any error, response:
+ERROR
+Read Command
+AT+CGACT?
++CGACT:<cid>,<state>
+OK
+Test Command
+AT+CGACT=?
++CGACT:(list of supported <state>s)
+OK
+参数：
+参数 取值 说明
+<state> 0 未激活；指示 PDP 上下文激活的状态
+1 已激活
+<cid> 0~3 整数类型，指定一个特定的 PDP 上下文或 EPS 承载上
+下文定义的数字参数
+示例：
+AT+CGACT=0,1
+OK
+AT+CGACT?
++CGACT:1,0
+OK
+AT+CGACT=?
++CGATT:(0,1)
+OK
+3.12. AT+CGDCONT 定义 PDP 上下文
+Command Type Response
+
+===== PDF PAGE 18 =====
+MS150 AT 指令集
+北京智联安科技股份有限公司 http://www.mlink-tech.cn
+Set Command
+AT+CGDCONT=[<cid>[,<P
+DP_type>[,<APN>[,[,[,[,[,[,[,
+[,<NSLPI>]]]]]]]]]]]
+OK
+If there is any error, response:
+ERROR
+Read Command
+AT+CGDCONT?
++CGDCONT:<cid>,<PDP_type>,<APN>
+OK
+Test Command
+AT+CGDCONT=?
++CGDCONT:(0-
+3),("IP","IPV6","IPV4V6","NONIP"),,,,(0,1),,,,,(0,1),(0,1)
+OK
+参数：
+参数 取值 说明
+<cid> 0~3 整数类型；PDP 上下文标识符，用于指定特定的 PDP 上下
+文定义。 该参数对应 TE-MT 接口，并且在其他 PDP 上下
+文相关命令中使用。
+<PDP_type> "IP" 字符串类型；因特网协议。指示 MT 的 PDP 地址。该地址
+可以是静态的也可以是动态的。对于静态地址,它将是定义
+上下文时 AT + CGDCONT 命令设置的地址。对于动态地
+址，它将是在上一个 PDP 上下文激活期间使用<cid>引用
+的 上 下 文 定 义 分 配 的 地 址 。 如 果 没 有 可 用 的
+<PDP_address>，将被忽略。
+"IPV6" 因特网协议，版本 6
+"IPV4V6" 引入了虚拟<PDP_type>以处理双 IP 堆栈 UE 功能
+"NONIP" 将 NONIP 数据传输到外部分组数据网络
+<APN> 字符串类型；接入点名称。用于选择 GGSN 或外部分组数
+据网络的逻辑名称
+<NSLPI> 0 指示将 cid 对应的 PDP 设置为 NAS 信令低优先级
+1 指示将 cid 对应的 PDP 的低优先级指示的值设置为“MS 未
+配置为 NAS 信令低优先级”
+示例：
+AT+CGDCONT=0,"IP","mlink1234.com"
+OK
+AT+CGDCONT?
++CGDCONT:0,"IP","mlink1234.com"
+OK
+2. 1. cid 0 作为默认 apn 设置，其它 cid 只有设置后生效，重启后只有 cid 0 生效，且不
+允许删除。
+备注
+
+===== PDF PAGE 19 =====
+MS150 AT 指令集
+北京智联安科技股份有限公司 http://www.mlink-tech.cn
+3. 2. 如果仅携带 cid，其他参数缺省，则清空对此 cid 的定义。
+3.13. AT+CGCONTRDP 查询已经激活的 PDP 信息
+Command Type Response
+Set Command
+AT+CGCONTRDP=[<cid>]
+OK
+If there is any error, response:
+ERROR
+Test Command
+AT+ CGCONTRDP =?
++CGCONTRDP:(list of <cid>s associated with active
+contexts)
+OK
+参数：
+参数 取值 说明
+<cid> 0~3 整数类型；PDP 上下文标识符
+<bearer_id > 5~15 整数类型；承载标识符。
+<APN> 字符串类型；接入点名称。
+<local_addr> 终端 IP 地址。
+<gw_addr> GW 的地址；一般没有。
+<DNS_prim_addr> 主 DNS 服务器地址。
+<DNS_sec_addr> 辅 DNS 服务器地址。
+示例：
+AT+CGCONTRDP
++CGCONTRDP:0,5,ctnb,33.24.69.9,,219.141.136.10,219.141.140.10
+OK
+3.14. AT+COPS PLMN 选择
+Command Type Response
+Set Command
+AT+COPS=[<mode>[,<form
+at>[oper][,<AcT>]]]
+OK
+If there is any error, response:
+ERROR
+Read Command
+AT+COPS?
++COPS:<mode>[,<fromat>,<oper>,<AcT>]
+OK
+Test Command +COPS:[list of supported (<stat>,long alphanumeric
+
+===== PDF PAGE 20 =====
+MS150 AT 指令集
+北京智联安科技股份有限公司 http://www.mlink-tech.cn
+AT+COPS=? <oper>,short alphanumeric <oper>,numeric
+<oper>[,<AcT>])s][,,(list of supported <mode>s),(list of
+supported <format>s)]
+OK
+参数：
+参数 取值 说明
+<mode> 0 自动搜网模式(<oper>字段省略)
+1 手动搜网模式(<oper>字段不可省略)
+2 注销网络
+3 仅设置<format>(用于查询指令+COPS?)；不尝试进行注
+册或注销(<oper>字段可忽略)
+4 手动/自动搜网模式(<oper>字段不可忽略)；如果手动选
+择网络失败，进入自动搜网模式
+<format> 0 长格式字母类型<oper>，最多 16 字符
+1 短格式字母类型<oper>，最多 8 字符
+2 数字类型<oper>
+<oper> 字符串类型；运营商名称。<format>表示该字符串采用字
+母类型还是数字类型 PLMN
+<stat> 0 整数类型；未知
+1 可用
+2 当前
+3 禁用
+<Act> 14 整数类型；satellite E-UTRAN (NB-S1 mode)
+示例：
+AT+COPS=0
+OK
+AT+COPS?
++COPS:0
+OK
+4. set 命令，如果不输入参数，也是输出已经激活的当前 PDP 相关信息。
+备注
+
+===== PDF PAGE 21 =====
+MS150 AT 指令集
+北京智联安科技股份有限公司 http://www.mlink-tech.cn
+3.15. AT+CGATT PS 附着和去附着
+Command Type Response
+Set Command
+AT+CGATT=<state>
+OK
+If there is any error, response:
+ERROR
+Read Command
+AT+CGATT?
++CGATT:<state>
+OK
+Test Command
+AT+CGATT=?
++CGATT:(list of support <state>s)
+OK
+参数：
+参数 取值 说明
+<state> 0 去附着；指示 PS 附着的状态
+1 已附着
+示例：
+AT+CGATT=1
+OK
+AT+CGATT?
++CGATT:1
+OK
+AT+CGATT=?
++CGATT:(0,1)
+OK
+3.16. AT+CIMI 查询 IMSI 号
+Command Type Response
+Set Command
+AT+CIMI
+<imsi>
+OK
+参数：
+参数 取值 说明
+
+===== PDF PAGE 22 =====
+MS150 AT 指令集
+北京智联安科技股份有限公司 http://www.mlink-tech.cn
+<imsi> 国际移动用户识别码
+示例：
+AT+CIMI
+460086182000044
+OK
+3.17. AT+CFUN 设置 UE 功能
+Command Type Response
+Set Command
+AT+CFUN=[<fun>[,<rst>]]
+OK
+If there is any error, response:
+ERROR
+Read Command
+AT+CFUN?
++CFUN:<fun>
+OK
+Test Command
+AT+CFUN=?
++CFUN:(list of supported <fun>s),(list of support <rst>s)
+OK
+参数：
+参数 取值 说明
+<fun> 0 注销网络并关机
+1 开机
+5 参数暂不支持
+<rst> 0 设置为<fun>功能模式前，不触发复位
+1 触发复位
+示例：
+AT+CFUN=1
+OK
+AT+CFUN=?
++CFUN:(0,1,5),(0,1)
+OK
+3.18. AT+CMEE 上报 UE 错误
+Command Type Response
+
+===== PDF PAGE 23 =====
+MS150 AT 指令集
+北京智联安科技股份有限公司 http://www.mlink-tech.cn
+Set Command
+AT+CMEE=<n>
+OK
+If there is any error, response:
+ERROR
+Read Command
+AT+CMEE?
++CMEE:<n>
+OK
+If there is any error, response:
+ERROR
+或者
++CME ERROR:<err>
+Test Command
+AT+CMEE=?
++CMEE:（list of supported <n>）
+OK
+If there is any error, response:
+ERROR
+或者
++CME ERROR:<err>
+参数：
+参数 取值 说明
+<n> 0 禁用+CME ERROR:<err>结果码，使用 ERROR
+1 使能+CME ERROR:<err>结果码，使用数值<err>错误码，
+错误码定义详情参见第 6 章
+示例：
+AT+CMEE=1
+OK
+3.19. AT+CCLK 查询实时时间
+Command Type Response
+Set Command
+AT+CCLK=<time>
+OK
+If there is any error, response:
+ERROR
+Read Command
+AT+CCLK?
++CCLK:<time>
+OK
+Test Command
+AT+CCLK=?
+OK
+参数：
+
+===== PDF PAGE 24 =====
+MS150 AT 指令集
+北京智联安科技股份有限公司 http://www.mlink-tech.cn
+参数 取值 说明
+<time> 字符串类型； 格式为”yy/MM/dd,hh:mm:ss±zz”，其中的
+字符表示年（最后两位），月，日，时，分，秒和时区（以
+小时的四分之一表示，介于当地时间和格林尼治标准时
+间之间；范围为-96 ... + 96）。 例如：1994 年 5 月 6 日，
+格 林 尼 治 标 准 时 间 22:10:00 + 2 小 时 等
+于”94/05/06,22:10:00 +08”
+示例：
+AT+CCLK?
++CCLK:19/11/27,07:07:20 +32
+OK
+3.20. AT+CPSMS PSM 设置
+Command Type Response
+Set Command
+AT+CPSMS=<mode>[,[,[,<R
+equested_Periodic-
+TAU>[,<Requested_Active-
+Time>]]]]
+OK
+If there is any error, response:
+ERROR
+Read Command
+AT+CPSMS?
++CPSMS:<mode>,,,<Requested_Periodic-TAU>
+,<Requested_Active-Time>
+OK
+Test Command
+AT+CPSMS=?
++CPSMS:(list of supported <mode>s),,,(list of supported
+<Requested_Periodic-TAU>s),(list of supported
+<Requested_Active-Time>s)
+OK
+参数：
+参数 取值 说明
+<mode> 0 关闭 PSM
+1 打开 PSM
+2 关闭 PSM ，并将 PSM 参数重置为默认值
+<Requested_Period
+ic-TAU>
+字符串类型；8 bit 格式的 1 个字节。请求 E-UTRAN 分配
+给 UE 的 exteanded periodic TAU value(T3412)。编码格式
+和取值范围参考 3GPP TS 24.008 [8] Table 10.5.163a/3GPP
+TS 24.008 GPRS Timer 3。
+Bits 5 to 1 represent the binary coded timer value.
+
+===== PDF PAGE 25 =====
+MS150 AT 指令集
+北京智联安科技股份有限公司 http://www.mlink-tech.cn
+Bits 6 to 8 defines the timer value unit for the GPRS timer as
+follows:
+Bits
+8 7 6 Unit
+0 0 0 value is incremented in multiples of 10 minutes
+0 0 1 value is incremented in multiples of 1 hour
+0 1 0 value is incremented in multiples of 10 hours
+0 1 1 value is incremented in multiples of 2 seconds
+1 0 0 value is incremented in multiples of 30 seconds
+1 0 1 value is incremented in multiples of 1 minute
+1 1 1 value indicates that the timer is deactivated.
+Other values shall be interpreted as multiples of 1 hour in
+this
+version of the protocol.
+<Requested_Active
+-Time>
+字符串类型；8 bit 格式的 1 个字节。请求 E-UTRAN 分配
+给 UE 的 Active Time value(T3324)。编码格式和取值范围
+请参考 3GPP TS 24.008 [8] Table 10.5.163/3GPP TS 24.008
+GPRS Timer 2。
+Bits 5 to 1 represent the binary coded timer value.
+Bits 6 to 8 defines the timer value unit for the GPRS timer as
+follows:
+Bits
+8 7 6 Unit
+0 0 0 value is incremented in multiples of 2 seconds
+0 0 1 value is incremented in multiples of 1 minute
+0 1 0 value is incremented in multiples of decihours
+1 1 1 value indicates that the timer is deactivated.
+Other values shall be interpreted as multiples of 1 minute
+in
+this version of the protocol.
+示例：
+AT+CPSMS=1,,,"10100101","00100001" // 打 开 PSM ， 设 置 参 数 T3412_ext 为 5 分 钟 ， 参 数
+T3324 为 1 分钟
+OK
+AT+CPSMS=0 //关闭 PSM
+OK
+进入 PSM 状态后，需要 powerkey 唤醒。
+备注
+
+===== PDF PAGE 26 =====
+MS150 AT 指令集
+北京智联安科技股份有限公司 http://www.mlink-tech.cn
+3.21. AT+CEDRXS eDRX 设置
+Command Type Response
+Set Command
+AT+CEDRXS=<mode>[,<Ac
+T-
+type>,<Requested_eDRX_va
+lue>]
+OK
+If there is any error, response:
+ERROR
+Read Command
+AT+CEDRXS?
++CEDRXS:<AcT-type>,<Requested_eDRX_value>
+OK
+Test Command
+AT+CEDRXS=?
++CEDRXS:(list of supported <mode>s),(list of supported
+<AcT-type>s),(<Requested_eDRX_value(0-15) in bits>)
+OK
+参数：
+参数 取值 说明
+<mode>
+0 关闭 eDRX
+1 开启 eDRX
+2 开启 eDRX ，并使能 URC 上报
+3 关闭 eDRX ，恢复默认参数值
+<AcT-type> 6 satellite E-UTRAN (NB-S1 mode)
+<Requested_eDRX
+_value>
+字符串类型，4 个 bit 格式的半个字节；UE 请求的 eDRX
+的值
+bit
+4 3 2 1 eDRX cycle length duration
+0 0 1 0 20.48 seconds
+0 0 1 1 40.96 seconds
+0 1 0 0 61.44 seconds
+0 1 0 1 81.92 seconds
+0 1 1 0 102.4 seconds
+0 1 1 1 122.88 seconds
+1 0 0 0 143.36 seconds
+1 0 0 1 163.84 seconds
+1 0 1 0 327.68 seconds
+1 0 1 1 655,36 seconds
+1 1 0 0 1310.72 seconds
+1 1 0 1 2621.44 seconds
+1 1 1 0 5242.88 seconds
+1 1 1 1 10485.76 seconds
+示例：
+
+===== PDF PAGE 27 =====
+MS150 AT 指令集
+北京智联安科技股份有限公司 http://www.mlink-tech.cn
+AT+CEDRXS=1,6,"0011"
+OK
+AT+CEDRXS?
++CEDRXS:6,"0011"
+OK
+3.22. AT+CEDRXRDP 读取 eDRX 的动态参数
+Command Type Response
+Set Command
+AT+CEDRXRDP
++CEDRXRDP:<AcT-
+type>,<Requested_eDRX_value>,<NW-
+provided_eDRX_value>,<Paging_time_window>
+OK
+If there is any error, response:
+ERROR
+Read Command
+AT+CEDRXRDP?
+ERROR
+Test Command
+AT+CEDRXRDP=?
+OK
+参数：
+参数 取值 说明
+<AcT-type> 0 没有注册上网络或没有使能 eDRX。
+6 satellite E-UTRAN (NB-S1 mode)，接入技术的类型
+<Requested_eDRX
+_value>
+字符串类型，4 个 bit 格式的半个字节；UE 请求的 eDRX
+的值
+bit
+4 3 2 1 eDRX cycle length duration
+0 0 1 0 20.48 seconds
+0 0 1 1 40.96 seconds
+0 1 0 0 61.44 seconds
+0 1 0 1 81.92 seconds
+0 1 1 0 102.4 seconds
+0 1 1 1 122.88 seconds
+1 0 0 0 143.36 seconds
+1 0 0 1 163.84 seconds
+1 0 1 0 327.68 seconds
+1 0 1 1 655,36 seconds
+1 1 0 0 1310.72 seconds
+
+===== PDF PAGE 28 =====
+MS150 AT 指令集
+北京智联安科技股份有限公司 http://www.mlink-tech.cn
+1 1 0 1 2621.44 seconds
+1 1 1 0 5242.88 seconds
+1 1 1 1 10485.76 seconds
+<NW-
+provided_eDRX_va
+lue>
+字符串类型，4 个 bit 格式的半个字节；网络分配的 eDRX
+的值
+bit
+4 3 2 1 eDRX cycle length duration
+0 0 1 0 20.48 seconds
+0 0 1 1 40.96 seconds
+0 1 0 0 61.44 seconds
+0 1 0 1 81.92 seconds
+0 1 1 0 102.4 seconds
+0 1 1 1 122.88 seconds
+1 0 0 0 143.36 seconds
+1 0 0 1 163.84 seconds
+1 0 1 0 327.68 seconds
+1 0 1 1 655,36 seconds
+1 1 0 0 1310.72 seconds
+1 1 0 1 2621.44 seconds
+1 1 1 0 5242.88 seconds
+1 1 1 1 10485.76 seconds
+<Paging_time_wind
+ow>
+字符串类型，4 个 bit 格式的半个字节；网络分配的 PTW
+的值
+bit
+4 3 2 1 Paging Time Window length duration
+0 0 1 0 7.68 seconds
+0 0 1 1 10.24 seconds
+0 1 0 0 12.8 seconds
+0 1 0 1 15.36 seconds
+0 1 1 0 17.92 seconds
+0 1 1 1 20.48 seconds
+1 0 0 0 23.04 seconds
+1 0 0 1 25.6 seconds
+1 0 1 0 28.16 seconds
+1 0 1 1 30.72 seconds
+1 1 0 0 33.28 seconds
+1 1 0 1 35.84 seconds
+1 1 1 0 38.4 seconds
+1 1 1 1 40.96 seconds
+示例：
+AT+CEDRXRDP //读取 eDRX 的动态参数
++CEDRXRDP:6,"0011","0011","0111"
+
+===== PDF PAGE 29 =====
+MS150 AT 指令集
+北京智联安科技股份有限公司 http://www.mlink-tech.cn
+OK
+3.23. AT+CSIM 通用 SIM 访问
+Command Type Response
+Set Command
+AT+CSIM=<length>,<comm
+and>
++CSIM: <length>,<response>
+OK
+If there is any error, response:
+ERROR
+Read Command
+AT+CSIM?
+ERROR
+Test Command
+AT+CSIM=?
+OK
+参数：
+参数 取值 说明
+<length> 1-255 输入字节长度，实际长度为输入十六进制字符长度的一
+半
+<command> 十六进制字符
+<response>
+示例：
+AT+CSIM=10,00B2010426
++CSIM:4,6981
+OK
+3.24. AT+CRSM 受限 SIM 卡访问
+Command Type Response
+Set Command
+AT+CRSM=<command>,<fi
+leid>,<P1>,<P2>,<P3>[,<dat
+a>]
++CRSM:<sw1>,<sw2>[,<response>]
++CME ERROR:<err>
+Read Command
+AT+CRSM?
+ERROR
+Test Command
+AT+CRSM=?
+OK
+参数：
+
+===== PDF PAGE 30 =====
+MS150 AT 指令集
+北京智联安科技股份有限公司 http://www.mlink-tech.cn
+参数 取值 说明
+<command> 十进制数据
+176 READ BINARY （备注：读取 SIM 卡中透明结构
+（Structure: transparent）的基本文件（Elementary File））
+178 READ RECORD （备注：读取 SIM 卡中透明结构
+（Structure: linear fixed）的基本文件（Elementary File））
+214 UPDATE BINARY （备注：更新 SIM 卡中透明结构
+（Structure: transparent）的基本文件（Elementary File））
+<fileid> 十进制数据，SIM 卡中基本文件的标识符 （备注：
+TS31102 中 EF 文件的 identifier 值）
+<P1>、<P2>、<P3> <P1>：操作 EF 文件数据偏移量的高 8 位，（备注：仅
+支持 0）
+<P2>：操作 EF 文件数据偏移量的低 8 位，（备注：仅
+支持 0）
+<P3>：操作 EF 文件数据的长度
+<data>
+<sw1>、<sw2> <sw1>：状态字 1（status word），SIM 卡响应指令执行
+的状态（成功/失败）
+<sw2>：状态字 2（status word），SIM 卡响应指令执行
+的状态（成功/失败）
+<response> 从 SIM 卡中读取的数据
+示例：
+AT+CRSM=176,28643,0,0,18
++CRSM:144,0,0BF664F00002A542CA1F94EF64F0004C1000
+OK
+3.25. AT+CSODCP 控制面发送原始数据
+Command Type Response
+Set Command
+AT+CSODCP=<cid>,<cpdat
+a_length>,<cpdata>[,<RAI>
+[,<type_of_user_data>]]
+OK
+If there is any error, response:
+ERROR
+Test Command
+AT+CSODCP=?
++CSODCP:(rane of supported <cid>s),(maximum number of
+bytes of the <cpdata_length>),(list of supported <RAI>s),(list
+of supported <type_of_user_data>s)
+OK
+
+===== PDF PAGE 31 =====
+MS150 AT 指令集
+北京智联安科技股份有限公司 http://www.mlink-tech.cn
+参数：
+参数 取值 说明
+<cid> 0-3 整数类型，指定一个特定的 PDP 上下文或 EPS 承载上
+下文定义的数字参数
+<cpdata_length> 0-
+200
+整数类型，<cpdata>字节的长度
+<cpdata> 字符串类型，用户数据，最大 1358 字节
+<RAI> 0 无数据。释放辅助指示的有效值
+1 当 ESM DATA TRANSPORT 发送完成后进行转换
+2 当 ESM DATA TRANSPORT 接收完成后进行转换
+<type_of_user_data
+>
+0 正常数据。指示数据传输是否异常
+1 异常数据
+示例：
+AT+CSODCP=0,24,FFE665A5C5CA3452085408ABEECE4B0B813FD337873F2CD1,
+0,1
+OK
+3.26. AT+CRTDCP 下行控制面数据 URC 上报开关
+Command Type Response
+Set Command
+AT+CRTDCP=<reporting>
+OK
+If there is any error, response:
+ERROR
+Read Command
+AT+CRTDCP?
++CRTDCP:<reporting>
+OK
+Test Command
+AT+CRTDCP=?
++CRTDCP: (list of supported
+paras)
+OK
+参数：
+Parameter values instructions
+<reporting> 0 关闭 URC 上报
+1 开启 URC 上报
+URC +CRTDCP: <cid>,<cpdata_length>,<cpdata>.
+示例：
+AT+CRTDCP=?
++CRTDCP:(0-1),(0-3),(0)
+OK
+
+===== PDF PAGE 32 =====
+MS150 AT 指令集
+北京智联安科技股份有限公司 http://www.mlink-tech.cn
+AT+CRTDCP?
++CRTDCP:0
+OK
+3.27. AT+CPIN 输入 PIN 码
+Command Type Response
+Set Command
+AT+CPIN=<pin>[,<new
+pin>]
+OK
+If there is any error, response:
+ERROR
+Read Command
+AT+CPIN?
++CPIN:<code>
+OK
+If there is any error, response:
+ERROR
+参数：
+参数 说明
+<code> NOT READY : USIM 不可用
+READY : USIM 可用
+SIM PIN : 需要输入 PIN 码
+SIM PUK : 需要输入 PUK 码
+SIM PIN2 : 需要输入 PIN2 码
+SIM PUK2 : 需要输入 PUK2 码
+<pin> 字符串类型，如果当前输入的是 PUK 码则必须输入<newpin>
+<newpin> 字符串类型，新的密码
+示例：
+AT+CPIN="1234"
+OK
+AT+CPIN?
++CPIN:READY
+OK
+3.28. AT+COPN 查询运营商列表
+Command Type Response
+
+===== PDF PAGE 33 =====
+MS150 AT 指令集
+北京智联安科技股份有限公司 http://www.mlink-tech.cn
+Set Command
+AT+COPN
++COPN:<mccmnc>,<oper>
+OK
+If there is any error, response:
+ERROR
+Test Command
+AT+COPN=? OK
+参数：
+Parameter values instructions
+<mccmnc> 字符串，运营商代码
+<oper> 字符串，运营商名称
+Example：
+AT+COPN=?
+OK
+AT+COPN
++COPN: "46011",”ctcc”
+OK
+
+===== PDF PAGE 34 =====
+MS150 AT 指令集
+北京智联安科技股份有限公司 http://www.mlink-tech.cn
+4. 网络通信命令
+4.1. AT+MKOPEN 打开 Socket
+Command Type Response
+Set Command
+AT+MKOPEN=<socket>,<t
+ype>,<remote_IP>,<remote_
+port>,<local_port>,<receive
+_control>
+OK
+If there is any error, response:
+ERROR
+Read Command
+AT+MKOPEN?
++MKOPEN:<socket>,<remote_Address>,<remote_port>,<
+local_port>,<receive_control>
+OK
+Test Command
+AT+MKOPEN=?
++MKOPEN:(1-
+5),<Remote_Address>,<Remote_Port>,<Local_Port>
+OK
+参数：
+参数 取值 说明
+<socket> 1~5 整数类型
+<type> 1 TCP
+2 UDP
+<remote_IP> IPV4/V
+6/域名
+IPV4 或者 IPV6 地址或者域名
+<remote_port> 1~6553
+5
+远程主机端口号
+<local_port> 0~6553
+5
+本地主机端口号,如果为 0 或者缺省（在创建 Socket 时），
+则模块将为此 Socket 分配一个随机的 < local_port>
+<receive_control
+>
+0~2 0 Buffer access mode（URC 打印）
+1 Direct push mode(默认 1，收到后数据直接打印到 AT 口)
+2 Transparent access mode（AT 口不打印）
+示例：
+AT+MKOPEN=1,2,10.0.1.55,50735,5000,2
+OK
+AT+MKOPEN?
++MKOPEN:1,2,10.0.1.55,50735,5000,2
+OK
+
+===== PDF PAGE 35 =====
+MS150 AT 指令集
+北京智联安科技股份有限公司 http://www.mlink-tech.cn
+4.2. AT+MKUDPSEND 发送 UDP 数据包
+Command Type Response
+Set Command
+AT+MKUDPSEND=<socket
+>,<data>,<rai>
+OK
+If there is any error, response:
+ERROR
+Test Command
+AT+MKUDPSEND=?
++MKUDPSEND:(1-5),<Data>[,<rai>]
+OK
+参数：
+参数 取值 说明
+<socket> 1~5 整数类型
+<data> 要传输的数据，根据 AT+MKDATTYPE 设置格式
+<rai> 0 不使用 rai 功能
+1 发送数据后立刻释放
+示例：
+AT+MKUDPSEND=1,1234
+OK
+AT+MKUDPSEND=?
++MKUDPSEND:(1-5),<Data>[,<rai>]
+OK
+4.3. AT+MKRECEIVE 接收 Socket 数据包
+Command Type Response
+Set Command
+AT+MKRECEIVE=<socket
+>
++MKRECEIVE:<socket>,<len>[,<data>]
+OK
+If there is any error, response:
+ERROR
+Test Command
+AT+MKRECEIVE=?
++MKRECEIVE:(1-5)
+OK
+
+===== PDF PAGE 36 =====
+MS150 AT 指令集
+北京智联安科技股份有限公司 http://www.mlink-tech.cn
+参数：
+参数 取值 说明
+<socket> 1~5 Socket ID，整数值
+<len> 接收数据长度
+<data> 接收到的数据
+示例：
+AT+MKRECEIVE=1
++MKRECEIVE:1,4,1234
+OK
+AT+MKRECEIVE=?
++MKRECEIVE:(1-5)
+OK
+4.4. AT+MKTCPSEND 发送 TCP 数据包
+Command Type Response
+Set Command
+AT+MKTCPSEND=<socket
+>,<data>
+OK
+If there is any error, response:
+ERROR
+Test Command
+AT+MKTCPSEND=?
++MKTCPSEND:(1-5),<Data>
+OK
+参数：
+参数 取值 说明
+<socket> 1~5 整数值
+<data> 要传输的数据，根据 AT+MKDATTYPE 设置格式
+示例：
+AT+MKTCPSEND=1,1234
+OK
+AT+MKTCPSEND=?
++MKTCPSEND:(1-5),<Data>
+OK
+
+===== PDF PAGE 37 =====
+MS150 AT 指令集
+北京智联安科技股份有限公司 http://www.mlink-tech.cn
+4.5. AT+MKCLOSE 关闭 Socket
+Command Type Response
+Set Command
+AT+MKCLOSE=<socket>
+OK
+If there is any error, response:
+ERROR
+Read Command
+AT+MKCLOSE?
++MKCLOSE:(Socket1,<state>),(Socket2,<state>),(Socket3,
+<state>),(Socket4,<state>),(Socket5,<state>)
+OK
+Test Command
+AT+MKCLOSE=?
++MKCLOSE:(list of supported <socket>s)
+OK
+参数：
+参数 取值 说明
+<socket> 1~5 整数类型
+<state> 0 打开状态
+1 关闭状态
+示例：
+AT+MKCLOSE=1
+OK
+AT+MKCLOSE=?
++MKCLOSE:(1-5)
+OK
+4.6. AT+MKDATTYPE TCP/UDP 数据格式设置
+Command Type Response
+Set Command
+AT+MKDATTYPE=<type>
+OK
+If there is any error, response:
+ERROR
+Read Command
+AT+MKDATTYPE?
++MKDATTYPE:<type>
+OK
+Test Command +MKDATTYPE:(list of <type>s)
+
+===== PDF PAGE 38 =====
+MS150 AT 指令集
+北京智联安科技股份有限公司 http://www.mlink-tech.cn
+AT+MKDATTYPE=?
+OK
+参数：
+参数 取值 说明
+<type> 0 文本格式（Text），长度限制 1400 字节
+1 16 进制格式（Hex），长度限制 700 字节
+示例：
+AT+MKDATTYPE=1
+OK
+该命令设置断电后不保存，重新上电恢复默认设置。默认值为 0。
+4.7. AT+MKPING PING 一个远程服务器
+Command Type Response
+Set Command
+AT+MKPING=<remote_IP>
+[,<p_size>[,<timeout>]]
+OK
++MKPING:
+<remote_IP>, <ttl>,<timeout>
+If there is any error, response:
+ERROR
+Test Command
+AT+MKPING=?
++MKPING(IPV4):<remote_IP>,(4-1480),(10-600000)
++MKPING(IPV6):<remote_IP>,(4-1460),(10-600000)
+OK
+参数：
+参数 取值 说明
+<remote_IP
+>
+远程服务器 IP 地址
+<p_size> IP 类型为
+IPV4
+4-1480 发送的字节大小，默认值为 8
+IP 类型为
+IPV6
+4-1460
+<timeout> 10-600000 超时时间设置，默认值是 10000ms
+<ttl> PING 请求的响应包的生存时间值,单位：ms。
+备注
+
+===== PDF PAGE 39 =====
+MS150 AT 指令集
+北京智联安科技股份有限公司 http://www.mlink-tech.cn
+示例：
+AT+MKPING=117.60.157.137,20,60
+OK
++MKPING:117.60.157.137,51,565
+
+===== PDF PAGE 40 =====
+MS150 AT 指令集
+北京智联安科技股份有限公司 http://www.mlink-tech.cn
+5. 一般命令
+5.1. AT+ICCID 读取 ICCID
+执行和查询命令都可以从 USIM 卡读取 ICCID。如果没有 USIM 卡，或者 USIM 卡
+不可读，则会报错，不返回任何 USIM 卡数据。
+Command Type Response
+Set Command
+AT+ICCID
++ICCID:<iccid>
+OK
+参数：
+参数 取值 说明
+<iccid> 集成电路识别码
+示例：
+AT+ICCID
++ICCID:86860460020123456789
+OK
+5.2. AT+MKBAND 设置支持的频段
+Command Type Response
+Set Command
+AT+MKBAND =<band_id>
+OK
+If there is any error, response:
+ERROR
+Read Command
+AT+MKBAND?
++MKBAND:<band_id>
+OK
+Test Command
+AT+MKBAND=?
++MKBAND:(list of supported <band>s)
+OK
+参数：
+参数 取值 说明
+<band_id> 3,23,249,249,255,256 频段识别
+示例：
+
+===== PDF PAGE 41 =====
+MS150 AT 指令集
+北京智联安科技股份有限公司 http://www.mlink-tech.cn
+AT+MKBAND=256
+OK
+AT+MKBAND=?
++MKBAND:(3,23,249,249,255,256)
+OK
+AT+MKBAND?
++MKBAND:256
+OK
+5.3. AT+MKBAUDRATE 修改 AT 输出口的波特率
+Command Type Response
+Set Command
+AT+MKBAUDRATE=<bau
+d>,<store>
+OK
+If there is any error, response:
+ERROR
+Read Command
+AT+MKBAUDRATE?
++MKBAUDRATE:<baud>
+OK
+Test Command
+AT+MKBAUDRATE=?
++MKBAUDRATE:(list of supported <baud>s,(list of
+supported <store>s
+参数：
+参数 取值 说明
+<baud> 2400 AT 通道波特率设置
+4800
+9600
+19200
+38400
+57600
+115200
+230400
+460800
+<store> 0 不保存，只本次生效
+1 保存，重启生效
+示例：
+设置
+AT+MKBAUDRATE=115200,1
+
+===== PDF PAGE 42 =====
+MS150 AT 指令集
+北京智联安科技股份有限公司 http://www.mlink-tech.cn
+OK
+查询
+AT+MKBAUDRATE=?
++MKBAUDRATE:(2400,4800,9600,19200,38400,57600,115200,230400,460800),(0,1)
+OK
+5.4. AT+MKEDRXPTWS 设置 PTW 和 eDRX 参数
+Command Type Response
+Set Command
+AT+MKEDRXPTWS=<mod
+e>[,<AcT-
+type>,<Requested_PTW_val
+ue>,<Requested_eDRX_valu
+e>]
+OK
+If there is any error, response:
+ERROR
+Read Command
+AT+MKEDRXPTWS?
++MKEDRXPTWS:<mode>,<AcT-
+type>,<Requested_PTW_value>,<Requested_eDRX_value
+>
+OK
+Test Command
+AT+MKEDRXPTWS =?
++MKEDRXPTWS:(list of supported <mode>s), (list of
+supported <AcT-type>s), (list of supported
+<Requested_PTW_value>s), (list of supported
+<Requested_eDRX_value>s)
+OK
+参数：
+参数 取值 说明
+<mode> 0 关闭 eDRX 功能
+1 打开 eDRX 功能
+2 打开 eDRX 功能，且打开 URC 上报；
++MKEDRXPTWS:<mode>,<AcT-
+type>,<Requested_PTW_value>,<Requested_eDRX_val
+ue>
+3 关闭 eDRX 功能，还原 eDRX 的所有参数
+<AcT-type> 6 satellite E-UTRAN (NB-S1 mode)，接入技术的类型
+<Requested_PTW_
+value>
+字符串类型，4 个 bit 格式的半个字节；UE 请求的 PTW
+的值
+bit
+
+===== PDF PAGE 43 =====
+MS150 AT 指令集
+北京智联安科技股份有限公司 http://www.mlink-tech.cn
+4 3 2 1 Paging Time Window length duration
+0 0 1 0 7.68 seconds
+0 0 1 1 10.24 seconds
+0 1 0 0 12.8 seconds
+0 1 0 1 15.36 seconds
+0 1 1 0 17.92 seconds
+0 1 1 1 20.48 seconds
+1 0 0 0 23.04 seconds
+1 0 0 1 25.6 seconds
+1 0 1 0 28.16 seconds
+1 0 1 1 30.72 seconds
+1 1 0 0 33.28 seconds
+1 1 0 1 35.84 seconds
+1 1 1 0 38.4 seconds
+1 1 1 1 40.96 seconds
+<Requested_eDRX
+_value>
+字符串类型，4 个 bit 格式的半个字节；UE 请求的 eDRX
+的值
+bit
+4 3 2 1 eDRX cycle length duration
+0 0 1 0 20.48 seconds
+0 0 1 1 40.96 seconds
+0 1 0 0 61.44 seconds
+0 1 0 1 81.92 seconds
+0 1 1 0 102.4 seconds
+0 1 1 1 122.88 seconds
+1 0 0 0 143.36 seconds
+1 0 0 1 163.84 seconds
+1 0 1 0 327.68 seconds
+1 0 1 1 655,36 seconds
+1 1 0 0 1310.72 seconds
+1 1 0 1 2621.44 seconds
+1 1 1 0 5242.88 seconds
+1 1 1 1 10485.76 seconds
+示例：
+AT+MKEDRXPTWS=1,6,"0011","0010"
+OK
+AT+MKEDRXPTWS=0 //关闭 eDRX 功能
+OK
+
+===== PDF PAGE 44 =====
+MS150 AT 指令集
+北京智联安科技股份有限公司 http://www.mlink-tech.cn
+5.5. AT+MKSEND 发送 Non-IP 数据
+Command Type Response
+Set Command
+AT+MKSEND=<data>
+OK
+If there is any error, response:
+ERROR
+Test Command
+AT+MKSEND=?
+OK
+参数：
+参数 取值 说明
+<data> 字符串类型
+示例：
+AT+MKSEND="ab"
+OK
+AT+MKSEND=?
+OK
+1. 使用 NONIP 时，数据长度为 1 到 1357 字节。
+2. 任何时候只能缓冲一条消息
+5.
+5.6. AT+MKCELLINFO 查询主小区注册信息
+Command Type Response
+Set Command
+AT+MKCELLINFO
++MKCELLINFO:
+RAT:<rat>
+PCI:<pci>
+FREQ:<freq>
+RSRP:<rsrp>
+RSRQ:<rsrq>
+RSSI:<rssi>
+SNR:<snr>
+OK
+If there is any error, response:
+ERROR
+备注
+
+===== PDF PAGE 45 =====
+MS150 AT 指令集
+北京智联安科技股份有限公司 http://www.mlink-tech.cn
+Read Command
+AT+MKCELLINFO?
+ERROR
+Test Command
+AT+MKCELLINFO=?
+OK
+参数：
+参数 取值 说明
+<rat> NB-NTN 无线接入技术
+<pci> 0~503 整数类型；物理小区识别
+<freq> 整数类型；频点
+<rsrp> 整数类型；参考信号接收功率
+<rsrq> 整数类型；信号接收质量
+<rssi> 0 整数类型；接收信号强度指示；小于等于-113dBm
+1 -111dBm
+2…30 -109…-53dBm
+31 大于等于-51dBm
+99 未知，或无法检测
+<snr> 整数类型；信噪比
+示例：
+AT+MKCELLINFO
++MKCELLINFO:
+RAT:NB-NTN
+PCI:37
+FREQ:228900
+RSRP:-73
+RSRQ:-2
+RSSI:21
+SNR:28
+OK
+5.7. AT+MKNCCCONF 设置 NAS CIoT 能力
+Command Type Response
+Set Command
+AT+MKNCCCONF=<n>[,<
+n>[,<n>[…]]]
+OK
+If there is any error, response:
+ERROR
+Read Command
+AT+MKNCCCONF?
++MKNCCCONF:<n>[,<n>[,<n>[…]]]
+OK
+Test Command +MKNCCCONF:(<n>[,<n>[,<n>[...]]])
+
+===== PDF PAGE 46 =====
+MS150 AT 指令集
+北京智联安科技股份有限公司 http://www.mlink-tech.cn
+AT+MKNCCCONF=?
+OK
+参数：
+参数 取值 说明
+<n> 0 User plane CIoT EPS optimization
+1 S1-U data transfer
+2 EMM REGISTERED without PDN connectivity
+3 Header compression for control plane CIoT EPS optimization
+4 SMS only
+5 Preferred CIoT network behaviour, CP CIoT EPS
+optimization
+6 Preferred CIoT network behaviour, UPCIoT EPS
+optimization
+7 Extended protocol configuration options
+示例：
+AT+MKNCCCONF=0,4,7 //打开 UP/SMS/ePCO 能力
+OK
+AT+MKNCCCONF? //查询已打开的 NAS CIoT 能力
++MKNCCCONF:0,4,7
+OK
+5.8. AT+MKEARFCN 锁定频点
+Command Type Response
+Set Command
+AT+MKEARFCN=<mode>,
+<freq_num>,[<earfcn>...]
+OK
+If there is any error, response:
+ERROR
+Read Command
+AT+MKEARFCN?
++MKEARFCN:<mode>,<num>,[<earfcn>...]
+OK
+Test Command
+AT+MKEARFCN=?
+OK
+参数：
+参数 取值 说明
+<mode> 0 关闭锁频，扫 band 模式
+1 开锁频
+<freq_num> 1-6 频点个数
+
+===== PDF PAGE 47 =====
+MS150 AT 指令集
+北京智联安科技股份有限公司 http://www.mlink-tech.cn
+<earfcn> 0-229375 频点
+示例：
+AT+MKEARFCN=1,1,229125
+OK
+5.9. AT+MKCELLLOCK 锁定小区 ID
+Command Type Response
+Set Command
+AT+MKCELLLOCK=<mod
+e>[,<earfcn>,<pci>]
+OK
+If there is any error, response:
+ERROR
+Read Command
+AT+MKCELLLOCK?
++MKCELLLOCK:<mode>[,<earfcn>,<pci>]
+OK
+Test Command
+AT+MKCELLLOCK=?
++MKCELLLOCK:<mode>[,<earfcn>,<pci>]
+OK
+参数：
+参数 取值 说明
+<mode> 0 关闭锁定小区模式
+1 打开锁定小区模式
+<earfcn> 0-229375 频点
+<pci> 0-503 物理小区识别
+示例：
+AT+MKCELLLOCK=1,229125,6
+OK
+AT+MKCELLLOCK?
++MKCELLLOCK:1,229125,6
+OK
+锁频点与锁小区指令单独使用。锁小区时，需要清除锁频点；反之亦然。
+备注
+
+===== PDF PAGE 48 =====
+MS150 AT 指令集
+北京智联安科技股份有限公司 http://www.mlink-tech.cn
+5.10. AT+MKPSMR 省电模式状态上报
+Command Type Response
+Set Command
+AT+MKPSMR=<urcmode>
+OK
+If there is any error, response:
+ERROR
+Read Command
+AT+MKPSMR?
++MKPSMR:<urcmode>
+OK
+Test Command
+AT+MKPSMR=?
++MKPSMR:(0,1)
+OK
+参数：
+参数 取值 说明
+<urcmode> 0 禁用 URC
+1 启用 URC +MKPSMR:<mode>
+<mode> 0 正常模式
+1 省电模式
+5.11. AT+MKCSEARFCN 清除历史频点
+Command Type Response
+Set Command
+AT+MKCSEARFCN
+OK
+If there is any error, response:
+ERROR
+Test Command
+AT+MKCSEARFCN
+OK
+5.12. AT+MKRB 重启 UE
+Command Type Response
+Set Command
+AT+MKRB
+REBOOTING
+If there is any error, response:
+ERROR
+Test Command
+AT+MKRB=?
+OK
+
+===== PDF PAGE 49 =====
+MS150 AT 指令集
+北京智联安科技股份有限公司 http://www.mlink-tech.cn
+5.13. AT+ MKDNS 配置 DNS 服务器地址
+Command Type Response
+Set Command
+AT+MKDNS=<mode>,[<dns
+Address>],
+[<SecondAddress>],[IpType]
+OK
+If there is any error, response:
+ERROR
+Read Command
+AT+MKDNS?
++MKDNS:<mode>,<dnsAddress>,<SecondAddress>,<IpTy
+pe>
+OK
+Test Command
+AT+MKDNS =?
++MKDNS:(0-2),(dns_address),(sec_dns_address)
+OK
+参数：
+参数 取值 说明
+<mode > 0 关闭 dns 获取功能
+1 打开 dns 获取功能，此时可配 dns 地址，如果网络获取不
+到地址则使用该配置的地址
+2 强制使用配置 dns 地址模式，此时<dnsAddress>参数必须
+携带，否则报错
+< dns_Address > DNS 地址，目前仅支持 IPV4 地址
+<SecondAddress> 备用 DNS 地址，目前仅支持 IPV4 地址
+[IpType] 1 IPV4 类型，为默认值，可以不带该参数
+2 IPV6 类型，目前不支持
+示例：
+AT+MKDNS=1,218.2.2.2
+OK
+AT+MKDNS?
++MKDNS:1,218.2.2.2
+OK
+5.14. AT+MKNTP NTP 服务器同步时间
+Command Type Response
+Set Command
+AT+MKNTP=<mode>
++MKNTP:<time>
+OK
+
+===== PDF PAGE 50 =====
+MS150 AT 指令集
+北京智联安科技股份有限公司 http://www.mlink-tech.cn
+If there is any error, response:
+ERROR
+Read Command
+AT+MKNTP?
++MKNTP:<time>
+OK
+Test Command
+AT+MKNTP=?
++MKNTP:(list of <mode>s)
+OK
+参数：
+参数 取值 说明
+<mode> 0 不更新本地时间
+1 更新本地时间
+<time> 字 符 串 类 型 ； 从 NTP 服 务 器 的 同 步 时 间 。 格 式 是
+“YYYY/MM/DD,hh:mm:ss+zz”。“zz”的范围是-48~56。
+示例：
+AT+MKNTP?
++MKNTP:2020/09/21,18:24:51 +32
+OK
+5.15. AT+MKRATESHOW 数据传输速率显示
+Command Type Response
+Set Command
+AT+MKRATESHOW=<ena
+ble>[,<interval>]
+OK
+If there is any error, response:
+ERROR
+Test Command
+AT+MKRATESHOW=?
++MKRATESHOW:(0-1),(0-65535)
+OK
+参数：
+参数 取值 说明
+<enable> 0 关闭
+1 打开
+<interval> 0-65535 整数类型；间隔时间，单位秒。最大 65535s
+示例：
+AT+MKRATESHOW=1,1
+OK
+
+===== PDF PAGE 51 =====
+MS150 AT 指令集
+北京智联安科技股份有限公司 http://www.mlink-tech.cn
++RATESHOW:
+DL:0(IP) 958(RLC) 1140(MAC)
+UL:0(IP) 118(RLC) 411(MAC)
+5.16. AT+LOCATION 设置终端位置信息
+Command Type Response
+Set Command
+AT+LOCATION=<type>,<p
+ara1>,<para2>,<para3>
+OK
+If there is any error, response:
+ERROR
+Read Command
+AT+LOCATION?
++LOCATION:
+<type>,<para1>,<para2>,<para3>
+OK
+Test Command
+AT+LOCATION=?
++LOCATION:(list of supported
+paras)
+OK
+参数：
+参数 取值 说明
+<type> 0 表示后续参数<para1>,<para2>,<para3>分别指代经纬度和海拔信
+息<latitude>,<longtitude>,<altitude>
+1 表示后续参数<para1>,<para2>,<para3>分别指代平面直角坐标系
+<x>,<y>,<z>
+<para1
+>
+-90000~
+90000
+当<type>=0 时，参数<para1>指代纬度信息<latitude>，实际纬度信
+息范围为-90~90，此处为实际纬度信息*1000
+-2147483648~
+2147483647
+当<type>=1 时，参数<para1>指代坐标系中<x>，输入数值为实际
+坐标值*1000
+<para2
+>
+-180000~180000 当<type>=0 时，参数<para2>指代经度信息<longtitude>，实际经
+度信息范围为-180~180，此处为实际经度信息*1000
+-2147483648~
+2147483647
+当<type>=1 时，参数<para2>指代坐标系中<y>，输入数值为实际
+坐标值*1000
+<para3
+>
+-1000000~6386985 当<type>=0 时，参数<para3>指代海拔信息<altitude>，实际海拔信
+息范围为-1000~9000，此处为实际海拔信息*1000
+-6386985~6386985 当<type>=1 时，参数<para3>指代坐标系中<z>，输入数值为实际
+坐标值*1000
+示例：
+AT+LOCATION=0,-89567,113987,678000
+OK
+
+===== PDF PAGE 52 =====
+MS150 AT 指令集
+北京智联安科技股份有限公司 http://www.mlink-tech.cn
+表示设置经纬度海拔信息为：南纬 89.567 度，东经 113.987 度，海拔 678 米
+5.17. AT+MKCLIF 查询主小区注册信息
+Command Type Response
+Set Command
+AT+MKCLIF
++MKCLIF:<pci>,<freq>,<rssi>,<snr>
+OK
+If there is any error, response:
+ERROR
+Read Command
+AT+MKCLIF?
+OK
+Test Command
+AT+MKCLIF=?
+OK
+参数：
+参数 取值 说明
+<pci> 0~503 整数类型；物理小区识别
+<freq> 整数类型；频点
+<rssi> 整数类型；接收信号强度指示;
+<snr> 整数类型；信噪比
+示例：
+AT+MKCLIF
++MKCLIF:21,229125,-117,-10
+OK
+5.18. AT+PRECHANNEL 预置频点
+Command Type Response
+Set Command
+AT+PRECHANNEL=<mode
+>[,<freqNum>,<earfcn>,<ea
+rfcn>,…]
+OK
+If there is any error, response:
+ERROR
+Read Command
+AT+PRECHANNEL?
+OK
+Test Command
+AT+PRECHANNEL=?
++PRECHANNEL: (list of supported
+paras)
+OK
+
+===== PDF PAGE 53 =====
+MS150 AT 指令集
+北京智联安科技股份有限公司 http://www.mlink-tech.cn
+参数：
+Parameter values instructions
+<mode> 0 不支持预置频点，清除所以预置频点
+1 离散频点模式，最多 12 个
+2 连续频点模式
+<freqNum> 1-12 如果<mode>=1, 表示预置频点个数
+1-3 如果<mode>=2, 表示连续频点段数
+<earfcn> 如果 <mode>=1, 离散频点
+AT+PRECHANNEL=1,3,228909,229001,229003
+如果<mode>=2, <起始频点>,<段内频点个数>,<步进>
+AT+PRECHANNEL=2,1,228800,50,2,229001,10,2
+示例：
+AT+PRECHANNEL=?
++PRECHANNEL:(0-2),(1-12),(1-229375),(1-229375),(1-229375),(1-229375),(1-
+229375),(1-229375)
+OK
+AT+PRECHANNEL=2,1,228800,50,2
+OK
+AT+PRECHANNEL=1,6,228909,229001,229003,229005,229007,228871
+OK
+AT+PRECHANNEL?
++PRECHANNEL:228909,229001,229003,229005,229007,228871
+OK
+AT+PRECHANNEL?
+OK
+
+===== PDF PAGE 54 =====
+MS150 天通 AT 指令集
+北京智联安科技有限公司 http://www.mlink-tech.cn
+53
+6. 错误码
+表 1： 通用错误码（27.007）
+错误码
+<err> 描述 说明
+3 Operation not allowed 操作不被允许
+4 Operation not supported 不支持该操作
+5 Need to enter PIN 需要输入 PIN
+22 Not found 命令主体不存在
+23 Memory failure 内存故障
+30 No network service 无网络服务
+50 Incorrect parameters 参数不正确
+51 Command implemented but currently
+disabled
+命令被已执行但当前被禁
+用
+52 Command aborted by user 命令被客户终止
+100 Unknown 未知错误
+159 Uplink busy/flow control 上行链路忙/流控
+181 unsupported QCI value 不支持的 QCI 值

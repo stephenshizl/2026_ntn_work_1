@@ -1,0 +1,58 @@
+读 F:\work-2026\2026-9-9-智联安铱星NTN物联网智能终端\work\2026-11-11入网问题\step1\step1-issue.txt 完成任务
+目前铱星可以入网 但是ping超时，请结合Log和at手册分析
+REGISTERNOTIFY
+
+[2026-11-11 15:18:59.555]# RECV ASCII>
+
+
+
+[2026-11-11 15:19:57.650]# SEND ASCII>
+at+cereg?
+
+[2026-11-11 15:19:57.767]# RECV ASCII>
+at+cereg?
++CEREG:0,1
+
+OK
+
+[2026-11-11 15:20:22.724]# SEND ASCII>
+AT+MKPING=36.33.216.53,4,30000
+
+[2026-11-11 15:20:22.834]# RECV ASCII>
+AT+MKPING=36.33.216.53,4,30000
+OK
+
+[2026-11-11 15:20:36.929]# SEND ASCII>
+at+csq
+
+[2026-11-11 15:20:37.043]# RECV ASCII>
+at+csq
++CSQ:0,99
+
+OK
+
+[2026-11-11 15:20:52.867]# RECV ASCII>
+
++MKPING:timeout
+
+[2026-11-11 15:21:11.121]# SEND ASCII>
+AT+MKCELLINFO
+
+[2026-11-11 15:21:11.287]# RECV ASCII>
+AT+MKCELLINFO
++MKCELLINFO:
+RAT:NB-NTN
+PCI:116
+FREQ:196702
+RSRP:-1725
+RSRQ:16361
+RSSI:31
+SNR:0
+
+OK
+
+协议Log 位于：
+F:\work-2026\2026-9-9-智联安铱星NTN物联网智能终端\ms150-升级工具\MCDT_5.4_Deploy_20260702_150214\mlink\log\E31
+at:手册
+F:\work-2026\2026-9-9-智联安铱星NTN物联网智能终端\work\MS150 AT指令集.pdf
+分析并自创员工目录，并保存
